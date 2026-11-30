@@ -1,14 +1,6 @@
 /* Lesson-reader dimensions and hierarchy transposed from Nihongo. */
 .lessons-page{font-size:16px}
 .lessons-page .header,.lessons-page #nav,.lessons-page main,.lessons-page footer{max-width:1160px;padding-left:32px;padding-right:32px}
-.lessons-page .header{padding-top:32px;padding-bottom:30px}
-.lessons-page .brand strong{font-size:29px;font-weight:550;letter-spacing:1px}
-.lessons-page .brand small{font-size:10px;letter-spacing:2px}
-.lessons-page .seal{width:59px;height:56px;border-radius:13px;font-size:31px}
-.lessons-page .signature{font-size:16px}
-.lessons-page .tools button,.lessons-page .tools .icon{font-size:23px;padding:7px 11px}
-.lessons-page .navlinks a{font-size:16px;padding:14px 15px}
-.lessons-page .caption{font-size:12px}
 .lessons-page main{padding-top:40px}
 .lessons-page h1{font-size:34px;font-weight:400;margin:0 0 12px}
 .lessons-page .eyebrow{font-size:11px;letter-spacing:2px;font-weight:600}
@@ -80,5 +72,5 @@
 .audio-player{position:fixed;right:20px;bottom:20px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#fffefb;border:1px solid var(--line);border-radius:16px;padding:10px;box-shadow:0 5px 22px #343c3822;z-index:6;max-width:calc(100vw - 30px);font-size:14px}
 .audio-player[hidden]{display:none}
 .audio-player button{min-height:44px;background:var(--blue)}
-@media(max-width:900px){.lesson-layout{grid-template-columns:minmax(0,1fr)}.lesson-aside{position:static;max-height:none}.lessons-page .signature{display:none}}
+@media(max-width:900px){.lesson-layout{grid-template-columns:minmax(0,1fr)}.lesson-aside{position:static;max-height:none}}
 @media(max-width:600px){.lessons-page .header,.lessons-page #nav,.lessons-page main,.lessons-page footer{padding-left:18px;padding-right:18px}.lessons-page main{padding-top:26px}.lesson-selector{width:100%}.lesson-selector select{width:0}.lesson-selector>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.lesson-toolbar>label{width:100%}.lesson-toolbar>label select{flex:1;width:0}.lesson-commands>summary{display:list-item;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:#eef3ea;margin-bottom:12px}.lesson-layout .card,.lesson-aside{padding:17px}.lesson-list .lesson-card{padding:7px 10px}.lesson-list .card-head{flex-direction:column;gap:4px}.lesson-compact .lesson-card{padding:10px 12px}.lesson-range label{flex-basis:100%}.audio-player{right:12px;bottom:12px}.audio-player span{font-size:12px}}

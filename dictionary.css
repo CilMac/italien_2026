@@ -2,13 +2,6 @@
 .dictionary-page{font-size:16px}
 .dictionary-page .header,.dictionary-page #nav,.dictionary-page main,.dictionary-page footer{max-width:1160px;padding-left:32px;padding-right:32px}
 .dictionary-page main{padding-top:40px}
-.dictionary-page .header{padding-top:32px;padding-bottom:30px}
-.dictionary-page .brand strong{font-size:29px;font-weight:550;letter-spacing:1px}
-.dictionary-page .brand small{font-size:10px;letter-spacing:2px}
-.dictionary-page .seal{width:59px;height:56px;border-radius:13px;font-size:31px}
-.dictionary-page .signature{font-size:16px}
-.dictionary-page .tools button,.dictionary-page .tools .icon{font-size:23px;padding:7px 11px}
-.dictionary-page .navlinks a{font-size:16px;padding:14px 15px}
 .dictionary-page h1{font-size:34px;font-weight:400}
 .dictionary-page .eyebrow{font-size:11px;letter-spacing:2px;font-weight:600}
 .dictionary-filters{gap:10px;margin:26px 0}
@@ -52,5 +45,5 @@
 .dictionary-compact .dictionary-example summary{padding:0;min-height:32px;display:flex;align-items:center;gap:6px}
 .dictionary-compact .dictionary-example summary::before{content:'▸'}
 .dictionary-compact .dictionary-example[open] summary::before{content:'▾'}
-@media(max-width:900px){.dictionary-grid{grid-template-columns:1fr}.dictionary-page .signature{display:none}.dictionary-range{flex-wrap:wrap}.dictionary-range label{flex-basis:100%}}
+@media(max-width:900px){.dictionary-grid{grid-template-columns:1fr}.dictionary-range{flex-wrap:wrap}.dictionary-range label{flex-basis:100%}}
 @media(max-width:600px){.dictionary-page .header,.dictionary-page #nav,.dictionary-page main,.dictionary-page footer{padding-left:18px;padding-right:18px}.dictionary-page main{padding-top:26px}.dictionary-filters input[type=search]{flex-basis:100%;min-width:0}#vocab-lesson,#vocab-category{width:100%}.dictionary-card{padding:18px}.dictionary-view-bar{gap:8px}.dictionary-compact .dictionary-card{padding:8px 10px}.dictionary-compact .dictionary-example{flex-basis:100%}}
