@@ -2,12 +2,12 @@
 const CarnetShell=(()=>{
  const dock=document.createElement('div');dock.className='navigation-dock';
  const header=document.querySelector('.header'),nav=document.querySelector('#nav');header.before(dock);dock.append(header,document.querySelector('#context-return'),nav);
- const commandButton=document.createElement('button');commandButton.id='commands-toggle';commandButton.textContent='Commandes';commandButton.setAttribute('aria-expanded','false');commandButton.setAttribute('aria-controls','commands-panel');dock.append(commandButton);
+ const commandButton=document.createElement('button');commandButton.id='commands-toggle';commandButton.innerHTML='<svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 6h12M9 12h12M9 18h12M3 6h1M3 12h1M3 18h1"/></svg>';commandButton.setAttribute('aria-label','Commandes');commandButton.title='Commandes';commandButton.setAttribute('aria-expanded','false');commandButton.setAttribute('aria-controls','commands-panel');header.querySelector('.tools').insertBefore(commandButton,header.querySelector('[data-action="info"]'));
  const commands=document.createElement('dialog');commands.id='commands-panel';commands.innerHTML='<h2>Commandes de la page</h2><div id="page-commands"></div><button data-close-commands>Fermer les commandes</button>';dock.after(commands);
  const sections=document.createElement('button');sections.id='sections-toggle';sections.textContent='Rubriques ▾';sections.setAttribute('aria-expanded','false');sections.setAttribute('aria-controls','sections-panel');dock.append(sections);
  const sectionsPanel=document.createElement('dialog');sectionsPanel.id='sections-panel';sectionsPanel.setAttribute('aria-label','Les rubriques');sectionsPanel.innerHTML='<div class="panel-heading"><h2>Les rubriques</h2><button id="sections-close">Fermer ×</button></div>';document.body.append(sectionsPanel);
  const narrow=matchMedia('(max-width:1100px)');
- function placeSections(){if(sectionsPanel.open)sectionsPanel.close();sections.hidden=!narrow.matches;if(narrow.matches)sectionsPanel.append(nav);else dock.insertBefore(nav,commandButton);}
+ function placeSections(){if(sectionsPanel.open)sectionsPanel.close();sections.hidden=!narrow.matches;if(narrow.matches)sectionsPanel.append(nav);else dock.insertBefore(nav,sections);}
  narrow.addEventListener('change',placeSections);placeSections();
  sections.addEventListener('click',()=>{sectionsPanel.showModal();sections.setAttribute('aria-expanded','true');});
  sectionsPanel.addEventListener('close',()=>sections.setAttribute('aria-expanded','false'));
