@@ -1,0 +1,92 @@
+/* Shared synthesis player: one utterance at a time, cancellable repetition gaps. */
+const LessonAudio = (() => {
+  let queue = [], index = 0, generation = 0, timer = null;
+  let active = false, paused = false, waiting = false, remaining = 0, deadline = 0;
+  let currentUtterance = null;
+
+  function refresh() {
+    const panel = document.querySelector('#audio-player');
+    if (panel) panel.hidden = !active;
+    const pause = document.querySelector('#pause-audio');
+    if (pause) {
+      pause.textContent = paused ? '▶ Reprendre' : 'Ⅱ Pause';
+      pause.setAttribute('aria-pressed', String(paused));
+    }
+    const status = document.querySelector('#lesson-audio-status');
+    if (status) status.textContent = active ? `${paused ? 'En pause' : 'Écoute'} · ${index + 1} / ${queue.length}` : '';
+    document.querySelectorAll('.lesson-card.is-playing').forEach(el => el.classList.remove('is-playing'));
+    if (active && queue[index]?.ref) document.getElementById(queue[index].ref)?.classList.add('is-playing');
+  }
+
+  function stop() {
+    generation++;
+    clearTimeout(timer);
+    active = paused = waiting = false;
+    queue = [];
+    currentUtterance = null;
+    window.speechSynthesis?.cancel();
+    refresh();
+  }
+
+  function schedule(token, delay) {
+    waiting = true;
+    remaining = delay;
+    deadline = Date.now() + delay;
+    if (!paused) timer = setTimeout(() => {
+      if (token !== generation || !active) return;
+      waiting = false;
+      index++;
+      next(token);
+    }, delay);
+  }
+
+  function next(token) {
+    if (token !== generation || !active) return;
+    if (index >= queue.length) { stop(); return; }
+    const voices = italianVoices();
+    const voice = voices.find(v => v.voiceURI === settings.voice) || preferredVoice(voices);
+    if (!voice) { stop(); notify('Aucune voix italienne disponible. Choisissez une voix dans les réglages.'); return; }
+    const utterance = new SpeechSynthesisUtterance(queue[index].text);
+    currentUtterance = utterance;
+    utterance.voice = voice;
+    utterance.lang = voice.lang;
+    utterance.rate = Number(settings.rate);
+    utterance.onend = () => {
+      if (token !== generation) return;
+      currentUtterance = null;
+      if (index === queue.length - 1) stop();
+      else schedule(token, Number(settings.gap ?? 2000));
+    };
+    utterance.onerror = event => {
+      if (token !== generation) return;
+      stop();
+      if (!['interrupted', 'canceled'].includes(event.error)) notify('Lecture interrompue. Essayez une autre voix italienne.');
+    };
+    refresh();
+    window.speechSynthesis.speak(utterance);
+  }
+
+  function play(items) {
+    stop();
+    if (!window.speechSynthesis) { notify('Synthèse vocale indisponible dans ce navigateur.'); return; }
+    queue = items.filter(item => item.text?.trim());
+    if (!queue.length) return;
+    index = 0;
+    active = true;
+    next(generation);
+  }
+
+  function togglePause() {
+    if (!active) return;
+    paused = !paused;
+    if (waiting) {
+      if (paused) { remaining = Math.max(0, deadline - Date.now()); clearTimeout(timer); }
+      else schedule(generation, remaining);
+    }
+    else if (paused) window.speechSynthesis.pause();
+    else window.speechSynthesis.resume();
+    refresh();
+  }
+
+  return { play, stop, togglePause };
+})();

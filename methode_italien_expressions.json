@@ -1,0 +1,1696 @@
+[
+  {
+    "id": "expr-001",
+    "expression": "... fa (il y a)",
+    "fr": "il y a (durée écoulée)",
+    "source": "Leçons N24-S02",
+    "exemple": {
+      "it": "Ma hai già fatto la merenda un’ora fa!",
+      "fr": "Mais tu as déjà goûté il y a une heure !"
+    },
+    "note": "Fa placé après la durée : due anni fa = il y a deux ans."
+  },
+  {
+    "id": "expr-002",
+    "expression": "a casa",
+    "fr": "à la maison",
+    "source": "Leçons N12-S05",
+    "exemple": {
+      "it": "A volte è un problema per la famiglia, perché spesso torno a casa molto tardi.",
+      "fr": "Parfois, c'est un problème pour la famille, parce que je rentre souvent très tard à la maison."
+    }
+  },
+  {
+    "id": "expr-003",
+    "expression": "a causa di",
+    "fr": "à cause de",
+    "source": "Leçons N79-S11",
+    "exemple": {
+      "it": "Speriamo che tu non sia fuori uso per diversi giorni a causa del fuso orario, come quando siamo stati in Tailandia.",
+      "fr": "Espérons que tu ne seras pas hors service plusieurs jours à cause du décalage horaire, comme quand nous sommes allés en Thaïlande."
+    }
+  },
+  {
+    "id": "expr-004",
+    "expression": "a che nome",
+    "fr": "à quel nom",
+    "source": "Leçons N4-S02",
+    "exemple": {
+      "it": "Certo, signori, a che nome?",
+      "fr": "Bien sûr, monsieur, madame, à quel nom ?"
+    }
+  },
+  {
+    "id": "expr-005",
+    "expression": "a chilometro zero",
+    "fr": "produit local (circuit court)",
+    "source": "Leçons N74-T04",
+    "exemple": {
+      "it": "Abbiamo comprato dell’insalata, aglio e cipolle a chilometro zero sulla statale, ma era una fregatura.",
+      "fr": "Nous avons acheté de la salade, de l'ail et des oignons en circuit court sur la nationale, mais c'était une arnaque."
+    }
+  },
+  {
+    "id": "expr-006",
+    "expression": "a destra / a sinistra",
+    "fr": "à droite / à gauche",
+    "source": "Leçons N29-S11",
+    "exemple": {
+      "it": "Ascolta bene: al terzo incrocio gira a sinistra, e ti trovi davanti alle mura della città.",
+      "fr": "Écoute bien : au troisième carrefour, tourne à gauche, et tu te retrouves devant les remparts de la ville."
+    }
+  },
+  {
+    "id": "expr-007",
+    "expression": "a dire il vero",
+    "fr": "à vrai dire",
+    "source": "Leçons N40-S09",
+    "exemple": {
+      "it": "A dire il vero, quello lo porteranno loro...",
+      "fr": "À vrai dire, ça, ce sont eux qui l'apporteront..."
+    }
+  },
+  {
+    "id": "expr-008",
+    "expression": "a lungo",
+    "fr": "longtemps",
+    "source": "Leçons N76-S06",
+    "exemple": {
+      "it": "Non troppo... Dovrei fare un pagamento rateale e non vorrei indebitarmi a lungo.",
+      "fr": "Pas trop... Je devrais payer en plusieurs mensualités et je ne voudrais pas m'endetter trop longtemps."
+    }
+  },
+  {
+    "id": "expr-009",
+    "expression": "a piedi",
+    "fr": "à pied",
+    "source": "Leçons N35-S10",
+    "exemple": {
+      "it": "A quest’ora si può venire sia a piedi che in macchina, non c’è molto traffico.",
+      "fr": "À cette heure-ci, on peut venir aussi bien à pied qu'en voiture, il n'y a pas beaucoup de circulation."
+    }
+  },
+  {
+    "id": "expr-010",
+    "expression": "a posto",
+    "fr": "en ordre, rangé ; ça va",
+    "source": "Leçons N52-S01",
+    "exemple": {
+      "it": "Ciao, Guido, che piacere incontrarti! Tutto a posto?",
+      "fr": "Salut Guido, quel plaisir de te croiser ! Tout va bien ?"
+    }
+  },
+  {
+    "id": "expr-011",
+    "expression": "a proposito",
+    "fr": "à propos",
+    "source": "Leçons N73-S17",
+    "exemple": {
+      "it": "A proposito, vai tu a fare la spesa, vero?",
+      "fr": "À propos, c'est toi qui vas faire les courses, n'est-ce pas ?"
+    }
+  },
+  {
+    "id": "expr-012",
+    "expression": "a tempo indeterminato / determinato",
+    "fr": "à durée indéterminée / déterminée (CDI / CDD)",
+    "source": "Leçons N41-S08",
+    "exemple": {
+      "it": "La nostra intenzione è quella di assumerla a tempo indeterminato dopo un periodo di prova di tre mesi.",
+      "fr": "Notre intention est de vous embaucher en CDI après une période d'essai de trois mois."
+    }
+  },
+  {
+    "id": "expr-013",
+    "expression": "a volte",
+    "fr": "parfois",
+    "source": "Leçons N12-S05",
+    "exemple": {
+      "it": "A volte è un problema per la famiglia, perché spesso torno a casa molto tardi.",
+      "fr": "Parfois, c'est un problème pour la famille, parce que je rentre souvent très tard à la maison."
+    }
+  },
+  {
+    "id": "expr-014",
+    "expression": "al massimo",
+    "fr": "au maximum, au plus",
+    "source": "Leçons N36-S13",
+    "exemple": {
+      "it": "Ma no, dai, pigrone, alle dieci al massimo sarai a letto!",
+      "fr": "Mais non, voyons, gros paresseux, à dix heures au plus tard tu seras au lit !"
+    }
+  },
+  {
+    "id": "expr-015",
+    "expression": "al più presto",
+    "fr": "au plus vite",
+    "source": "Leçons N79-S05",
+    "exemple": {
+      "it": "Io mi sono raccomandato che ci andasse al più presto, e lui mi ha risposto che non c’era fretta...",
+      "fr": "Moi, je lui ai bien recommandé d'y aller au plus vite, et il m'a répondu que rien ne pressait..."
+    }
+  },
+  {
+    "id": "expr-016",
+    "expression": "all'improvviso",
+    "fr": "soudain",
+    "source": "Leçons N87-S11",
+    "exemple": {
+      "it": "quando all’improvviso da una di loro esce, in carne ed ossa, il personaggio stampato sopra,",
+      "fr": "quand soudain, de l'une d'elles, sort en chair et en os le personnage imprimé dessus,"
+    }
+  },
+  {
+    "id": "expr-017",
+    "expression": "alla fine",
+    "fr": "à la fin, finalement",
+    "source": "Leçons N26-S03",
+    "exemple": {
+      "it": "Alla fine arrivo sempre stanchissima!",
+      "fr": "Au bout du compte, j'arrive toujours épuisée !"
+    }
+  },
+  {
+    "id": "expr-018",
+    "expression": "alla svelta",
+    "fr": "en vitesse",
+    "source": "Leçons N32-S05",
+    "exemple": {
+      "it": "Mi sono svegliata come al solito alle sei, mi sono lavata alla svelta e pettinata in fretta,",
+      "fr": "Je me suis réveillée comme d'habitude à six heures, je me suis lavée en vitesse et coiffée à la hâte,"
+    }
+  },
+  {
+    "id": "expr-019",
+    "expression": "altro che",
+    "fr": "bien plus que ça ; et comment !",
+    "source": "Leçons N52-S15",
+    "exemple": {
+      "it": "E meno male che hai incontrato me e non qualcun altro che magari ti dava cattivi consigli!",
+      "fr": "Et heureusement que tu m'as rencontré, moi, et pas quelqu'un d'autre qui t'aurait peut-être donné de mauvais conseils !"
+    }
+  },
+  {
+    "id": "expr-020",
+    "expression": "andare a trovare",
+    "fr": "rendre visite à",
+    "source": "Leçons N64-T01",
+    "exemple": {
+      "it": "Linda ha appena partorito: bisogna che andiamo a trovarla.",
+      "fr": "Linda vient d'accoucher : il faut que nous allions la voir."
+    }
+  },
+  {
+    "id": "expr-021",
+    "expression": "andare in giro / in giro",
+    "fr": "(se promener) dans les environs, en balade",
+    "source": "Leçons N45-S11",
+    "exemple": {
+      "it": "Una volta andavamo in giro per il mondo a visitare capitali e paesi lontani, adesso no.",
+      "fr": "Autrefois, nous parcourions le monde pour visiter des capitales et des pays lointains, plus maintenant."
+    }
+  },
+  {
+    "id": "expr-022",
+    "expression": "andare matto per",
+    "fr": "raffoler de",
+    "source": "Leçons N81-S11",
+    "exemple": {
+      "it": "Vado matta per le città illuminate a festa, i fuochi d’artificio a capodanno, magari sotto la neve.",
+      "fr": "Je raffole des villes illuminées pour les fêtes, des feux d'artifice du Nouvel An, si possible sous la neige."
+    }
+  },
+  {
+    "id": "expr-023",
+    "expression": "andarsene",
+    "fr": "s'en aller",
+    "source": "Leçons N93-S15",
+    "exemple": {
+      "it": "Anzi, sarebbe stato meglio che io me ne fossi andato via già da tempo.\"",
+      "fr": "Et même, il aurait mieux valu que je sois parti depuis longtemps. »"
+    }
+  },
+  {
+    "id": "expr-024",
+    "expression": "avere ... anni",
+    "fr": "avoir ... ans (âge)",
+    "source": "Leçons N25-T02",
+    "exemple": {
+      "it": "Mio cugino è solo un ragazzino, ha tredici anni.",
+      "fr": "Mon cousin n'est qu'un gamin, il a treize ans."
+    },
+    "note": "L'âge s'exprime avec avere, comme en français. Correspondance automatique à vérifier : peut inclure des durées."
+  },
+  {
+    "id": "expr-025",
+    "expression": "avere bisogno di",
+    "fr": "avoir besoin de",
+    "source": "Leçons N20-S04",
+    "exemple": {
+      "it": "Ha bisogno di altro? Ho pesche, albicocche, uva, tutta roba di prima scelta!",
+      "fr": "Il vous faut autre chose ? J'ai des pêches, des abricots, du raisin, que des produits de premier choix !"
+    },
+    "note": "Construit avec di."
+  },
+  {
+    "id": "expr-026",
+    "expression": "avere caldo / freddo",
+    "fr": "avoir chaud / froid",
+    "source": "Leçons N90-S13",
+    "exemple": {
+      "it": "Magari facesse troppo caldo anche da me! Io ho sempre freddo e ho dovuto comprare diverse stufe elettriche!",
+      "fr": "Si seulement il faisait trop chaud chez moi aussi ! Moi, j'ai toujours froid et j'ai dû acheter plusieurs radiateurs électriques !"
+    }
+  },
+  {
+    "id": "expr-027",
+    "expression": "avere fame",
+    "fr": "avoir faim",
+    "source": "Leçons N2-S01",
+    "exemple": {
+      "it": "Ciao Michele, hai fame?",
+      "fr": "Salut Michele, tu as faim ?"
+    }
+  },
+  {
+    "id": "expr-028",
+    "expression": "avere paura",
+    "fr": "avoir peur",
+    "source": "Leçons N38-S07",
+    "exemple": {
+      "it": "È un bel risparmio di tempo, ma ho paura di arrivare in ritardo per la coincidenza per Jesi.",
+      "fr": "C'est un beau gain de temps, mais j'ai peur d'arriver en retard pour la correspondance pour Jesi."
+    }
+  },
+  {
+    "id": "expr-029",
+    "expression": "avere ragione",
+    "fr": "avoir raison",
+    "source": "Leçons N31-S10",
+    "exemple": {
+      "it": "E va bene, hai ragione tu, così sono decisamente ridicolo.",
+      "fr": "Bon, d'accord, tu as raison, comme ça je suis franchement ridicule."
+    }
+  },
+  {
+    "id": "expr-030",
+    "expression": "avere sete",
+    "fr": "avoir soif",
+    "source": "Leçons N16-S02",
+    "exemple": {
+      "it": "Magari! Ho una sete terribile, e anche un po’ di fame.",
+      "fr": "Avec plaisir ! J'ai une soif terrible, et aussi un peu faim."
+    }
+  },
+  {
+    "id": "expr-031",
+    "expression": "avere voglia di",
+    "fr": "avoir envie de",
+    "source": "Leçons N11-S02",
+    "exemple": {
+      "it": "Va bene, io ho sempre voglia di pizza!",
+      "fr": "D'accord, moi j'ai toujours envie de pizza !"
+    }
+  },
+  {
+    "id": "expr-032",
+    "expression": "c'è / ci sono",
+    "fr": "il y a",
+    "source": "Leçons N3-S03",
+    "exemple": {
+      "it": "Ci sono sempre molti studenti in questo corso",
+      "fr": "Il y a toujours beaucoup d'étudiants dans ce cours"
+    },
+    "note": "Ci + essere : s'accorde avec ce qui suit (c'è + singulier, ci sono + pluriel)."
+  },
+  {
+    "id": "expr-033",
+    "expression": "camera da letto",
+    "fr": "chambre à coucher",
+    "source": "Leçons N27-S07",
+    "exemple": {
+      "it": "Abbiamo tre stanze, cioè una sala da pranzo e due camere da letto,",
+      "fr": "Nous avons trois pièces, c'est-à-dire une salle à manger et deux chambres,"
+    }
+  },
+  {
+    "id": "expr-034",
+    "expression": "camera matrimoniale / singola / doppia",
+    "fr": "chambre double (lit double) / simple / à deux lits",
+    "source": "Leçons N4-S03",
+    "exemple": {
+      "it": "Biagini, è una camera matrimoniale con bagno.",
+      "fr": "Biagini, c'est une chambre double avec salle de bains."
+    }
+  },
+  {
+    "id": "expr-035",
+    "expression": "carta da parati",
+    "fr": "papier peint",
+    "source": "Leçons N68-S09",
+    "exemple": {
+      "it": "Per esempio, dietro il banco c’è una parete d’arredo realizzata con una magnifica carta da parati",
+      "fr": "Par exemple, derrière le comptoir, il y a un mur décoratif réalisé avec un magnifique papier peint"
+    }
+  },
+  {
+    "id": "expr-036",
+    "expression": "carta di credito",
+    "fr": "carte de crédit",
+    "source": "Leçons N17-S08",
+    "exemple": {
+      "it": "Sono molto più economici, e li paghi comodamente con la carta di credito.",
+      "fr": "C'est beaucoup moins cher, et tu les paies tranquillement par carte bancaire."
+    }
+  },
+  {
+    "id": "expr-037",
+    "expression": "cavarsela",
+    "fr": "s'en tirer, se débrouiller",
+    "source": "Leçons N48-S07",
+    "exemple": {
+      "it": "La vita è piena di traumi... e poi te la sei cavata benissimo e sei un bravo medico!",
+      "fr": "La vie est pleine de traumatismes... et puis tu t'en es très bien sortie et tu es un bon médecin !"
+    },
+    "note": "Verbe pronominal avec la (cavarsela)."
+  },
+  {
+    "id": "expr-038",
+    "expression": "ce l'ho / ce l'hai (avercela)",
+    "fr": "je l'ai (familier) ; en vouloir à",
+    "source": "Leçons N39-S14",
+    "exemple": {
+      "it": "Accidenti! Non ce l’ho con me e non lo so neanche a memoria...",
+      "fr": "Zut ! Je ne l'ai pas sur moi et je ne le connais même pas par cœur..."
+    },
+    "note": "Ce + pronom + avere : forme familière de « avoir » (ce l'ho = je l'ai)."
+  },
+  {
+    "id": "expr-039",
+    "expression": "che barba",
+    "fr": "quel ennui, quelle barbe",
+    "source": "Leçons N74-S09",
+    "exemple": {
+      "it": "Uffa, che barba, questa raccolta differenziata!",
+      "fr": "Pff, quelle barbe, ce tri sélectif !"
+    },
+    "note": "Familier."
+  },
+  {
+    "id": "expr-040",
+    "expression": "che bello / che bella",
+    "fr": "que c'est beau !",
+    "source": "Leçons N6-S00",
+    "exemple": {
+      "it": "Che bella città!",
+      "fr": "Quelle belle ville !"
+    }
+  },
+  {
+    "id": "expr-041",
+    "expression": "che cosa / cosa",
+    "fr": "qu'est-ce que",
+    "source": "Leçons N6-T01",
+    "exemple": {
+      "it": "Che cosa è questo?",
+      "fr": "Qu'est-ce que c'est ?"
+    }
+  },
+  {
+    "id": "expr-042",
+    "expression": "che lavoro fa",
+    "fr": "quel est ton/votre métier",
+    "source": "Leçons N12-S01",
+    "exemple": {
+      "it": "Che lavoro fa, signor Carli?",
+      "fr": "Que faites-vous dans la vie, monsieur Carli ?"
+    }
+  },
+  {
+    "id": "expr-043",
+    "expression": "che ora è / che ore sono",
+    "fr": "quelle heure est-il / à quelle heure",
+    "source": "Leçons N22-S01",
+    "exemple": {
+      "it": "Che ora è? Che giorno è? Quanti ne abbiamo?",
+      "fr": "Quelle heure est-il ? Quel jour on est ? On est le combien ?"
+    }
+  },
+  {
+    "id": "expr-044",
+    "expression": "che peccato",
+    "fr": "quel dommage, c'est dommage",
+    "source": "Leçons N46-S09",
+    "exemple": {
+      "it": "Che peccato! Mi ricordo che era bravissimo!",
+      "fr": "Quel dommage ! Je me souviens qu'il était très doué !"
+    }
+  },
+  {
+    "id": "expr-045",
+    "expression": "chi va piano va sano e va lontano",
+    "fr": "qui va lentement va sûrement (et loin)",
+    "source": "Leçons N38-S12",
+    "exemple": {
+      "it": "Come dice il proverbio, \"chi va piano va sano e va lontano\"!",
+      "fr": "Comme dit le proverbe : « Qui va lentement va sûrement » !"
+    },
+    "note": "Proverbe."
+  },
+  {
+    "id": "expr-046",
+    "expression": "ci vuole / ci vogliono",
+    "fr": "il faut (durée, quantité)",
+    "source": "Leçons N37-S11",
+    "exemple": {
+      "it": "Ci vuole più di una giornata d’aereo per andarci! E ci vogliono tanti soldi...!",
+      "fr": "Il faut plus d'une journée d'avion pour y aller ! Et il faut beaucoup d'argent... !"
+    },
+    "note": "Ci vuole + singulier, ci vogliono + pluriel."
+  },
+  {
+    "id": "expr-047",
+    "expression": "codice fiscale",
+    "fr": "numéro d'identification fiscale",
+    "source": "Leçons N39-S13",
+    "exemple": {
+      "it": "Va bene. Per pagare la multa ci vorrà il suo codice fiscale.",
+      "fr": "D'accord. Pour payer l'amende, il faudra votre code fiscal."
+    }
+  },
+  {
+    "id": "expr-048",
+    "expression": "colloquio di lavoro",
+    "fr": "entretien d'embauche",
+    "source": "Leçons N31-S11",
+    "exemple": {
+      "it": "Il problema è che ho appuntamento oggi pomeriggio per un colloquio di lavoro e non so come vestirmi!",
+      "fr": "Le problème, c'est que j'ai rendez-vous cet après-midi pour un entretien d'embauche et je ne sais pas comment m'habiller !"
+    }
+  },
+  {
+    "id": "expr-049",
+    "expression": "come al solito",
+    "fr": "comme d'habitude",
+    "source": "Leçons N2-S02",
+    "exemple": {
+      "it": "Un caffé e una brioche, come al solito?",
+      "fr": "Un café et un croissant, comme d'habitude ?"
+    }
+  },
+  {
+    "id": "expr-050",
+    "expression": "come stai / come sta",
+    "fr": "comment vas-tu / comment allez-vous",
+    "source": "Leçons N13-S01",
+    "exemple": {
+      "it": "Ciao Stefania, come stai?",
+      "fr": "Salut Stefania, comment vas-tu ?"
+    }
+  },
+  {
+    "id": "expr-051",
+    "expression": "d'accordo",
+    "fr": "d'accord",
+    "source": "Leçons N51-S08",
+    "exemple": {
+      "it": "con una buona assistenza sanitaria, ma mio marito non è d’accordo.",
+      "fr": "avec une bonne assistance médicale, mais mon mari n'est pas d'accord."
+    }
+  },
+  {
+    "id": "expr-052",
+    "expression": "da (+ durée) : depuis",
+    "fr": "depuis (durée)",
+    "source": "Leçons N10-S02",
+    "exemple": {
+      "it": "Io sono bolognese, ma abito a Milano da dieci anni.",
+      "fr": "Moi, je suis de Bologne, mais j'habite à Milan depuis dix ans."
+    },
+    "note": "Da + durée avec le présent : abito qui da tre anni."
+  },
+  {
+    "id": "expr-053",
+    "expression": "da morire",
+    "fr": "à mourir, énormément (intensif)",
+    "source": "Leçons N86-S07",
+    "exemple": {
+      "it": "Macché, mi sono divertita da morire, e se me lo richiedessero ci tornerei di corsa!",
+      "fr": "Pas du tout, je me suis amusée comme une folle, et si on me le redemandait, j'y retournerais en courant !"
+    },
+    "note": "Divertirsi da morire = s'amuser comme des fous."
+  },
+  {
+    "id": "expr-054",
+    "expression": "da nulla",
+    "fr": "de rien du tout, insignifiant",
+    "source": "Leçons N36-S10",
+    "exemple": {
+      "it": "una passeggiatina da nulla, saranno sì e no cinque chilometri.",
+      "fr": "une petite promenade de rien du tout, ça fera tout au plus cinq kilomètres."
+    }
+  },
+  {
+    "id": "expr-055",
+    "expression": "da solo",
+    "fr": "seul (sans aide)",
+    "source": "Leçons N64-T05",
+    "exemple": {
+      "it": "Lascia che prenda le proprie decisioni da solo!",
+      "fr": "Laisse-le prendre ses décisions tout seul !"
+    }
+  },
+  {
+    "id": "expr-056",
+    "expression": "dare del tu / del lei",
+    "fr": "tutoyer / vouvoyer",
+    "source": "Leçons N5-S05",
+    "exemple": {
+      "it": "Scusa se ti do del tu, ma hai più o meno l’età di mia figlia...",
+      "fr": "Excuse-moi de te tutoyer, mais tu as à peu près l'âge de ma fille..."
+    },
+    "note": "Le vouvoiement de politesse se fait avec Lei (3e personne du féminin)."
+  },
+  {
+    "id": "expr-057",
+    "expression": "dare retta",
+    "fr": "écouter (un conseil), obéir",
+    "source": "Leçons N52-T04",
+    "exemple": {
+      "it": "È meglio non dare retta a lui, ma fare quello che dice il professore.",
+      "fr": "Mieux vaut ne pas l'écouter, lui, mais faire ce que dit le professeur."
+    }
+  },
+  {
+    "id": "expr-058",
+    "expression": "datore di lavoro",
+    "fr": "employeur",
+    "source": "Leçons N41-S06",
+    "exemple": {
+      "it": "quindi i suoi compiti qui saranno più o meno gli stessi che ha svolto presso i suoi datori di lavoro precedenti.",
+      "fr": "donc vos tâches ici seront à peu près les mêmes que celles que vous avez assurées chez vos employeurs précédents."
+    }
+  },
+  {
+    "id": "expr-059",
+    "expression": "di corsa",
+    "fr": "en courant, en vitesse",
+    "source": "Leçons N32-S10",
+    "exemple": {
+      "it": "e alle sette e un quarto siamo usciti di corsa, il tutto in mezzo alle grida, ai litigi e alle lamentele dei figli.",
+      "fr": "et à sept heures et quart nous sommes sortis en courant, le tout au milieu des cris, des disputes et des plaintes des enfants."
+    }
+  },
+  {
+    "id": "expr-060",
+    "expression": "di dove sei / di dov'è",
+    "fr": "d'où es-tu / d'où êtes-vous",
+    "source": "Leçons N10-S01",
+    "exemple": {
+      "it": "Di dove siete?",
+      "fr": "D'où êtes-vous ?"
+    }
+  },
+  {
+    "id": "expr-061",
+    "expression": "di niente / di nulla",
+    "fr": "de rien",
+    "source": "Leçons N4-S08",
+    "exemple": {
+      "it": "Di niente, signora!",
+      "fr": "Je vous en prie, madame !"
+    }
+  },
+  {
+    "id": "expr-062",
+    "expression": "di nuovo",
+    "fr": "de nouveau",
+    "source": "Leçons N57-S09",
+    "exemple": {
+      "it": "Glielo spiego di nuovo?",
+      "fr": "Je vous le réexplique ?"
+    }
+  },
+  {
+    "id": "expr-063",
+    "expression": "di punto in bianco",
+    "fr": "tout à coup, de but en blanc",
+    "source": "Leçons N55-S12",
+    "exemple": {
+      "it": "Poi, avendo il giardino, di punto in bianco ho deciso di dedicarci del tempo.",
+      "fr": "Puis, comme j'avais un jardin, du jour au lendemain j'ai décidé d'y consacrer du temps."
+    }
+  },
+  {
+    "id": "expr-064",
+    "expression": "di solito",
+    "fr": "d'habitude",
+    "source": "Leçons N11-S04",
+    "exemple": {
+      "it": "quando vado in pizzeria di solito mangio un primo.",
+      "fr": "quand je vais à la pizzeria, d'habitude je prends des pâtes."
+    }
+  },
+  {
+    "id": "expr-065",
+    "expression": "di tanto in tanto",
+    "fr": "de temps en temps",
+    "source": "Leçons N47-S14",
+    "exemple": {
+      "it": "Dai, i cellulari sono sempre connessi alla rete e un’occhiatina a mail e social di tanto in tanto la danno tutte le persone normali!",
+      "fr": "Allons, les portables sont toujours connectés au réseau, et un petit coup d'œil aux mails et aux réseaux sociaux de temps en temps, tout le monde normal le fait !"
+    }
+  },
+  {
+    "id": "expr-066",
+    "expression": "è meglio / sarebbe meglio",
+    "fr": "il vaut mieux",
+    "source": "Leçons N16-S03",
+    "exemple": {
+      "it": "Forse è meglio se prendiamo uno snack in questo bar, quel ristorante è troppo caro.",
+      "fr": "Il vaut peut-être mieux prendre un en-cas dans ce café, ce restaurant est trop cher."
+    }
+  },
+  {
+    "id": "expr-067",
+    "expression": "e mezza / e mezzo",
+    "fr": "et demie",
+    "source": "Leçons N20-S02",
+    "exemple": {
+      "it": "Vorrei un chilo di carote e mezzo chilo di mele ben mature, per favore.",
+      "fr": "Je voudrais un kilo de carottes et une livre de pommes bien mûres, s'il vous plaît."
+    }
+  },
+  {
+    "id": "expr-068",
+    "expression": "e un quarto / meno un quarto",
+    "fr": "et quart / moins le quart",
+    "source": "Leçons N22-S08",
+    "exemple": {
+      "it": "è mercoledì prossimo, ed è alle cinque meno un quarto...",
+      "fr": "c'est mercredi prochain, à cinq heures moins le quart..."
+    }
+  },
+  {
+    "id": "expr-069",
+    "expression": "ecco fatto",
+    "fr": "voilà, c'est fait",
+    "source": "Leçons N66-S10",
+    "exemple": {
+      "it": "Ecco fatto, signora, era la presa della lavatrice che andava cambiata, ora è tutto a posto.",
+      "fr": "Voilà, madame, c'était la prise du lave-linge qu'il fallait changer, maintenant tout est en ordre."
+    }
+  },
+  {
+    "id": "expr-070",
+    "expression": "essere in grado di",
+    "fr": "être capable de",
+    "source": "Leçons N100-S09",
+    "exemple": {
+      "it": "insomma siete in grado di fare in Italia quello che gli italiani fanno tanto volentieri appena possono, e spesso anche quando non potrebbero: chiacchierare!",
+      "fr": "bref, vous êtes capables de faire en Italie ce que les Italiens font si volontiers dès qu'ils le peuvent, et souvent même quand ils ne le devraient pas : bavarder !"
+    }
+  },
+  {
+    "id": "expr-071",
+    "expression": "fa caldo / fa freddo",
+    "fr": "il fait chaud / froid (météo)",
+    "source": "Leçons N9-S05",
+    "exemple": {
+      "it": "Le mie clienti comprano spesso i sandali quando fa caldo.",
+      "fr": "Mes clientes achètent souvent des sandales quand il fait chaud."
+    },
+    "note": "Météo avec fare impersonnel, comme en français."
+  },
+  {
+    "id": "expr-072",
+    "expression": "farcela",
+    "fr": "y arriver, réussir",
+    "source": "Leçons N44-S13",
+    "exemple": {
+      "it": "Arrivando, molti ci dicevano: \"Non ce la farò mai\",",
+      "fr": "En arrivant, beaucoup nous disaient : « Je n'y arriverai jamais »,"
+    }
+  },
+  {
+    "id": "expr-073",
+    "expression": "fare attenzione",
+    "fr": "faire attention",
+    "source": "Leçons N29-S09",
+    "exemple": {
+      "it": "Capisco, faccio attenzione. Poi, una volta attraversata la piazza, da che parte vado?",
+      "fr": "Je comprends, je ferai attention. Ensuite, une fois la place traversée, de quel côté je vais ?"
+    }
+  },
+  {
+    "id": "expr-074",
+    "expression": "fare bella / brutta figura",
+    "fr": "faire bonne / mauvaise impression",
+    "source": "Leçons N40-S02",
+    "exemple": {
+      "it": "Mi raccomando, voglio assolutamente fare bella figura!",
+      "fr": "Surtout, je veux absolument faire bonne impression !"
+    }
+  },
+  {
+    "id": "expr-075",
+    "expression": "fare colazione",
+    "fr": "prendre le petit-déjeuner",
+    "source": "Leçons N24-S06",
+    "exemple": {
+      "it": "Fai colazione alle sette poi vai a scuola, e se non mangi abbastanza a mezzogiorno vieni a casa affamato.",
+      "fr": "Tu prends ton petit-déjeuner à sept heures, puis tu vas à l'école, et si tu ne manges pas assez à midi, tu rentres affamé."
+    }
+  },
+  {
+    "id": "expr-076",
+    "expression": "fare delle foto",
+    "fr": "prendre des photos",
+    "source": "Leçons N26-T03",
+    "exemple": {
+      "it": "Quando andiamo in vacanza facciamo sempre molte foto.",
+      "fr": "Quand nous partons en vacances, nous faisons toujours beaucoup de photos."
+    }
+  },
+  {
+    "id": "expr-077",
+    "expression": "fare domanda",
+    "fr": "faire une demande, poser sa candidature",
+    "source": "Leçons N61-S04",
+    "exemple": {
+      "it": "L’università di Venezia faceva parte delle tre in cui ho fatto domanda,",
+      "fr": "L'université de Venise faisait partie des trois où j'avais posé ma candidature,"
+    }
+  },
+  {
+    "id": "expr-078",
+    "expression": "fare fatica a",
+    "fr": "avoir du mal à",
+    "source": "Leçons N20-S11",
+    "exemple": {
+      "it": "Quelle, signora, faccio fatica a trovarle italiane!",
+      "fr": "Celles-là, madame, j'ai du mal à en trouver des italiennes !"
+    }
+  },
+  {
+    "id": "expr-079",
+    "expression": "fare in tempo a",
+    "fr": "avoir le temps de, arriver à temps pour",
+    "source": "Leçons N76-S14",
+    "exemple": {
+      "it": "Se ordina ora fa in tempo ad usufruire del contratto a zero interessi.",
+      "fr": "Si vous commandez maintenant, vous avez encore le temps de profiter du contrat à taux zéro."
+    }
+  },
+  {
+    "id": "expr-080",
+    "expression": "fare la pace",
+    "fr": "faire la paix, se réconcilier",
+    "source": "Leçons N23-S04",
+    "exemple": {
+      "it": "e allora faccio la pace col freddo!",
+      "fr": "et là, je me réconcilie avec le froid !"
+    }
+  },
+  {
+    "id": "expr-081",
+    "expression": "fare la spesa",
+    "fr": "faire les courses",
+    "source": "Leçons N32-S14",
+    "exemple": {
+      "it": "ho fatto la spesa, e dopo i compiti ho preparato il pranzo e la cena.",
+      "fr": "j'ai fait les courses, et après les devoirs j'ai préparé le déjeuner et le dîner."
+    }
+  },
+  {
+    "id": "expr-082",
+    "expression": "fare parte di",
+    "fr": "faire partie de",
+    "source": "Leçons N61-S04",
+    "exemple": {
+      "it": "L’università di Venezia faceva parte delle tre in cui ho fatto domanda,",
+      "fr": "L'université de Venise faisait partie des trois où j'avais posé ma candidature,"
+    }
+  },
+  {
+    "id": "expr-083",
+    "expression": "fare presto",
+    "fr": "se dépêcher, faire vite",
+    "source": "Leçons N48-S01",
+    "exemple": {
+      "it": "Dobbiamo fare presto, se no arriviamo in ritardo a teatro!",
+      "fr": "Nous devons nous dépêcher, sinon nous allons arriver en retard au théâtre !"
+    }
+  },
+  {
+    "id": "expr-084",
+    "expression": "fare un giro / fare il giro",
+    "fr": "faire un tour, faire le tour",
+    "source": "Leçons N78-S18",
+    "exemple": {
+      "it": "Per questo basta prendere il trenino panoramico, che fa tutto il giro.",
+      "fr": "Pour ça, il suffit de prendre le petit train panoramique, qui fait tout le tour."
+    }
+  },
+  {
+    "id": "expr-085",
+    "expression": "fare una gita / andare in gita",
+    "fr": "faire une excursion",
+    "source": "Leçons N36-S04",
+    "exemple": {
+      "it": "Se vi va di venire con noi, io e Anna abbiamo voglia di fare una gita in montagna domenica,",
+      "fr": "Si ça vous dit de venir avec nous, Anna et moi avons envie de faire une excursion en montagne dimanche,"
+    }
+  },
+  {
+    "id": "expr-086",
+    "expression": "figurati / si figuri",
+    "fr": "je t'en prie ; penses-tu !",
+    "source": "Leçons N37-S04",
+    "exemple": {
+      "it": "Anch’io; si figuri che io sono stata in piedi nel corridoio da Verona fino a Brescia!",
+      "fr": "Moi aussi ; figurez-vous que je suis restée debout dans le couloir de Vérone jusqu'à Brescia !"
+    },
+    "note": "Figurati (tu), si figuri (Lei)."
+  },
+  {
+    "id": "expr-087",
+    "expression": "fine settimana",
+    "fr": "week-end",
+    "source": "Leçons N36-S01",
+    "exemple": {
+      "it": "Che fate tu e Sandra il prossimo fine settimana?",
+      "fr": "Qu'est-ce que vous faites, Sandra et toi, le week-end prochain ?"
+    }
+  },
+  {
+    "id": "expr-088",
+    "expression": "fuochi d'artificio",
+    "fr": "feu d'artifice",
+    "source": "Leçons N78-S19",
+    "exemple": {
+      "it": "Da lì potremo vedere comodamente anche la sfilata che fanno un’ora prima della chiusura, e i fuochi d’artificio.",
+      "fr": "De là, nous pourrons voir confortablement aussi la parade qu'ils font une heure avant la fermeture, et le feu d'artifice."
+    }
+  },
+  {
+    "id": "expr-089",
+    "expression": "grazie a",
+    "fr": "grâce à",
+    "source": "Leçons N74-S14",
+    "exemple": {
+      "it": "Grazie alla raccolta differenziata si riciclano tanti materiali, come la carta, la plastica, il vetro e l’alluminio;",
+      "fr": "Grâce au tri sélectif, on recycle beaucoup de matériaux, comme le papier, le plastique, le verre et l'aluminium ;"
+    }
+  },
+  {
+    "id": "expr-090",
+    "expression": "grazie mille",
+    "fr": "merci mille fois",
+    "source": "Leçons N4-S07",
+    "exemple": {
+      "it": "Grazie mille!",
+      "fr": "Merci beaucoup !"
+    }
+  },
+  {
+    "id": "expr-091",
+    "expression": "ho capito",
+    "fr": "j'ai compris",
+    "source": "Leçons N29-S13",
+    "exemple": {
+      "it": "Sì, grazie, ho capito benissimo!",
+      "fr": "Oui, merci, j'ai très bien compris !"
+    }
+  },
+  {
+    "id": "expr-092",
+    "expression": "il gioco è fatto",
+    "fr": "le tour est joué",
+    "source": "Leçons N99-S12",
+    "exemple": {
+      "it": "Vedi? Ci vogliono solo un cacciavite e un martello, e il gioco è fatto!",
+      "fr": "Tu vois ? Il suffit d'un tournevis et d'un marteau, et le tour est joué !"
+    }
+  },
+  {
+    "id": "expr-093",
+    "expression": "in contanti",
+    "fr": "en espèces",
+    "source": "Leçons N5-S04",
+    "exemple": {
+      "it": "Hai il bancomat o paghi in contanti?",
+      "fr": "Tu as une carte bancaire ou tu paies en liquide ?"
+    }
+  },
+  {
+    "id": "expr-094",
+    "expression": "in fondo",
+    "fr": "au fond",
+    "source": "Leçons N4-S06",
+    "exemple": {
+      "it": "Naturalmente, signora, è in fondo al corridoio.",
+      "fr": "Bien sûr, madame, il est au fond du couloir."
+    }
+  },
+  {
+    "id": "expr-095",
+    "expression": "in fretta",
+    "fr": "vite, à la hâte",
+    "source": "Leçons N32-S05",
+    "exemple": {
+      "it": "Mi sono svegliata come al solito alle sei, mi sono lavata alla svelta e pettinata in fretta,",
+      "fr": "Je me suis réveillée comme d'habitude à six heures, je me suis lavée en vitesse et coiffée à la hâte,"
+    }
+  },
+  {
+    "id": "expr-096",
+    "expression": "in macchina / in treno …",
+    "fr": "en voiture / en train …",
+    "source": "Leçons N21-S10",
+    "exemple": {
+      "it": "Va bene, ma non voglio andare in macchina, perché c’è troppo traffico.",
+      "fr": "D'accord, mais je ne veux pas y aller en voiture, parce qu'il y a trop de circulation."
+    },
+    "note": "In + moyen de transport, sans article."
+  },
+  {
+    "id": "expr-097",
+    "expression": "in modo che / in modo da",
+    "fr": "de sorte que, de manière à",
+    "source": "Leçons N68-S13",
+    "exemple": {
+      "it": "Voglio organizzare la decorazione del negozio in modo che tutto riprenda i toni dei fiori di quel pannello.",
+      "fr": "Je veux organiser la décoration du magasin de façon que tout reprenne les tons des fleurs de ce panneau."
+    }
+  },
+  {
+    "id": "expr-098",
+    "expression": "in ogni caso",
+    "fr": "en tout cas",
+    "source": "Leçons N39-S06",
+    "exemple": {
+      "it": "Grazie mille, signorina; in ogni caso devo anche pagare una multa...",
+      "fr": "Merci beaucoup, mademoiselle ; de toute façon, je dois aussi payer une amende..."
+    }
+  },
+  {
+    "id": "expr-099",
+    "expression": "in punto",
+    "fr": "pile (heure)",
+    "source": "Leçons N44-S14",
+    "exemple": {
+      "it": "e ora sono qui ogni mattina all’apertura, alle sei in punto!",
+      "fr": "et maintenant ils sont là tous les matins à l'ouverture, à six heures pile !"
+    }
+  },
+  {
+    "id": "expr-100",
+    "expression": "in qualche maniera / in qualche modo",
+    "fr": "tant bien que mal, d'une manière ou d'une autre",
+    "source": "Leçons N32-S09",
+    "exemple": {
+      "it": "Ci siamo vestiti, ci siamo lavati i denti, io mi sono messa il rossetto in qualche maniera",
+      "fr": "Nous nous sommes habillés, nous nous sommes brossé les dents, je me suis mis du rouge à lèvres tant bien que mal,"
+    }
+  },
+  {
+    "id": "expr-101",
+    "expression": "in regola",
+    "fr": "en règle",
+    "source": "Leçons N69-S15",
+    "exemple": {
+      "it": "Sono assicurata, ecco la mia polizza. Tutto è in regola, per sua fortuna!",
+      "fr": "Je suis assurée, voici ma police. Tout est en règle, heureusement pour vous !"
+    }
+  },
+  {
+    "id": "expr-102",
+    "expression": "in ritardo",
+    "fr": "en retard",
+    "source": "Leçons N32-S07",
+    "exemple": {
+      "it": "Naturalmente ho dovuto insistere per un quarto d’ora per svegliare il piccolo, che si è alzato in ritardo.",
+      "fr": "Bien sûr, j'ai dû insister un quart d'heure pour réveiller le petit, qui s'est levé en retard."
+    }
+  },
+  {
+    "id": "expr-103",
+    "expression": "in tempo / in orario",
+    "fr": "à temps / à l'heure",
+    "source": "Leçons N57-S13",
+    "exemple": {
+      "it": "Appena in tempo per prendere l’ultima navetta!",
+      "fr": "Juste à temps pour prendre la dernière navette !"
+    }
+  },
+  {
+    "id": "expr-104",
+    "expression": "insieme a",
+    "fr": "avec, ensemble avec",
+    "source": "Leçons N100-S16",
+    "exemple": {
+      "it": "Voi che siete arrivati fin qui insieme a noi, lo sapete bene! Dunque... arrivederci!",
+      "fr": "Vous qui êtes arrivés jusqu'ici avec nous, vous le savez bien ! Alors... au revoir !"
+    }
+  },
+  {
+    "id": "expr-105",
+    "expression": "l'anno scorso / la settimana scorsa",
+    "fr": "l'an dernier / la semaine dernière",
+    "source": "Leçons N36-S03",
+    "exemple": {
+      "it": "e magari andremo a fare un giretto in centro, come sabato scorso.",
+      "fr": "et peut-être que nous irons faire un petit tour en ville, comme samedi dernier."
+    }
+  },
+  {
+    "id": "expr-106",
+    "expression": "la maggior parte",
+    "fr": "la plupart",
+    "source": "Leçons N54-S06",
+    "exemple": {
+      "it": "Beh, è un’ottima scelta, sono anni che la maggior parte della gente usa solo i portatili.",
+      "fr": "Eh bien, c'est un excellent choix, ça fait des années que la plupart des gens n'utilisent que des portables."
+    }
+  },
+  {
+    "id": "expr-107",
+    "expression": "la prossima volta",
+    "fr": "la prochaine fois / la semaine prochaine",
+    "source": "Leçons N18-S03",
+    "exemple": {
+      "it": "Adesso sai, per la prossima volta, che a quest’ora devi prendere i mezzi pubblici!",
+      "fr": "Maintenant tu sais, pour la prochaine fois, qu'à cette heure-ci il faut prendre les transports en commun !"
+    }
+  },
+  {
+    "id": "expr-108",
+    "expression": "mamma mia",
+    "fr": "mon Dieu !",
+    "source": "Leçons N18-S01",
+    "exemple": {
+      "it": "Mamma mia, che traffico!",
+      "fr": "Mamma mia, quelle circulation !"
+    }
+  },
+  {
+    "id": "expr-109",
+    "expression": "meno male",
+    "fr": "heureusement, encore heureux",
+    "source": "Leçons N50-S05",
+    "exemple": {
+      "it": "Ah, meno male! In ogni caso ti mando la mia posizione, così fai prima.",
+      "fr": "Ah, heureusement ! De toute façon, je t'envoie ma position, ce sera plus rapide."
+    }
+  },
+  {
+    "id": "expr-110",
+    "expression": "metterci (du temps)",
+    "fr": "mettre (du temps)",
+    "source": "Leçons N38-S05",
+    "exemple": {
+      "it": "Ah, c’è anche la freccia rossa? Ci mette meno tempo, vero?",
+      "fr": "Ah, il y a aussi le Frecciarossa ? Il met moins de temps, n'est-ce pas ?"
+    },
+    "note": "Ci + mettere : durée nécessaire à quelqu'un (ci metto un'ora)."
+  },
+  {
+    "id": "expr-111",
+    "expression": "mezzi pubblici",
+    "fr": "transports en commun",
+    "source": "Leçons N18-S03",
+    "exemple": {
+      "it": "Adesso sai, per la prossima volta, che a quest’ora devi prendere i mezzi pubblici!",
+      "fr": "Maintenant tu sais, pour la prochaine fois, qu'à cette heure-ci il faut prendre les transports en commun !"
+    }
+  },
+  {
+    "id": "expr-112",
+    "expression": "mi piace / mi piacciono",
+    "fr": "j'aime / ça me plaît",
+    "source": "Leçons N6-S04",
+    "exemple": {
+      "it": "Le piace Roma?",
+      "fr": "Rome vous plaît ?"
+    },
+    "note": "Construction inversée : la chose aimée est sujet (mi piace il caffè, mi piacciono i dolci)."
+  },
+  {
+    "id": "expr-113",
+    "expression": "mi raccomando",
+    "fr": "je t'en prie, surtout (recommandation)",
+    "source": "Leçons N29-S06",
+    "exemple": {
+      "it": "Mi raccomando, sii prudente e usa le strisce pedonali, perché le macchine lì vanno fortissimo ed è un po’ pericoloso.",
+      "fr": "Surtout, sois prudente et prends le passage piéton, parce que là les voitures roulent très vite et c'est un peu dangereux."
+    },
+    "note": "Insiste sur une recommandation."
+  },
+  {
+    "id": "expr-114",
+    "expression": "montagne russe",
+    "fr": "montagnes russes",
+    "source": "Leçons N78-S07",
+    "exemple": {
+      "it": "al percorso acquatico sui tronchi in mezzo alle cascate, alle montagne russe, l’ottovolante,",
+      "fr": "au parcours aquatique sur des troncs au milieu des cascades, aux montagnes russes, au grand huit,"
+    }
+  },
+  {
+    "id": "expr-115",
+    "expression": "neanche per sogno",
+    "fr": "pas question, même pas en rêve",
+    "source": "Leçons N59-S10",
+    "exemple": {
+      "it": "Fammelo vedere... Ma neanche per sogno! Mi ci vedi in giro con un \"chiodo\" addosso?",
+      "fr": "Fais voir... Mais pas question ! Tu me vois me balader avec un perfecto sur le dos ?"
+    }
+  },
+  {
+    "id": "expr-116",
+    "expression": "nel giro di",
+    "fr": "en l'espace de",
+    "source": "Leçons N88-S11",
+    "exemple": {
+      "it": "nel giro di dieci anni la tavolozza del pittore è totalmente cambiata, ed ora prevalgono il giallo vivo, il blu, l’arancione, il rosso.",
+      "fr": "en l'espace de dix ans, la palette du peintre a totalement changé, et maintenant dominent le jaune vif, le bleu, l'orange, le rouge."
+    }
+  },
+  {
+    "id": "expr-117",
+    "expression": "non c'è di che",
+    "fr": "il n'y a pas de quoi",
+    "source": "Leçons N6-S07",
+    "exemple": {
+      "it": "Prego, non c’è di che!",
+      "fr": "Je vous en prie, il n'y a pas de quoi !"
+    }
+  },
+  {
+    "id": "expr-118",
+    "expression": "non c'è fretta",
+    "fr": "rien ne presse",
+    "source": "Leçons N79-S05",
+    "exemple": {
+      "it": "Io mi sono raccomandato che ci andasse al più presto, e lui mi ha risposto che non c’era fretta...",
+      "fr": "Moi, je lui ai bien recommandé d'y aller au plus vite, et il m'a répondu que rien ne pressait..."
+    }
+  },
+  {
+    "id": "expr-119",
+    "expression": "non c'è problema",
+    "fr": "pas de problème",
+    "source": "Leçons N5-S06",
+    "exemple": {
+      "it": "Non c’è problema!",
+      "fr": "Pas de problème !"
+    }
+  },
+  {
+    "id": "expr-120",
+    "expression": "non fa per me",
+    "fr": "ce n'est pas pour moi",
+    "source": "Leçons N81-S10",
+    "exemple": {
+      "it": "Il carnevale non fa per me. Ci sono ricorrenze a cui sono molto più sensibile: il Natale per esempio.",
+      "fr": "Le carnaval, ce n'est pas pour moi. Il y a des fêtes auxquelles je suis bien plus sensible : Noël, par exemple."
+    }
+  },
+  {
+    "id": "expr-121",
+    "expression": "non importa",
+    "fr": "ce n'est pas grave, peu importe",
+    "source": "Leçons N48-S11",
+    "exemple": {
+      "it": "Non importa mica essere un intenditore, è una questione di sensibilità: la musica è un linguaggio universale!",
+      "fr": "Pas besoin d'être un connaisseur, c'est une question de sensibilité : la musique est un langage universel !"
+    }
+  },
+  {
+    "id": "expr-122",
+    "expression": "non vedere l'ora di",
+    "fr": "avoir hâte de",
+    "source": "Leçons N45-S14",
+    "exemple": {
+      "it": "Ottima idea! Non vedo l’ora di parlargli di questa bellissima proposta!",
+      "fr": "Excellente idée ! J'ai hâte de lui parler de cette superbe proposition !"
+    }
+  },
+  {
+    "id": "expr-123",
+    "expression": "ogni tanto",
+    "fr": "de temps en temps",
+    "source": "Leçons N85-S14",
+    "exemple": {
+      "it": "E non sei un po’ triste di non poter mangiare una bistecchina ogni tanto?",
+      "fr": "Et ça ne te rend pas un peu triste de ne pas pouvoir manger un petit steak de temps en temps ?"
+    }
+  },
+  {
+    "id": "expr-124",
+    "expression": "orecchie a sventola",
+    "fr": "oreilles décollées",
+    "source": "Leçons N15-S04",
+    "exemple": {
+      "it": "Sì, proprio quel tipo con la camicia marrone e le orecchie a sventola!",
+      "fr": "Oui, justement ce type avec la chemise marron et les oreilles décollées !"
+    }
+  },
+  {
+    "id": "expr-125",
+    "expression": "per caso",
+    "fr": "par hasard",
+    "source": "Leçons N88-S04",
+    "exemple": {
+      "it": "Del resto anche questa volta, se non avessimo letto il giornale per caso al bar, non l’avremmo saputo.",
+      "fr": "D'ailleurs, cette fois encore, si nous n'avions pas lu le journal par hasard au café, nous ne l'aurions pas su."
+    }
+  },
+  {
+    "id": "expr-126",
+    "expression": "per esempio",
+    "fr": "par exemple",
+    "source": "Leçons N68-S09",
+    "exemple": {
+      "it": "Per esempio, dietro il banco c’è una parete d’arredo realizzata con una magnifica carta da parati",
+      "fr": "Par exemple, derrière le comptoir, il y a un mur décoratif réalisé avec un magnifique papier peint"
+    }
+  },
+  {
+    "id": "expr-127",
+    "expression": "per favore",
+    "fr": "s'il te plaît / s'il vous plaît",
+    "source": "Leçons N5-S01",
+    "exemple": {
+      "it": "Buongiorno, vorrei due biglietti per Milano, per favore.",
+      "fr": "Bonjour, je voudrais deux billets pour Milan, s'il vous plaît."
+    }
+  },
+  {
+    "id": "expr-128",
+    "expression": "per fortuna",
+    "fr": "heureusement",
+    "source": "Leçons N65-S07",
+    "exemple": {
+      "it": "Siccome sono tutte facoltà a numero chiuso, ho già passato il TOLC per le scienze, e per fortuna ho avuto un discreto punteggio,",
+      "fr": "Comme ce sont toutes des facultés à numerus clausus, j'ai déjà passé le TOLC de sciences, et heureusement j'ai eu un score correct,"
+    }
+  },
+  {
+    "id": "expr-129",
+    "expression": "piacere (di conoscerti)",
+    "fr": "enchanté",
+    "source": "Leçons N80-S02",
+    "exemple": {
+      "it": "Piacere, io mi chiamo Luisella! E lui è Fox. Faccia attenzione, è un po’ diffidente verso gli estranei, a volte li morde.",
+      "fr": "Enchantée, je m'appelle Luisella ! Et lui, c'est Fox. Faites attention, il se méfie un peu des étrangers, parfois il les mord."
+    }
+  },
+  {
+    "id": "expr-130",
+    "expression": "piovere a dirotto",
+    "fr": "pleuvoir à verse",
+    "source": "Leçons N74-S06",
+    "exemple": {
+      "it": "No, ero stanco morto e in più pioveva a dirotto, non me la sono sentita.",
+      "fr": "Non, j'étais mort de fatigue et en plus il pleuvait à verse, je n'en ai pas eu le courage."
+    }
+  },
+  {
+    "id": "expr-131",
+    "expression": "posta elettronica",
+    "fr": "courrier électronique",
+    "source": "Leçons N47-S06",
+    "exemple": {
+      "it": "figurati se apre la casella di posta elettronica e legge le mail!",
+      "fr": "alors tu penses, ouvrir sa boîte mail et lire ses messages !"
+    }
+  },
+  {
+    "id": "expr-132",
+    "expression": "prendere il treno / l'autobus …",
+    "fr": "prendre le train / le bus …",
+    "source": "Leçons N18-T04",
+    "exemple": {
+      "it": "Preferisco sempre prendere l’autobus.",
+      "fr": "Je préfère toujours prendre le bus."
+    }
+  },
+  {
+    "id": "expr-133",
+    "expression": "prendere in giro",
+    "fr": "se moquer de",
+    "source": "Leçons N93-S08",
+    "exemple": {
+      "it": "Tutti lo prendevano in giro e un giorno uno dei fratelli gli disse: \"Tu non sei come noi, tu sei diverso!\"",
+      "fr": "Tout le monde se moquait de lui, et un jour un de ses frères lui dit : « Tu n'es pas comme nous, tu es différent ! »"
+    }
+  },
+  {
+    "id": "expr-134",
+    "expression": "prendere un caffè",
+    "fr": "prendre un café",
+    "source": "Leçons N2-S05",
+    "exemple": {
+      "it": "Prendo solo un cappuccino.",
+      "fr": "Je prends juste un cappuccino."
+    }
+  },
+  {
+    "id": "expr-135",
+    "expression": "prima o poi",
+    "fr": "tôt ou tard",
+    "source": "Leçons N66-S12",
+    "exemple": {
+      "it": "Era un lavoretto da nulla, signora, non voglio niente, ma guardi che tutto il suo impianto andrebbe messo a norma, prima o poi dovrà farlo.",
+      "fr": "C'était un petit travail de rien du tout, madame, je ne veux rien, mais attention, toute votre installation devrait être mise aux normes, tôt ou tard vous devrez le faire."
+    }
+  },
+  {
+    "id": "expr-136",
+    "expression": "pronto soccorso",
+    "fr": "urgences (hôpital)",
+    "source": "Leçons N55-S14",
+    "exemple": {
+      "it": "Un giorno mi sono dato un colpo di piccone su un piede e sono finito al pronto soccorso all’ospedale!",
+      "fr": "Un jour, je me suis donné un coup de pioche sur le pied et j'ai fini aux urgences de l'hôpital !"
+    }
+  },
+  {
+    "id": "expr-137",
+    "expression": "punto di vista",
+    "fr": "point de vue",
+    "source": "Leçons N41-S12",
+    "exemple": {
+      "it": "Oh, io non ho particolari pretese da questo punto di vista, almeno all’inizio...",
+      "fr": "Oh, je n'ai pas d'exigences particulières de ce point de vue, du moins au début..."
+    }
+  },
+  {
+    "id": "expr-138",
+    "expression": "qualità della vita",
+    "fr": "qualité de vie",
+    "source": "Leçons N26-S10",
+    "exemple": {
+      "it": "La qualità della vita è migliore: da noi si sta da re!",
+      "fr": "La qualité de vie est meilleure : chez nous, on vit comme des rois !"
+    }
+  },
+  {
+    "id": "expr-139",
+    "expression": "quanti ne abbiamo",
+    "fr": "le combien sommes-nous",
+    "source": "Leçons N22-S01",
+    "exemple": {
+      "it": "Che ora è? Che giorno è? Quanti ne abbiamo?",
+      "fr": "Quelle heure est-il ? Quel jour on est ? On est le combien ?"
+    }
+  },
+  {
+    "id": "expr-140",
+    "expression": "raccolta differenziata",
+    "fr": "tri sélectif",
+    "source": "Leçons N74-S09",
+    "exemple": {
+      "it": "Uffa, che barba, questa raccolta differenziata!",
+      "fr": "Pff, quelle barbe, ce tri sélectif !"
+    }
+  },
+  {
+    "id": "expr-141",
+    "expression": "rompere le scatole",
+    "fr": "casser les pieds",
+    "source": "Leçons N52-S03",
+    "exemple": {
+      "it": "Ma non voglio romperti le scatole con le mie lagne.",
+      "fr": "Mais je ne veux pas t'embêter avec mes jérémiades."
+    },
+    "note": "Familier."
+  },
+  {
+    "id": "expr-142",
+    "expression": "sala da pranzo",
+    "fr": "salle à manger",
+    "source": "Leçons N27-S07",
+    "exemple": {
+      "it": "Abbiamo tre stanze, cioè una sala da pranzo e due camere da letto,",
+      "fr": "Nous avons trois pièces, c'est-à-dire une salle à manger et deux chambres,"
+    }
+  },
+  {
+    "id": "expr-143",
+    "expression": "scale mobili",
+    "fr": "escalator",
+    "source": "Leçons N57-S08",
+    "exemple": {
+      "it": "Dovete salire due rampe di scale mobili, poi prendere il secondo corridoio a destra.",
+      "fr": "Vous devez monter deux volées d'escalators, puis prendre le deuxième couloir à droite."
+    }
+  },
+  {
+    "id": "expr-144",
+    "expression": "sempre dritto",
+    "fr": "tout droit",
+    "source": "Leçons N29-S10",
+    "exemple": {
+      "it": "Prendi viale Cavour, la via alberata di fronte alla fontana, e continua sempre dritto per un chilometro.",
+      "fr": "Prends le boulevard Cavour, l'avenue bordée d'arbres en face de la fontaine, et continue tout droit pendant un kilomètre."
+    }
+  },
+  {
+    "id": "expr-145",
+    "expression": "sentirsela",
+    "fr": "se sentir capable, avoir le courage",
+    "source": "Leçons N74-S06",
+    "exemple": {
+      "it": "No, ero stanco morto e in più pioveva a dirotto, non me la sono sentita.",
+      "fr": "Non, j'étais mort de fatigue et en plus il pleuvait à verse, je n'en ai pas eu le courage."
+    }
+  },
+  {
+    "id": "expr-146",
+    "expression": "sì e no",
+    "fr": "tout au plus, à peine",
+    "source": "Leçons N36-S10",
+    "exemple": {
+      "it": "una passeggiatina da nulla, saranno sì e no cinque chilometri.",
+      "fr": "une petite promenade de rien du tout, ça fera tout au plus cinq kilomètres."
+    }
+  },
+  {
+    "id": "expr-147",
+    "expression": "stare + gérondif",
+    "fr": "être en train de",
+    "source": "Leçons N37-S06",
+    "exemple": {
+      "it": "Sto andando a Varese a trovare uno dei miei figli che ci è andato ad abitare.",
+      "fr": "Je vais à Varèse rendre visite à un de mes fils qui est allé y habiter."
+    },
+    "note": "Forme progressive : sto mangiando = je suis en train de manger."
+  },
+  {
+    "id": "expr-148",
+    "expression": "stare bene / male",
+    "fr": "aller bien / mal",
+    "source": "Leçons N13-S02",
+    "exemple": {
+      "it": "Sto bene, grazie. E lei come sta, signora?",
+      "fr": "Je vais bien, merci. Et vous, comment allez-vous, madame ?"
+    }
+  },
+  {
+    "id": "expr-149",
+    "expression": "stare per",
+    "fr": "être sur le point de",
+    "source": "Leçons N46-S03",
+    "exemple": {
+      "it": "Sto per iscrivere mio figlio Guido al corso di violino",
+      "fr": "Je suis sur le point d'inscrire mon fils Guido au cours de violon"
+    },
+    "note": "Stare per + infinitif."
+  },
+  {
+    "id": "expr-150",
+    "expression": "stretti come sardine",
+    "fr": "serrés comme des sardines",
+    "source": "Leçons N18-S06",
+    "exemple": {
+      "it": "perché dentro i passeggeri sono stretti come delle sardine!",
+      "fr": "parce qu'à l'intérieur les passagers sont serrés comme des sardines !"
+    }
+  },
+  {
+    "id": "expr-151",
+    "expression": "su due piedi",
+    "fr": "au pied levé",
+    "source": "Leçons N89-S14",
+    "exemple": {
+      "it": "E se io, Annachiara, le dessi l’ufficio più grande, quello con la terrazza, lei cosa mi risponderebbe, così su due piedi?",
+      "fr": "Et si, Annachiara, je vous donnais le plus grand bureau, celui avec la terrasse, que me répondriez-vous, là, au pied levé ?"
+    }
+  },
+  {
+    "id": "expr-152",
+    "expression": "tocca a",
+    "fr": "c'est au tour de, c'est à … de",
+    "source": "Leçons N51-S16",
+    "exemple": {
+      "it": "Prima loro hanno aiutato noi, e ora tocca a noi aiutare loro!",
+      "fr": "Avant, ils nous ont aidés, et maintenant c'est à nous de les aider !"
+    }
+  },
+  {
+    "id": "expr-153",
+    "expression": "tutt'a un tratto",
+    "fr": "tout à coup",
+    "source": "Leçons N87-S15",
+    "exemple": {
+      "it": "Insomma, questo armigero della carta da gioco ci corre dietro, finché tutt’a un tratto cade con la faccia a terra, immobile, tramortito.",
+      "fr": "Bref, ce garde de la carte à jouer nous court après, jusqu'à ce que tout à coup il tombe face contre terre, immobile, assommé."
+    }
+  },
+  {
+    "id": "expr-154",
+    "expression": "tutti e due",
+    "fr": "tous les deux",
+    "source": "Leçons N12-S07",
+    "exemple": {
+      "it": "Sì, facciamo la stessa professione, e torniamo tardi tutti e due!",
+      "fr": "Oui, nous faisons le même métier, et nous rentrons tard tous les deux !"
+    }
+  },
+  {
+    "id": "expr-155",
+    "expression": "tutti i gusti sono gusti",
+    "fr": "tous les goûts sont dans la nature",
+    "source": "Leçons N11-S07",
+    "exemple": {
+      "it": "Tutti i gusti sono gusti!",
+      "fr": "Chacun ses goûts !"
+    }
+  },
+  {
+    "id": "expr-156",
+    "expression": "un freddo cane",
+    "fr": "un froid de canard",
+    "source": "Leçons N90-S06",
+    "exemple": {
+      "it": "È vero, in gennaio si è rotta e abbiamo patito un freddo cane per una settimana!",
+      "fr": "C'est vrai, en janvier elle est tombée en panne et nous avons eu un froid de canard pendant une semaine !"
+    },
+    "note": "Littéralement « un froid chien »."
+  },
+  {
+    "id": "expr-157",
+    "expression": "un gioco da ragazzi",
+    "fr": "un jeu d'enfant",
+    "source": "Leçons N99-S07",
+    "exemple": {
+      "it": "Ma certo! Con le loro istruzioni, il montaggio di questi mobili scandinavi è un gioco da ragazzi!",
+      "fr": "Mais bien sûr ! Avec leur notice, le montage de ces meubles scandinaves, c'est un jeu d'enfant !"
+    }
+  },
+  {
+    "id": "expr-158",
+    "expression": "un po'",
+    "fr": "un peu",
+    "source": "Leçons N8-S02",
+    "exemple": {
+      "it": "Solo un po’.",
+      "fr": "Juste un peu."
+    }
+  },
+  {
+    "id": "expr-159",
+    "expression": "un po' di",
+    "fr": "un peu de",
+    "source": "Leçons N16-S02",
+    "exemple": {
+      "it": "Magari! Ho una sete terribile, e anche un po’ di fame.",
+      "fr": "Avec plaisir ! J'ai une soif terrible, et aussi un peu faim."
+    }
+  },
+  {
+    "id": "expr-160",
+    "expression": "un quarto d'ora",
+    "fr": "un quart d'heure",
+    "source": "Leçons N32-S07",
+    "exemple": {
+      "it": "Naturalmente ho dovuto insistere per un quarto d’ora per svegliare il piccolo, che si è alzato in ritardo.",
+      "fr": "Bien sûr, j'ai dû insister un quart d'heure pour réveiller le petit, qui s'est levé en retard."
+    }
+  },
+  {
+    "id": "expr-161",
+    "expression": "un sacco di",
+    "fr": "plein de, beaucoup de",
+    "source": "Leçons N23-S10",
+    "exemple": {
+      "it": "Esco ogni sera e vado a vedere un sacco di spettacoli,",
+      "fr": "Je sors tous les soirs et je vais voir des tas de spectacles,"
+    },
+    "note": "Familier."
+  },
+  {
+    "id": "expr-162",
+    "expression": "una fame da lupo",
+    "fr": "une faim de loup",
+    "source": "Leçons N2-S03",
+    "exemple": {
+      "it": "Anche due! Ho una fame da lupo!",
+      "fr": "Même deux ! J'ai une faim de loup !"
+    },
+    "note": "Équivalent exact du français."
+  },
+  {
+    "id": "expr-163",
+    "expression": "una volta",
+    "fr": "une fois ; autrefois",
+    "source": "Leçons N29-S09",
+    "exemple": {
+      "it": "Capisco, faccio attenzione. Poi, una volta attraversata la piazza, da che parte vado?",
+      "fr": "Je comprends, je ferai attention. Ensuite, une fois la place traversée, de quel côté je vais ?"
+    }
+  },
+  {
+    "id": "expr-164",
+    "expression": "va bene",
+    "fr": "d'accord, ça va",
+    "source": "Leçons N5-S03",
+    "exemple": {
+      "it": "No, va bene la seconda classe, abbiamo pochi soldi!",
+      "fr": "Non, la seconde classe, ça ira, nous n'avons pas beaucoup d'argent !"
+    }
+  },
+  {
+    "id": "expr-165",
+    "expression": "valere la pena",
+    "fr": "valoir la peine",
+    "source": "Leçons N25-S12",
+    "exemple": {
+      "it": "e vale la pena di fare qualche sforzo, no?",
+      "fr": "et ça vaut la peine de faire quelques efforts, non ?"
+    }
+  },
+  {
+    "id": "expr-166",
+    "expression": "visto che",
+    "fr": "vu que, étant donné que",
+    "source": "Leçons N47-S07",
+    "exemple": {
+      "it": "Sarà così, visto che non ho neanche ricevuto la conferma di lettura.",
+      "fr": "Ça doit être ça, vu que je n'ai même pas reçu l'accusé de lecture."
+    }
+  },
+  {
+    "id": "expr-167",
+    "expression": "zucchero filato",
+    "fr": "barbe à papa",
+    "source": "Leçons N73-S14",
+    "exemple": {
+      "it": "Quanta roba! E perché non lo zucchero filato e le caldarroste? Forse esageri un po’...",
+      "fr": "Quelle quantité ! Et pourquoi pas de la barbe à papa et des marrons chauds ? Tu exagères peut-être un peu..."
+    }
+  }
+]

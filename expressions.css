@@ -1,0 +1,15 @@
+/* Same two-column cards and compact rows as the Nihongo dictionary. */
+.expressions-page{font-size:16px}
+.expressions-page .header,.expressions-page #nav,.expressions-page main,.expressions-page footer{max-width:1160px;padding-left:32px;padding-right:32px}
+.expressions-page main{padding-top:40px}
+.expressions-page .header{padding-top:32px;padding-bottom:30px}
+.expressions-page .brand strong{font-size:29px;font-weight:550;letter-spacing:1px}
+.expressions-page .brand small{font-size:10px;letter-spacing:2px}
+.expressions-page .seal{width:59px;height:56px;border-radius:13px;font-size:31px}
+.expressions-page .signature{font-size:16px}
+.expressions-page .tools button,.expressions-page .tools .icon{font-size:23px;padding:7px 11px}
+.expressions-page .navlinks a{font-size:16px;padding:14px 15px}
+.expressions-page h1{font-size:34px;font-weight:400}
+.expressions-page .eyebrow{font-size:11px;letter-spacing:2px;font-weight:600}
+.expressions-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.expression-collection{width:100%;margin:0;color:var(--muted);font-size:14px}.expressions-tools input[type=search]{flex:1 1 280px;min-width:0}.expressions-tools select{max-width:100%;min-width:0}.expressions-tools label{display:flex;align-items:center;gap:6px}.expressions-tools input[type=checkbox]{width:auto}.expression-help{font-size:14px}.expression-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}.expression-card{min-width:0;overflow-wrap:anywhere;padding:22px;background:#fffefb}.expression-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.expression-card .number{font-size:12px;letter-spacing:1px;color:var(--muted)}.expression-card-actions{display:flex;gap:8px;flex-shrink:0}.expression-listen{color:#185f31;min-width:40px;min-height:40px}.expression-card .italian{font-size:var(--italian-size,24px);line-height:1.65;margin:12px 0 4px}.expression-card .fr{font-family:Georgia,"Times New Roman",serif;font-size:21px;font-weight:400;margin:4px 0}.expression-context{margin-top:16px}.expression-context summary{color:#50664b}.expression-context-label{font-size:13px;color:var(--muted);margin-top:16px}.expression-note{font-size:15px}.expression-context a,.expression-card>p>a{text-decoration:underline;color:#3e626b;font-size:14px}.expression-match{font-size:14px;background:#f4f0e4;padding:10px;border-radius:8px}.expression-match mark{background:#f2dfaa}.expression-grid>.empty{grid-column:1/-1}
+@media(max-width:760px){.expression-grid{grid-template-columns:1fr}.expressions-page .header,.expressions-page #nav,.expressions-page main,.expressions-page footer{padding-left:18px;padding-right:18px}.expression-card{padding:18px}.expressions-tools label{width:100%}}

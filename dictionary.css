@@ -1,0 +1,56 @@
+/* Same two-column cards and compact rows as the Nihongo dictionary. */
+.dictionary-page{font-size:16px}
+.dictionary-page .header,.dictionary-page #nav,.dictionary-page main,.dictionary-page footer{max-width:1160px;padding-left:32px;padding-right:32px}
+.dictionary-page main{padding-top:40px}
+.dictionary-page .header{padding-top:32px;padding-bottom:30px}
+.dictionary-page .brand strong{font-size:29px;font-weight:550;letter-spacing:1px}
+.dictionary-page .brand small{font-size:10px;letter-spacing:2px}
+.dictionary-page .seal{width:59px;height:56px;border-radius:13px;font-size:31px}
+.dictionary-page .signature{font-size:16px}
+.dictionary-page .tools button,.dictionary-page .tools .icon{font-size:23px;padding:7px 11px}
+.dictionary-page .navlinks a{font-size:16px;padding:14px 15px}
+.dictionary-page h1{font-size:34px;font-weight:400}
+.dictionary-page .eyebrow{font-size:11px;letter-spacing:2px;font-weight:600}
+.dictionary-filters{gap:10px;margin:26px 0}
+.dictionary-filters input[type=search]{flex:1 1 300px;min-width:200px}
+.dictionary-filters select{background:#fff;min-width:0;font-size:14px;padding:10px}
+#vocab-lesson{width:280px}
+#vocab-category{width:210px}
+.dictionary-favorite-filter{display:flex;align-items:center;gap:8px;font-size:14px;white-space:nowrap}
+.dictionary-range{display:flex;gap:12px;width:100%;order:5}
+.dictionary-range label{display:flex;align-items:center;gap:8px;min-width:0;flex:1}
+.dictionary-range select{width:100%}
+.dictionary-view-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:20px 0 16px;font-size:14px;color:var(--muted)}
+#dictionary-compact{min-height:44px;font-size:14px}
+#dictionary-compact span{border-radius:12px;background:#e2ebdf;padding:3px 7px;margin-left:6px}
+.dictionary-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.dictionary-card{padding:22px 24px;margin:0;border-radius:16px;min-width:0}
+.dictionary-card-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.dictionary-kind{font-size:11px;letter-spacing:1.2px;color:var(--muted)}
+.dictionary-card .fav{font-size:14px;padding:5px 11px;min-height:44px}
+.dictionary-card .italian{font-size:var(--italian-size,24px);line-height:1.65;margin:5px 0 2px}
+.dictionary-card .italian-audio::after{content:' ♪';font: .55em Georgia,serif;color:#aaa49f}
+.dictionary-main .fr{color:#343c38;font-size:calc(var(--italian-size,24px) * .875);margin:3px 0}
+.dictionary-card .note{font-size:14px}
+.dictionary-example{font-size:14px;margin-top:16px}
+.dictionary-example summary{padding:7px 0;min-height:36px}
+.dictionary-example .example-block{padding-top:8px}
+.dictionary-example a{color:#415f66;text-decoration:underline;text-underline-offset:4px}
+.dictionary-grid.dictionary-compact{display:block;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.dictionary-compact .dictionary-card{display:flex;align-items:center;flex-wrap:wrap;gap:5px 14px;border:0;border-top:2px solid #bac5b5;border-radius:0;padding:7px 12px}
+.dictionary-compact .dictionary-card:first-child{border-top:0}
+.dictionary-compact .dictionary-card:nth-child(even){background:#eaf0e6}
+.dictionary-compact .dictionary-card-head{order:2;margin:0}
+.dictionary-compact .dictionary-kind{display:none}
+.dictionary-compact .dictionary-main{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 16px;flex:1;min-width:0}
+.dictionary-compact .italian{font-size:calc(var(--italian-size,24px) * .7);margin:0;line-height:1.4}
+.dictionary-compact .fr{font-size:15px;margin:0}
+.dictionary-compact .fav{min-height:32px;padding:2px 8px}
+.dictionary-compact .note{order:4;flex-basis:100%;margin:0;padding:4px 10px;font-size:13px}
+.dictionary-compact .dictionary-example{order:3;margin:0;font-size:13px}
+.dictionary-compact .dictionary-example[open]{flex-basis:100%;border-top:1px solid var(--line);padding-top:8px}
+.dictionary-compact .dictionary-example summary{padding:0;min-height:32px;display:flex;align-items:center;gap:6px}
+.dictionary-compact .dictionary-example summary::before{content:'▸'}
+.dictionary-compact .dictionary-example[open] summary::before{content:'▾'}
+@media(max-width:900px){.dictionary-grid{grid-template-columns:1fr}.dictionary-page .signature{display:none}.dictionary-range{flex-wrap:wrap}.dictionary-range label{flex-basis:100%}}
+@media(max-width:600px){.dictionary-page .header,.dictionary-page #nav,.dictionary-page main,.dictionary-page footer{padding-left:18px;padding-right:18px}.dictionary-page main{padding-top:26px}.dictionary-filters input[type=search]{flex-basis:100%;min-width:0}#vocab-lesson,#vocab-category{width:100%}.dictionary-card{padding:18px}.dictionary-view-bar{gap:8px}.dictionary-compact .dictionary-card{padding:8px 10px}.dictionary-compact .dictionary-example{flex-basis:100%}}
