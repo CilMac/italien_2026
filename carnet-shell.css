@@ -14,3 +14,9 @@ html{scroll-padding-top:calc(var(--navigation-height,200px) + 16px)}[id^=guide-]
 
 /* Center each single rubric above its own category line. */
 .navigation-dock .navgroup.guide .navlinks,.navigation-dock .navgroup.expressions .navlinks{justify-content:center}
+
+/* One shared page width: switching rubrics must not resize the shell. */
+:root{--carnet-width:1160px;--carnet-gutter:32px}
+html{scrollbar-gutter:stable}
+:root body .header,:root body .navigation-dock #nav,:root body #main,:root body footer,:root body #context-return,:root body #display-panel{max-width:var(--carnet-width);padding-left:var(--carnet-gutter);padding-right:var(--carnet-gutter)}
+@media(max-width:760px){:root{--carnet-gutter:18px}}
