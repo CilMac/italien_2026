@@ -17,7 +17,22 @@ const LessonAudio = (() => {
     const status = document.querySelector('#lesson-audio-status');
     if (status) status.textContent = active ? `${paused ? 'En pause' : 'Écoute'} · ${index + 1} / ${queue.length}` : '';
     document.querySelectorAll('.lesson-card.is-playing').forEach(el => el.classList.remove('is-playing'));
-    if (active && queue[index]?.ref) document.getElementById(queue[index].ref)?.classList.add('is-playing');
+    const card = active && queue[index]?.ref ? document.getElementById(queue[index].ref) : null;
+    card?.classList.add('is-playing');
+    follow(card);
+  }
+
+  // Garde à l'écran la phrase en cours de lecture, sans la cacher sous la barre du haut ni sous le lecteur du bas.
+  let followed = null;
+  function follow(card) {
+    if (!card || card === followed) { if (!card) followed = null; return; }
+    followed = card;
+    const r = card.getBoundingClientRect();
+    const top = (document.querySelector('#context-return:not([hidden])')?.offsetHeight || 0) + 12;
+    const bottom = innerHeight - (document.querySelector('.audio-player')?.offsetHeight || 0) - 30;
+    if (r.top >= top && r.bottom <= bottom) return;
+    const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    card.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' });
   }
 
   function stop() {
