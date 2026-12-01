@@ -2,7 +2,7 @@
   "titre": "Italien",
   "editeur": "Guide de conversation",
   "langue": "fr",
-  "note": "Version structurée : italien et français séparés pour les dialogues et expressions ; transcriptions auxiliaires retirées. Les explications pédagogiques sont conservées. Aucune correction linguistique implicite.",
+  "note": "Version structurée : italien et français séparés pour les dialogues et expressions ; transcriptions auxiliaires retirées. Les explications pédagogiques sont conservées. Aucune correction linguistique implicite. Lexiques « mot [prononciation], sens » regroupés en glossaires italien/français, prononciations des paragraphes retirées (1er décembre 2026).",
   "sommaire": [
     {
       "chapitre": "Page de titre"
@@ -996,7 +996,7 @@
         },
         {
           "type": "paragraphe",
-          "texte": "Attention à l’accent tonique qui remonte d’une syllabe à la 3e personne du pluriel : parlano [parlano], ils/elles parlent.",
+          "texte": "Attention à l’accent tonique qui remonte d’une syllabe à la 3e personne du pluriel : parlano, ils/elles parlent.",
           "source_index": 13
         },
         {
@@ -1348,7 +1348,7 @@
         },
         {
           "type": "paragraphe",
-          "texte": "Observez le pluriel de succo : il succo [il-souko] / i succhi [is-souki]. Les substantifs terminés en -co, -go, -ca ou -ga, prennent un h après le c ou le g pour maintenir le son [k] ou [g] devant le e ou le i. Il y a (bien sûr) quelques exceptions, dont une que vous connaissez : amico [amiko] / amici [amitchi], mais amica [amika] / amiche [amiké].",
+          "texte": "Observez le pluriel de succo : il succo / i succhi. Les substantifs terminés en -co, -go, -ca ou -ga, prennent un h après le c ou le g pour maintenir le son ou devant le e ou le i. Il y a (bien sûr) quelques exceptions, dont une que vous connaissez : amico / amici, mais amica / amiche.",
           "source_index": 9
         },
         {
@@ -4025,7 +4025,7 @@
         },
         {
           "type": "paragraphe",
-          "texte": "La plupart de ces expressions correspondent à notre usage en français. Dans le langage familier, “au revoir !” ou “salut !” se diront simplement Ciao!, [tchao].",
+          "texte": "La plupart de ces expressions correspondent à notre usage en français. Dans le langage familier, “au revoir !” ou “salut !” se diront simplement Ciao!",
           "source_index": 4
         },
         {
@@ -6118,77 +6118,77 @@
         },
         {
           "type": "paragraphe",
-          "texte": "Voici la liste des principaux jours fériés, giorni festivi [djorni féstivi], en Italie et au Tessin (Suisse). Pensez que vous trouverez porte close à ces dates dans les bureaux de poste, les banques et administrations diverses. Les dates ci-dessous sont valables, pour la plupart, à la fois en Italie et en Suisse (surtout au Tessin). La lettre (I) marque les fêtes spécifiques de l’Italie, de même, les lettres (CH) marquent celles de la Suisse.",
+          "texte": "Voici la liste des principaux jours fériés, giorni festivi, en Italie et au Tessin (Suisse). Pensez que vous trouverez porte close à ces dates dans les bureaux de poste, les banques et administrations diverses. Les dates ci-dessous sont valables, pour la plupart, à la fois en Italie et en Suisse (surtout au Tessin). La lettre (I) marque les fêtes spécifiques de l’Italie, de même, les lettres (CH) marquent celles de la Suisse.",
           "source_index": 32
         },
         {
           "type": "paragraphe",
-          "texte": "1er janvier / Nouvel An, Capodanno [kapodano]",
+          "texte": "1er janvier / Nouvel An, Capodanno",
           "source_index": 33
         },
         {
           "type": "paragraphe",
-          "texte": "6 janvier / Épiphanie, Epifania (La Befana) [èpifa nia la bé fana]",
+          "texte": "6 janvier / Épiphanie, Epifania (La Befana)",
           "source_index": 34
         },
         {
           "type": "paragraphe",
-          "texte": "Pâques / Pâques, Pasqua [paskoua] et Lundi de Pâques Lunedì dell’Angelo [lounédi dél- andjélo], littéralement “Lundi de l’Ange”.",
+          "texte": "Pâques / Pâques, Pasqua et Lundi de Pâques Lunedì dell’Angelo, littéralement “Lundi de l’Ange”.",
           "source_index": 35
         },
         {
           "type": "paragraphe",
-          "texte": "25 avril / Libération de l’Italie (1945), Festa della Liberazione [fèsta dèla libératsyoné] (I), date symbolique correspondant à la libération de Milan et Turin.",
+          "texte": "25 avril / Libération de l’Italie (1945), Festa della Liberazione (I), date symbolique correspondant à la libération de Milan et Turin.",
           "source_index": 36
         },
         {
           "type": "paragraphe",
-          "texte": "1er mai / Fête du Travail, Festa del lavoro [ fèsta dél la voro]",
+          "texte": "1er mai / Fête du Travail, Festa del lavoro",
           "source_index": 37
         },
         {
           "type": "paragraphe",
-          "texte": "2 juin / Fête de la République, Festa della Repubblica Italiana (I) [fèsta dèla répoubblika italyana]. Les 2 et 3 juin 1946, le peuple italien choisit la république et exile la famille royale (Casa Savoia [kaza savoya]).",
+          "texte": "2 juin / Fête de la République, Festa della Repubblica Italiana (I). Les 2 et 3 juin 1946, le peuple italien choisit la république et exile la famille royale (Casa Savoia).",
           "source_index": 38
         },
         {
           "type": "paragraphe",
-          "texte": "1er août / Fête nationale suisse, Festa nazionale svizzera (CH) [fèsta natsyonalé zvitséra]. Jour anniversaire du pacte fédéral de la Confédération de 1291 entre les trois cantons fondateurs (Uri, Schwytz, Nidwald).",
+          "texte": "1er août / Fête nationale suisse, Festa nazionale svizzera (CH). Jour anniversaire du pacte fédéral de la Confédération de 1291 entre les trois cantons fondateurs (Uri, Schwytz, Nidwald).",
           "source_index": 39
         },
         {
           "type": "paragraphe",
-          "texte": "15 août / L’Assomption de Marie, Assunzione di Maria in Cielo [assountsyoné di mariya in tchèlo]. Aussi appelé Ferragosto [férragosto] (“Repos d’août”), le 15 août tout le monde va pique-niquer.",
+          "texte": "15 août / L’Assomption de Marie, Assunzione di Maria in Cielo. Aussi appelé Ferragosto (“Repos d’août”), le 15 août tout le monde va pique-niquer.",
           "source_index": 40
         },
         {
           "type": "paragraphe",
-          "texte": "1er novembre / La Toussaint, Ognissanti [onyissanti]",
+          "texte": "1er novembre / La Toussaint, Ognissanti",
           "source_index": 41
         },
         {
           "type": "paragraphe",
-          "texte": "4 novembre / Journée de l’Unité nationale et des forces armées, Giorno dell’Unità Nazionale d’Italia e delle Forze Armate (I) [djorno dél ounita natsyonalé d-italya é dèlé fortsé armaté]. Commémore la fin de la Première Guerre mondiale pour l’Italie.",
+          "texte": "4 novembre / Journée de l’Unité nationale et des forces armées, Giorno dell’Unità Nazionale d’Italia e delle Forze Armate (I). Commémore la fin de la Première Guerre mondiale pour l’Italie.",
           "source_index": 42
         },
         {
           "type": "paragraphe",
-          "texte": "8 décembre / L’Immaculée Conception, Immacolata Concezione [imakolata kontchétsyoné].",
+          "texte": "8 décembre / L’Immaculée Conception, Immacolata Concezione.",
           "source_index": 43
         },
         {
           "type": "paragraphe",
-          "texte": "24-25 décembre / Veille de Noël, Vigilia di Natale [vi djilya di na talé] et Noël, Natale [natalé]",
+          "texte": "24-25 décembre / Veille de Noël, Vigilia di Natale et Noël, Natale",
           "source_index": 44
         },
         {
           "type": "paragraphe",
-          "texte": "26 décembre / Saint-étienne, Santo Stefano [santo stè fano]",
+          "texte": "26 décembre / Saint-étienne, Santo Stefano",
           "source_index": 45
         },
         {
           "type": "paragraphe",
-          "texte": "31 décembre / Saint-Sylvestre, San Silvestro [san silvèstro]",
+          "texte": "31 décembre / Saint-Sylvestre, San Silvestro",
           "source_index": 46
         }
       ]
@@ -6914,7 +6914,7 @@
         },
         {
           "type": "paragraphe",
-          "texte": "La plupart des phrases concernant le train (horaires, durée, correspondances) est valable aussi pour l’autocar ; il suffit de remplacer le mot treno par il pullman [il-poulman] ou la corriera [la kor ryè ra], l’autocar.",
+          "texte": "La plupart des phrases concernant le train (horaires, durée, correspondances) est valable aussi pour l’autocar ; il suffit de remplacer le mot treno par il pullman ou la corriera, l’autocar.",
           "source_index": 68
         },
         {
@@ -7603,7 +7603,7 @@
         },
         {
           "type": "paragraphe",
-          "texte": "Pour le métro on peut utiliser deux mots : il metrò [il métro] (m.) ou la metro [la métro] (f.), abrégé de la metropolitana [la métropolitana]. On trouve un métro à Rome, à Milan et à Gênes.",
+          "texte": "Pour le métro on peut utiliser deux mots : il metrò (m.) ou la metro (f.), abrégé de la metropolitana. On trouve un métro à Rome, à Milan et à Gênes.",
           "source_index": 9
         },
         {
@@ -7905,7 +7905,7 @@
         },
         {
           "type": "paragraphe",
-          "texte": "Vous identifierez le bureau de poste grâce à la mention Poste Italiane [posté italyané] (texte bleu sur fond jaune) ou Posta Svizzera [posta zvitséra] (texte noir sur fond jaune).",
+          "texte": "Vous identifierez le bureau de poste grâce à la mention Poste Italiane (texte bleu sur fond jaune) ou Posta Svizzera (texte noir sur fond jaune).",
           "source_index": 42
         },
         {
@@ -8481,7 +8481,7 @@
         },
         {
           "type": "paragraphe",
-          "texte": "Si vous pratiquez la randonnée (escursionismo [éskoursyonizmo] ) :",
+          "texte": "Si vous pratiquez la randonnée (escursionismo) :",
           "source_index": 3
         },
         {
@@ -10126,34 +10126,46 @@
           "source_index": 1
         },
         {
-          "type": "paragraphe",
-          "texte": "mensa [mènsa], cantine, restaurant (d’entreprise, universitaire)",
-          "source_index": 2
-        },
-        {
-          "type": "paragraphe",
-          "texte": "osteria [ostériya], restaurant populaire",
-          "source_index": 3
-        },
-        {
-          "type": "paragraphe",
-          "texte": "pizzeria [pitsériya], pizzeria",
-          "source_index": 4
-        },
-        {
-          "type": "paragraphe",
-          "texte": "ristorante [ristoranté], restaurant (service à table)",
-          "source_index": 5
-        },
-        {
-          "type": "paragraphe",
-          "texte": "tavola calda [tavolakalda], cafétéria (service à table)",
-          "source_index": 6
-        },
-        {
-          "type": "paragraphe",
-          "texte": "trattoria [tratoriya], petit restaurant de spécialités locales",
-          "source_index": 7
+          "type": "glossaire",
+          "source_index": 2,
+          "lignes": [
+            {
+              "id": "guide-word-46-2",
+              "italien": "mensa",
+              "francais": "cantine, restaurant (d’entreprise, universitaire)",
+              "source_index": 2
+            },
+            {
+              "id": "guide-word-46-3",
+              "italien": "osteria",
+              "francais": "restaurant populaire",
+              "source_index": 3
+            },
+            {
+              "id": "guide-word-46-4",
+              "italien": "pizzeria",
+              "francais": "pizzeria",
+              "source_index": 4
+            },
+            {
+              "id": "guide-word-46-5",
+              "italien": "ristorante",
+              "francais": "restaurant (service à table)",
+              "source_index": 5
+            },
+            {
+              "id": "guide-word-46-6",
+              "italien": "tavola calda",
+              "francais": "cafétéria (service à table)",
+              "source_index": 6
+            },
+            {
+              "id": "guide-word-46-7",
+              "italien": "trattoria",
+              "francais": "petit restaurant de spécialités locales",
+              "source_index": 7
+            }
+          ]
         },
         {
           "type": "titre_section",
@@ -10541,69 +10553,88 @@
           "source_index": 56
         },
         {
-          "type": "paragraphe",
-          "texte": "- acquacotta [akkouakota], soupe à base de tomates, poivrons, céleri, œufs, artichauts ou champignons",
-          "source_index": 57
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- antipasti misti [antipasti misti], hors-d’œuvres variés (crudités, charcuterie…)",
-          "source_index": 58
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- bruschettà [brouskèta], pain grillé, huile d’olive, sel, ail",
-          "source_index": 59
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- caponata palermitana [kaponata palèrmitana], hors-d’œuvre à base d’aubergines",
-          "source_index": 60
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cazzimperio [katsimpèrio], légumes crus, frais, trempés dans une vinaigrette (huile d’olive)",
-          "source_index": 61
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- mesciüa [mèchua], soupe de céréales et pois chiches",
-          "source_index": 62
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- millecosedde [milèkossédè], soupe copieuse avec des légumes verts, des légumes secs et de petites pâtes",
-          "source_index": 63
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- minestrone [minèstronè], soupe de légumes",
-          "source_index": 64
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- pancotto [pankoto], soupe de pain bouilli, de fromage, d’œufs et de tomates fraîches",
-          "source_index": 65
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- paparot [paparot], soupe aux épinards et au maïs",
-          "source_index": 66
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- ribollita [ribolita], soupe de légumes remise sur le feu et épaissie",
-          "source_index": 67
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- sopa [sopa], bouillon de viande, pigeon, fromage et pain",
-          "source_index": 68
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- straciatella [stratchatèla], bouillon aux œufs",
-          "source_index": 69
+          "type": "glossaire",
+          "source_index": 57,
+          "lignes": [
+            {
+              "id": "guide-word-46-57",
+              "italien": "acquacotta",
+              "francais": "soupe à base de tomates, poivrons, céleri, œufs, artichauts ou champignons",
+              "source_index": 57
+            },
+            {
+              "id": "guide-word-46-58",
+              "italien": "antipasti misti",
+              "francais": "hors-d’œuvres variés (crudités, charcuterie…)",
+              "source_index": 58
+            },
+            {
+              "id": "guide-word-46-59",
+              "italien": "bruschettà",
+              "francais": "pain grillé, huile d’olive, sel, ail",
+              "source_index": 59
+            },
+            {
+              "id": "guide-word-46-60",
+              "italien": "caponata palermitana",
+              "francais": "hors-d’œuvre à base d’aubergines",
+              "source_index": 60
+            },
+            {
+              "id": "guide-word-46-61",
+              "italien": "cazzimperio",
+              "francais": "légumes crus, frais, trempés dans une vinaigrette (huile d’olive)",
+              "source_index": 61
+            },
+            {
+              "id": "guide-word-46-62",
+              "italien": "mesciüa",
+              "francais": "soupe de céréales et pois chiches",
+              "source_index": 62
+            },
+            {
+              "id": "guide-word-46-63",
+              "italien": "millecosedde",
+              "francais": "soupe copieuse avec des légumes verts, des légumes secs et de petites pâtes",
+              "source_index": 63
+            },
+            {
+              "id": "guide-word-46-64",
+              "italien": "minestrone",
+              "francais": "soupe de légumes",
+              "source_index": 64
+            },
+            {
+              "id": "guide-word-46-65",
+              "italien": "pancotto",
+              "francais": "soupe de pain bouilli, de fromage, d’œufs et de tomates fraîches",
+              "source_index": 65
+            },
+            {
+              "id": "guide-word-46-66",
+              "italien": "paparot",
+              "francais": "soupe aux épinards et au maïs",
+              "source_index": 66
+            },
+            {
+              "id": "guide-word-46-67",
+              "italien": "ribollita",
+              "francais": "soupe de légumes remise sur le feu et épaissie",
+              "source_index": 67
+            },
+            {
+              "id": "guide-word-46-68",
+              "italien": "sopa",
+              "francais": "bouillon de viande, pigeon, fromage et pain",
+              "source_index": 68
+            },
+            {
+              "id": "guide-word-46-69",
+              "italien": "straciatella",
+              "francais": "bouillon aux œufs",
+              "source_index": 69
+            }
+          ]
         },
         {
           "type": "titre_section",
@@ -10611,149 +10642,184 @@
           "source_index": 70
         },
         {
-          "type": "paragraphe",
-          "texte": "- abbacchio [abbakyo], agneau (de lait)",
-          "source_index": 71
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- abbacchio a scottadito [abbakyo a skotadito], côtelettes d’agneau à la poêle",
-          "source_index": 72
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- animelle [animèlè], ris d’agneau",
-          "source_index": 73
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- arancini [arantchini], croquettes de riz farcies à la viande",
-          "source_index": 74
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- batsoà [batsoua], pieds de porc désossés et frits",
-          "source_index": 75
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- braciolone (napoletano) [bratcholonè (napolètano)], bœuf roulé avec une farce au jambon et provolone (fromage)",
-          "source_index": 76
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- bresaola [brèzaola], viande de bœuf dégraissée, salée, poivrée, épicée",
-          "source_index": 77
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- burtléina [bourtlèyïna], sorte d’omelette à base de lard et d’oignons",
-          "source_index": 78
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- carbonada [karbonada], ragoût de bœuf avec de la polenta",
-          "source_index": 79
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- carne trita(ta) [karnè trita(ta)], viande hachée",
-          "source_index": 80
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- carpaccio [karpatcho], fines tranches de viande crue",
-          "source_index": 81
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- coietas [koiyètas], viande de bœuf roulée et farcie",
-          "source_index": 82
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cotechinata [kotèchinata], rouleaux de couenne farcis d’ail, de persil et de lardons, cuits avec de la sauce tomate",
-          "source_index": 83
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cutturiddi [koutouriddi], (agneau) préparation à base de tomates, oignons, céleri",
-          "source_index": 84
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- favata [favata], plat à base de fèves, saucisses, tomates et fines herbes",
-          "source_index": 85
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- finanziera [finantsièra], plat de viande (veau, agneau volaille) avec des champignons",
-          "source_index": 86
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- fregnacce [frènyatchè], crêpes farcies (viande, légumes)",
-          "source_index": 87
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- jota [yota], soupe à base de haricots, de chou, de pommes de terre et de couenne de porc fumé",
-          "source_index": 88
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- mozzetta [modzèta], charcuterie à base de cuissot de chèvre de montagne ou de chamois, salée et séchée",
-          "source_index": 89
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- ossobuco milanese [ossobouko milanézé], ragoût à base de jarret de veau",
-          "source_index": 90
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- piccata [pikata], veau servi avec une sauce au citron et au marsala",
-          "source_index": 91
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- polpette [polpètè], boulettes de viande",
-          "source_index": 92
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- porchetta [porkèta], cochon de lait au four ou au gril",
-          "source_index": 93
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- sanguinaccio [sangouinatcho], boudin noir préparé avec du sang de porc, des olives et du cacao",
-          "source_index": 94
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- scottiglia [skotilya], daube à la sauce tomate",
-          "source_index": 95
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- stracotto [strakoto], bœuf en civet",
-          "source_index": 96
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- stufatino [stoufatino], veau en daube cuit avec des tomates et des épices",
-          "source_index": 97
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- torcinelli [tortchinèli], abats d’agneau ou de chevreau en daube",
-          "source_index": 98
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- zampetto, zampone [dzampèto], pied de porc, d’agneau ou de veau",
-          "source_index": 99
+          "type": "glossaire",
+          "source_index": 71,
+          "lignes": [
+            {
+              "id": "guide-word-46-71",
+              "italien": "abbacchio",
+              "francais": "agneau (de lait)",
+              "source_index": 71
+            },
+            {
+              "id": "guide-word-46-72",
+              "italien": "abbacchio a scottadito",
+              "francais": "côtelettes d’agneau à la poêle",
+              "source_index": 72
+            },
+            {
+              "id": "guide-word-46-73",
+              "italien": "animelle",
+              "francais": "ris d’agneau",
+              "source_index": 73
+            },
+            {
+              "id": "guide-word-46-74",
+              "italien": "arancini",
+              "francais": "croquettes de riz farcies à la viande",
+              "source_index": 74
+            },
+            {
+              "id": "guide-word-46-75",
+              "italien": "batsoà",
+              "francais": "pieds de porc désossés et frits",
+              "source_index": 75
+            },
+            {
+              "id": "guide-word-46-76",
+              "italien": "braciolone (napoletano)",
+              "francais": "bœuf roulé avec une farce au jambon et provolone (fromage)",
+              "source_index": 76
+            },
+            {
+              "id": "guide-word-46-77",
+              "italien": "bresaola",
+              "francais": "viande de bœuf dégraissée, salée, poivrée, épicée",
+              "source_index": 77
+            },
+            {
+              "id": "guide-word-46-78",
+              "italien": "burtléina",
+              "francais": "sorte d’omelette à base de lard et d’oignons",
+              "source_index": 78
+            },
+            {
+              "id": "guide-word-46-79",
+              "italien": "carbonada",
+              "francais": "ragoût de bœuf avec de la polenta",
+              "source_index": 79
+            },
+            {
+              "id": "guide-word-46-80",
+              "italien": "carne trita(ta)",
+              "francais": "viande hachée",
+              "source_index": 80
+            },
+            {
+              "id": "guide-word-46-81",
+              "italien": "carpaccio",
+              "francais": "fines tranches de viande crue",
+              "source_index": 81
+            },
+            {
+              "id": "guide-word-46-82",
+              "italien": "coietas",
+              "francais": "viande de bœuf roulée et farcie",
+              "source_index": 82
+            },
+            {
+              "id": "guide-word-46-83",
+              "italien": "cotechinata",
+              "francais": "rouleaux de couenne farcis d’ail, de persil et de lardons, cuits avec de la sauce tomate",
+              "source_index": 83
+            },
+            {
+              "id": "guide-word-46-84",
+              "italien": "cutturiddi",
+              "francais": "(agneau) préparation à base de tomates, oignons, céleri",
+              "source_index": 84
+            },
+            {
+              "id": "guide-word-46-85",
+              "italien": "favata",
+              "francais": "plat à base de fèves, saucisses, tomates et fines herbes",
+              "source_index": 85
+            },
+            {
+              "id": "guide-word-46-86",
+              "italien": "finanziera",
+              "francais": "plat de viande (veau, agneau volaille) avec des champignons",
+              "source_index": 86
+            },
+            {
+              "id": "guide-word-46-87",
+              "italien": "fregnacce",
+              "francais": "crêpes farcies (viande, légumes)",
+              "source_index": 87
+            },
+            {
+              "id": "guide-word-46-88",
+              "italien": "jota",
+              "francais": "soupe à base de haricots, de chou, de pommes de terre et de couenne de porc fumé",
+              "source_index": 88
+            },
+            {
+              "id": "guide-word-46-89",
+              "italien": "mozzetta",
+              "francais": "charcuterie à base de cuissot de chèvre de montagne ou de chamois, salée et séchée",
+              "source_index": 89
+            },
+            {
+              "id": "guide-word-46-90",
+              "italien": "ossobuco milanese",
+              "francais": "ragoût à base de jarret de veau",
+              "source_index": 90
+            },
+            {
+              "id": "guide-word-46-91",
+              "italien": "piccata",
+              "francais": "veau servi avec une sauce au citron et au marsala",
+              "source_index": 91
+            },
+            {
+              "id": "guide-word-46-92",
+              "italien": "polpette",
+              "francais": "boulettes de viande",
+              "source_index": 92
+            },
+            {
+              "id": "guide-word-46-93",
+              "italien": "porchetta",
+              "francais": "cochon de lait au four ou au gril",
+              "source_index": 93
+            },
+            {
+              "id": "guide-word-46-94",
+              "italien": "sanguinaccio",
+              "francais": "boudin noir préparé avec du sang de porc, des olives et du cacao",
+              "source_index": 94
+            },
+            {
+              "id": "guide-word-46-95",
+              "italien": "scottiglia",
+              "francais": "daube à la sauce tomate",
+              "source_index": 95
+            },
+            {
+              "id": "guide-word-46-96",
+              "italien": "stracotto",
+              "francais": "bœuf en civet",
+              "source_index": 96
+            },
+            {
+              "id": "guide-word-46-97",
+              "italien": "stufatino",
+              "francais": "veau en daube cuit avec des tomates et des épices",
+              "source_index": 97
+            },
+            {
+              "id": "guide-word-46-98",
+              "italien": "torcinelli",
+              "francais": "abats d’agneau ou de chevreau en daube",
+              "source_index": 98
+            },
+            {
+              "id": "guide-word-46-99",
+              "italien": "zampetto, zampone",
+              "francais": "pied de porc, d’agneau ou de veau",
+              "source_index": 99
+            }
+          ]
         },
         {
           "type": "titre_section",
@@ -10761,39 +10827,52 @@
           "source_index": 100
         },
         {
-          "type": "paragraphe",
-          "texte": "- acquapazza [akkouapatsa], poissons (soupe ou pochés)",
-          "source_index": 101
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- baccalà [bakkala], morue séchée",
-          "source_index": 102
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- bianchetti [bianchèti], petits poissons frits",
-          "source_index": 103
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cassola [kassola], soupe de poisson (Sardaigne)",
-          "source_index": 104
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- impepata di cozze [impèpata di kotsè], poisson préparé avec des moules et du citron",
-          "source_index": 105
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- scampi [skampi], petites langoustines",
-          "source_index": 106
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- stoccafisso [stokkafisso], stockfisch (morue séchée à l’air)",
-          "source_index": 107
+          "type": "glossaire",
+          "source_index": 101,
+          "lignes": [
+            {
+              "id": "guide-word-46-101",
+              "italien": "acquapazza",
+              "francais": "poissons (soupe ou pochés)",
+              "source_index": 101
+            },
+            {
+              "id": "guide-word-46-102",
+              "italien": "baccalà",
+              "francais": "morue séchée",
+              "source_index": 102
+            },
+            {
+              "id": "guide-word-46-103",
+              "italien": "bianchetti",
+              "francais": "petits poissons frits",
+              "source_index": 103
+            },
+            {
+              "id": "guide-word-46-104",
+              "italien": "cassola",
+              "francais": "soupe de poisson (Sardaigne)",
+              "source_index": 104
+            },
+            {
+              "id": "guide-word-46-105",
+              "italien": "impepata di cozze",
+              "francais": "poisson préparé avec des moules et du citron",
+              "source_index": 105
+            },
+            {
+              "id": "guide-word-46-106",
+              "italien": "scampi",
+              "francais": "petites langoustines",
+              "source_index": 106
+            },
+            {
+              "id": "guide-word-46-107",
+              "italien": "stoccafisso",
+              "francais": "stockfisch (morue séchée à l’air)",
+              "source_index": 107
+            }
+          ]
         },
         {
           "type": "titre_section",
@@ -10802,178 +10881,218 @@
         },
         {
           "type": "paragraphe",
-          "texte": "Outre les célèbres ravioli [ravyoli] - traditionnellement farcis de viande, de parmesan et de chapelure-, ou encore les maccaroni [makèroni], spaghetti [spaguèti] ou penne [pènè] que l’on utilise couramment par-delà les frontières italiennes, voici un aperçu des spécialités à découvrir absolument :",
+          "texte": "Outre les célèbres ravioli - traditionnellement farcis de viande, de parmesan et de chapelure-, ou encore les maccaroni, spaghetti ou penne que l’on utilise couramment par-delà les frontières italiennes, voici un aperçu des spécialités à découvrir absolument :",
           "source_index": 109
         },
         {
-          "type": "paragraphe",
-          "texte": "- agnolini, agnolotti [anyolini, anyoloti], raviolis ronds farcis",
-          "source_index": 110
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- bucatini [boukatini], pâtes en forme de petits tubes",
-          "source_index": 111
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- caciuni [katchouni], gros raviolis",
-          "source_index": 112
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cannaroni [kanaroni], pâtes en forme de gros tubes",
-          "source_index": 113
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- capelli d’angelo [kapèli d-anndjélo], pâtes “cheveux d’ange”",
-          "source_index": 114
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cappelletti, cappellacci [kapèlèti, kapèlatchi], sortes de raviolis",
-          "source_index": 115
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- casoncelli [kadzontchèli], sortes de raviolis en forme de papillon",
-          "source_index": 116
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cavatelli [kavatèli], pâtes en forme de gnocchis",
-          "source_index": 117
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- conchiglie [konkilyè], coquillettes",
-          "source_index": 118
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- culurgione [koulourdjonè], sorte de raviolis sardes",
-          "source_index": 119
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- ditali(ni) di fa [ditali(ni) di fa], macaronis pour potage",
-          "source_index": 120
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- focaccia [fokatcha], sorte de pizza blanche (pâte levée), huile d’olive et aromates",
-          "source_index": 121
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- fregola [frègola], billes de pâte (Sardaigne)",
-          "source_index": 122
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- garganelli [garganèli], pâtes en forme de cigarette",
-          "source_index": 123
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- gnocchi [nyoki], petites quenelles (farine, pommes de terre)",
-          "source_index": 124
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- laganelle [laganèlè], larges feuilles de pâtes, servies dans une soupe aux haricots",
-          "source_index": 125
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- maltagliati [maltalyati], pâtes découpées irrégulièrement",
-          "source_index": 126
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- marille [marilè], pâtes à la forme excentrique, censées retenir un maximum de sauce",
-          "source_index": 127
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- marubini [maroubini], pâtes farcies de pain grillé, de parmesan, de courge et d’œufs",
-          "source_index": 128
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- orecchiette [orèkyètè], pâtes artisanales en forme de coquille, servies avec des légumes et de l’huile d’olive ou une copieuse sauce bolognaise",
-          "source_index": 129
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- paniscia novarese [panicha novarézé], riz accompagné d’oignons, de saucisses et de soupe",
-          "source_index": 130
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- panzerotti [pandzèroti], pâtes ou pâtisseries en forme de demi-lune",
-          "source_index": 131
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- pappardelle [papardèlè], larges rubans de pâtes",
-          "source_index": 132
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- pasta filante [pasta filantè], pâtes avec du fromage fondu",
-          "source_index": 133
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- pettole [pètolè], rubans de pâtes faits maison, longs et minces",
-          "source_index": 134
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- piccagge [pikadjé], pâtes en longs rubans servies avec du pesto ou une sauce aux artichauts et aux champignons",
-          "source_index": 135
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- pici [pitchi], pâtes fraîches qui ressemblent à d’épais spaghettis",
-          "source_index": 136
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- pizzoccheri [pitsokèri], pâtes courtes au blé noir servies avec des choux et des pommes de terre",
-          "source_index": 137
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- rotolo [rotolo], pâte pliée en deux, farcie d’épinard, de ricotta ou de viande",
-          "source_index": 138
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- sardenaria [sardènarya], pizza de San Remo",
-          "source_index": 139
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- stringozzi [stringotsi], pâtes courtes à la sauce tomate ou à la sauce bolognaise",
-          "source_index": 140
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- tubetti [toubèti], pâtes en forme de petits tubes",
-          "source_index": 141
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- vincisgrassi [vintchisgrassi], sortes de lasagnes au four",
-          "source_index": 142
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- ziti [dziti], longues pâtes épaisses et creuses",
-          "source_index": 143
+          "type": "glossaire",
+          "source_index": 110,
+          "lignes": [
+            {
+              "id": "guide-word-46-110",
+              "italien": "agnolini, agnolotti",
+              "francais": "raviolis ronds farcis",
+              "source_index": 110
+            },
+            {
+              "id": "guide-word-46-111",
+              "italien": "bucatini",
+              "francais": "pâtes en forme de petits tubes",
+              "source_index": 111
+            },
+            {
+              "id": "guide-word-46-112",
+              "italien": "caciuni",
+              "francais": "gros raviolis",
+              "source_index": 112
+            },
+            {
+              "id": "guide-word-46-113",
+              "italien": "cannaroni",
+              "francais": "pâtes en forme de gros tubes",
+              "source_index": 113
+            },
+            {
+              "id": "guide-word-46-114",
+              "italien": "capelli d’angelo",
+              "francais": "pâtes “cheveux d’ange”",
+              "source_index": 114
+            },
+            {
+              "id": "guide-word-46-115",
+              "italien": "cappelletti, cappellacci",
+              "francais": "sortes de raviolis",
+              "source_index": 115
+            },
+            {
+              "id": "guide-word-46-116",
+              "italien": "casoncelli",
+              "francais": "sortes de raviolis en forme de papillon",
+              "source_index": 116
+            },
+            {
+              "id": "guide-word-46-117",
+              "italien": "cavatelli",
+              "francais": "pâtes en forme de gnocchis",
+              "source_index": 117
+            },
+            {
+              "id": "guide-word-46-118",
+              "italien": "conchiglie",
+              "francais": "coquillettes",
+              "source_index": 118
+            },
+            {
+              "id": "guide-word-46-119",
+              "italien": "culurgione",
+              "francais": "sorte de raviolis sardes",
+              "source_index": 119
+            },
+            {
+              "id": "guide-word-46-120",
+              "italien": "ditali(ni) di fa",
+              "francais": "macaronis pour potage",
+              "source_index": 120
+            },
+            {
+              "id": "guide-word-46-121",
+              "italien": "focaccia",
+              "francais": "sorte de pizza blanche (pâte levée), huile d’olive et aromates",
+              "source_index": 121
+            },
+            {
+              "id": "guide-word-46-122",
+              "italien": "fregola",
+              "francais": "billes de pâte (Sardaigne)",
+              "source_index": 122
+            },
+            {
+              "id": "guide-word-46-123",
+              "italien": "garganelli",
+              "francais": "pâtes en forme de cigarette",
+              "source_index": 123
+            },
+            {
+              "id": "guide-word-46-124",
+              "italien": "gnocchi",
+              "francais": "petites quenelles (farine, pommes de terre)",
+              "source_index": 124
+            },
+            {
+              "id": "guide-word-46-125",
+              "italien": "laganelle",
+              "francais": "larges feuilles de pâtes, servies dans une soupe aux haricots",
+              "source_index": 125
+            },
+            {
+              "id": "guide-word-46-126",
+              "italien": "maltagliati",
+              "francais": "pâtes découpées irrégulièrement",
+              "source_index": 126
+            },
+            {
+              "id": "guide-word-46-127",
+              "italien": "marille",
+              "francais": "pâtes à la forme excentrique, censées retenir un maximum de sauce",
+              "source_index": 127
+            },
+            {
+              "id": "guide-word-46-128",
+              "italien": "marubini",
+              "francais": "pâtes farcies de pain grillé, de parmesan, de courge et d’œufs",
+              "source_index": 128
+            },
+            {
+              "id": "guide-word-46-129",
+              "italien": "orecchiette",
+              "francais": "pâtes artisanales en forme de coquille, servies avec des légumes et de l’huile d’olive ou une copieuse sauce bolognaise",
+              "source_index": 129
+            },
+            {
+              "id": "guide-word-46-130",
+              "italien": "paniscia novarese",
+              "francais": "riz accompagné d’oignons, de saucisses et de soupe",
+              "source_index": 130
+            },
+            {
+              "id": "guide-word-46-131",
+              "italien": "panzerotti",
+              "francais": "pâtes ou pâtisseries en forme de demi-lune",
+              "source_index": 131
+            },
+            {
+              "id": "guide-word-46-132",
+              "italien": "pappardelle",
+              "francais": "larges rubans de pâtes",
+              "source_index": 132
+            },
+            {
+              "id": "guide-word-46-133",
+              "italien": "pasta filante",
+              "francais": "pâtes avec du fromage fondu",
+              "source_index": 133
+            },
+            {
+              "id": "guide-word-46-134",
+              "italien": "pettole",
+              "francais": "rubans de pâtes faits maison, longs et minces",
+              "source_index": 134
+            },
+            {
+              "id": "guide-word-46-135",
+              "italien": "piccagge",
+              "francais": "pâtes en longs rubans servies avec du pesto ou une sauce aux artichauts et aux champignons",
+              "source_index": 135
+            },
+            {
+              "id": "guide-word-46-136",
+              "italien": "pici",
+              "francais": "pâtes fraîches qui ressemblent à d’épais spaghettis",
+              "source_index": 136
+            },
+            {
+              "id": "guide-word-46-137",
+              "italien": "pizzoccheri",
+              "francais": "pâtes courtes au blé noir servies avec des choux et des pommes de terre",
+              "source_index": 137
+            },
+            {
+              "id": "guide-word-46-138",
+              "italien": "rotolo",
+              "francais": "pâte pliée en deux, farcie d’épinard, de ricotta ou de viande",
+              "source_index": 138
+            },
+            {
+              "id": "guide-word-46-139",
+              "italien": "sardenaria",
+              "francais": "pizza de San Remo",
+              "source_index": 139
+            },
+            {
+              "id": "guide-word-46-140",
+              "italien": "stringozzi",
+              "francais": "pâtes courtes à la sauce tomate ou à la sauce bolognaise",
+              "source_index": 140
+            },
+            {
+              "id": "guide-word-46-141",
+              "italien": "tubetti",
+              "francais": "pâtes en forme de petits tubes",
+              "source_index": 141
+            },
+            {
+              "id": "guide-word-46-142",
+              "italien": "vincisgrassi",
+              "francais": "sortes de lasagnes au four",
+              "source_index": 142
+            },
+            {
+              "id": "guide-word-46-143",
+              "italien": "ziti",
+              "francais": "longues pâtes épaisses et creuses",
+              "source_index": 143
+            }
+          ]
         },
         {
           "type": "titre_section",
@@ -10981,74 +11100,94 @@
           "source_index": 144
         },
         {
-          "type": "paragraphe",
-          "texte": "- caponet [kaponèt], choux farcis",
-          "source_index": 145
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- ciammotta / cianfotta [tchamota / tchanfota], sorte de ratatouille",
-          "source_index": 146
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- ciaudedda [tchaoudèdda], plat de légumes (artichauts, oignons, pommes de terre) et fromage",
-          "source_index": 147
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cibuddau [tchiboudaou], plat à base d’oignons (Sardaigne)",
-          "source_index": 148
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- ciceri e tria [tchitchèri è triya], pois chiches et nouilles",
-          "source_index": 149
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- crocchette [krokètè], croquettes de pommes de terre",
-          "source_index": 150
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- erbazzone [èrbatsonè], tourte aux épinards",
-          "source_index": 151
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- favata [favata], plat à base de fèves, saucisses, tomates et fines herbes",
-          "source_index": 152
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- fiori di zucca [fiori di dzoukka], fleurs de courges ou de courgettes farcies et frites",
-          "source_index": 153
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- infarinata [infarinata], sorte de polenta en soupe, ou frite en tranches, avec différents types de viandes et de légumes",
-          "source_index": 154
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- impanada [impanada], tourte aux légumes et à la viande ou au poisson",
-          "source_index": 155
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- malfatti [malfati], boulettes aux épinards préparées avec des œufs et du fromage",
-          "source_index": 156
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- mesta e fasoi [mèsta è fazoï], polenta cuite avec des haricots",
-          "source_index": 157
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- peperonata [pèpèronata], poivrons, oignons et tomates cuits à l’huile d’olive",
-          "source_index": 158
+          "type": "glossaire",
+          "source_index": 145,
+          "lignes": [
+            {
+              "id": "guide-word-46-145",
+              "italien": "caponet",
+              "francais": "choux farcis",
+              "source_index": 145
+            },
+            {
+              "id": "guide-word-46-146",
+              "italien": "ciammotta / cianfotta",
+              "francais": "sorte de ratatouille",
+              "source_index": 146
+            },
+            {
+              "id": "guide-word-46-147",
+              "italien": "ciaudedda",
+              "francais": "plat de légumes (artichauts, oignons, pommes de terre) et fromage",
+              "source_index": 147
+            },
+            {
+              "id": "guide-word-46-148",
+              "italien": "cibuddau",
+              "francais": "plat à base d’oignons (Sardaigne)",
+              "source_index": 148
+            },
+            {
+              "id": "guide-word-46-149",
+              "italien": "ciceri e tria",
+              "francais": "pois chiches et nouilles",
+              "source_index": 149
+            },
+            {
+              "id": "guide-word-46-150",
+              "italien": "crocchette",
+              "francais": "croquettes de pommes de terre",
+              "source_index": 150
+            },
+            {
+              "id": "guide-word-46-151",
+              "italien": "erbazzone",
+              "francais": "tourte aux épinards",
+              "source_index": 151
+            },
+            {
+              "id": "guide-word-46-152",
+              "italien": "favata",
+              "francais": "plat à base de fèves, saucisses, tomates et fines herbes",
+              "source_index": 152
+            },
+            {
+              "id": "guide-word-46-153",
+              "italien": "fiori di zucca",
+              "francais": "fleurs de courges ou de courgettes farcies et frites",
+              "source_index": 153
+            },
+            {
+              "id": "guide-word-46-154",
+              "italien": "infarinata",
+              "francais": "sorte de polenta en soupe, ou frite en tranches, avec différents types de viandes et de légumes",
+              "source_index": 154
+            },
+            {
+              "id": "guide-word-46-155",
+              "italien": "impanada",
+              "francais": "tourte aux légumes et à la viande ou au poisson",
+              "source_index": 155
+            },
+            {
+              "id": "guide-word-46-156",
+              "italien": "malfatti",
+              "francais": "boulettes aux épinards préparées avec des œufs et du fromage",
+              "source_index": 156
+            },
+            {
+              "id": "guide-word-46-157",
+              "italien": "mesta e fasoi",
+              "francais": "polenta cuite avec des haricots",
+              "source_index": 157
+            },
+            {
+              "id": "guide-word-46-158",
+              "italien": "peperonata",
+              "francais": "poivrons, oignons et tomates cuits à l’huile d’olive",
+              "source_index": 158
+            }
+          ]
         },
         {
           "type": "titre_section",
@@ -11056,134 +11195,166 @@
           "source_index": 159
         },
         {
-          "type": "paragraphe",
-          "texte": "- amaretti [amarèti], biscuits aux amandes (macarons)",
-          "source_index": 160
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- bisciola [bichola], gâteau aux fruits secs",
-          "source_index": 161
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- bonet [bonèt], dessert au chocolat et rhum avec macarons",
-          "source_index": 162
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- bostrengo [bostrèngo], gâteau à base de riz, chocolat et pignons",
-          "source_index": 163
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- brut e bòn (brutti ma buoni) [brutéboun(brouti ma bouoni)], macarons à base d’amandes et de noisettes",
-          "source_index": 164
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- budino [boudino], sorte de flan",
-          "source_index": 165
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- bussolà [boussola], gâteau (biscuit de Savoie)",
-          "source_index": 166
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cannoli [kannoli], tuiles fourrées",
-          "source_index": 167
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cantucci, cantuccini [kantoutchi, kantoutchini], biscuits aux amandes trempés accompagnés de vin de dessert (vin santo)",
-          "source_index": 168
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cassata alla siciliana [kassata ala sitchiliana], cassata sicilienne (gâteau au chocolat à base de ricotta et de génoise)",
-          "source_index": 169
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cavallucci [kavaloutchi], biscuits toscans aux noisettes et épices",
-          "source_index": 170
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- chinulille [kinoulilé], chaussons farcis à base de ricotta, cannelle, jaunes d’œufs, citron",
-          "source_index": 171
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- colomba [kolomba], gâteau de Pâques (type panettone) en forme de colombe",
-          "source_index": 172
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cornetto [kornèto], croissant (généralement fourré)",
-          "source_index": 173
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- crostoli / galani [krostoli / galani], sortes de bugnes",
-          "source_index": 174
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- fiadoni alla trentina [fyadoni ala tréntina], gâteaux fourrés aux amandes, au miel, à la cannelle et au rhum",
-          "source_index": 175
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- offelle [offèlè], biscuits en forme de navette",
-          "source_index": 176
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- Ossi da Morto [ossi da morto], “os de mort” - biscuits très croustillants",
-          "source_index": 177
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- panelle [panèlè], beignets à la farine de pois chiches",
-          "source_index": 178
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- panforte [panfortè], gâteau dur avec des amandes, des fruits et des épices",
-          "source_index": 179
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- papassinas [papassinas], petits gâteaux en forme de cône",
-          "source_index": 180
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- pastini di mandorle [pastini di mandorlè], gâteaux aux amandes et aux abricots",
-          "source_index": 181
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- ricciarelli [ritcharèli], biscuits aux amandes",
-          "source_index": 182
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- sebadas [sèbadas], gros raviolis ronds au fromage et au miel",
-          "source_index": 183
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- tiramisù [tiramissou], biscuits de Savoie ou “savoiardi” trempés dans du café et disposés en couches avec du mascarpone, puis saupoudrés de cacao",
-          "source_index": 184
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- nocciollelle [notcholèlé], gâteaux aux noisettes",
-          "source_index": 185
+          "type": "glossaire",
+          "source_index": 160,
+          "lignes": [
+            {
+              "id": "guide-word-46-160",
+              "italien": "amaretti",
+              "francais": "biscuits aux amandes (macarons)",
+              "source_index": 160
+            },
+            {
+              "id": "guide-word-46-161",
+              "italien": "bisciola",
+              "francais": "gâteau aux fruits secs",
+              "source_index": 161
+            },
+            {
+              "id": "guide-word-46-162",
+              "italien": "bonet",
+              "francais": "dessert au chocolat et rhum avec macarons",
+              "source_index": 162
+            },
+            {
+              "id": "guide-word-46-163",
+              "italien": "bostrengo",
+              "francais": "gâteau à base de riz, chocolat et pignons",
+              "source_index": 163
+            },
+            {
+              "id": "guide-word-46-164",
+              "italien": "brut e bòn (brutti ma buoni)",
+              "francais": "macarons à base d’amandes et de noisettes",
+              "source_index": 164
+            },
+            {
+              "id": "guide-word-46-165",
+              "italien": "budino",
+              "francais": "sorte de flan",
+              "source_index": 165
+            },
+            {
+              "id": "guide-word-46-166",
+              "italien": "bussolà",
+              "francais": "gâteau (biscuit de Savoie)",
+              "source_index": 166
+            },
+            {
+              "id": "guide-word-46-167",
+              "italien": "cannoli",
+              "francais": "tuiles fourrées",
+              "source_index": 167
+            },
+            {
+              "id": "guide-word-46-168",
+              "italien": "cantucci, cantuccini",
+              "francais": "biscuits aux amandes trempés accompagnés de vin de dessert (vin santo)",
+              "source_index": 168
+            },
+            {
+              "id": "guide-word-46-169",
+              "italien": "cassata alla siciliana",
+              "francais": "cassata sicilienne (gâteau au chocolat à base de ricotta et de génoise)",
+              "source_index": 169
+            },
+            {
+              "id": "guide-word-46-170",
+              "italien": "cavallucci",
+              "francais": "biscuits toscans aux noisettes et épices",
+              "source_index": 170
+            },
+            {
+              "id": "guide-word-46-171",
+              "italien": "chinulille",
+              "francais": "chaussons farcis à base de ricotta, cannelle, jaunes d’œufs, citron",
+              "source_index": 171
+            },
+            {
+              "id": "guide-word-46-172",
+              "italien": "colomba",
+              "francais": "gâteau de Pâques (type panettone) en forme de colombe",
+              "source_index": 172
+            },
+            {
+              "id": "guide-word-46-173",
+              "italien": "cornetto",
+              "francais": "croissant (généralement fourré)",
+              "source_index": 173
+            },
+            {
+              "id": "guide-word-46-174",
+              "italien": "crostoli / galani",
+              "francais": "sortes de bugnes",
+              "source_index": 174
+            },
+            {
+              "id": "guide-word-46-175",
+              "italien": "fiadoni alla trentina",
+              "francais": "gâteaux fourrés aux amandes, au miel, à la cannelle et au rhum",
+              "source_index": 175
+            },
+            {
+              "id": "guide-word-46-176",
+              "italien": "offelle",
+              "francais": "biscuits en forme de navette",
+              "source_index": 176
+            },
+            {
+              "id": "guide-word-46-177",
+              "italien": "Ossi da Morto",
+              "francais": "“os de mort” - biscuits très croustillants",
+              "source_index": 177
+            },
+            {
+              "id": "guide-word-46-178",
+              "italien": "panelle",
+              "francais": "beignets à la farine de pois chiches",
+              "source_index": 178
+            },
+            {
+              "id": "guide-word-46-179",
+              "italien": "panforte",
+              "francais": "gâteau dur avec des amandes, des fruits et des épices",
+              "source_index": 179
+            },
+            {
+              "id": "guide-word-46-180",
+              "italien": "papassinas",
+              "francais": "petits gâteaux en forme de cône",
+              "source_index": 180
+            },
+            {
+              "id": "guide-word-46-181",
+              "italien": "pastini di mandorle",
+              "francais": "gâteaux aux amandes et aux abricots",
+              "source_index": 181
+            },
+            {
+              "id": "guide-word-46-182",
+              "italien": "ricciarelli",
+              "francais": "biscuits aux amandes",
+              "source_index": 182
+            },
+            {
+              "id": "guide-word-46-183",
+              "italien": "sebadas",
+              "francais": "gros raviolis ronds au fromage et au miel",
+              "source_index": 183
+            },
+            {
+              "id": "guide-word-46-184",
+              "italien": "tiramisù",
+              "francais": "biscuits de Savoie ou “savoiardi” trempés dans du café et disposés en couches avec du mascarpone, puis saupoudrés de cacao",
+              "source_index": 184
+            },
+            {
+              "id": "guide-word-46-185",
+              "italien": "nocciollelle",
+              "francais": "gâteaux aux noisettes",
+              "source_index": 185
+            }
+          ]
         },
         {
           "type": "titre_section",
@@ -12008,309 +12179,376 @@
           "source_index": 207
         },
         {
-          "type": "paragraphe",
-          "texte": "- abruzzese [abroutsèzé], sauce à base de saucisson sec",
-          "source_index": 208
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- aglio [alyo], ail",
-          "source_index": 209
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- aglio e olio [alyo è olyo], sauce à l’ail et à l’huile d’olive",
-          "source_index": 210
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- amatriciana (all’ ~) [al-amatritchana], sauce tomate et petit salé",
-          "source_index": 211
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- arrabbiata (all’ ~) [al-arrabyata], sauce tomate épicée à l’ail et aux piments",
-          "source_index": 212
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- bagnetto verde [banyèto vèrdé], sauce à base de persil et d’ail",
-          "source_index": 213
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- basilico [baziliko], basilic",
-          "source_index": 214
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- besciamella [bèchiamèla], béchamel",
-          "source_index": 215
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- bolognese (alla ~) [ala bolonyèzé], sauce à la tomate et à la viande de bœuf",
-          "source_index": 216
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- boscaiola di funghi porcini [boskayola di foungui portchini], sauce à base de viande de bœuf et de porc, champignons, huile d’olive, tomates, oignon, ail et poivrons",
-          "source_index": 217
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- brodo (in ~) [im brodo], au bouillon",
-          "source_index": 218
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cacciatora (alla ~) [ala katchatora], façon “chasseur”",
-          "source_index": 219
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cannella [kanèla], cannelle",
-          "source_index": 220
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- capperi [kapèri], câpres",
-          "source_index": 221
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- caprese [kaprèzé], avec de la mozzarella, des tomates et du basilic",
-          "source_index": 222
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cartoccio [kartotcho], méthode de cuisson où le poisson, le poulet ou le gibier est cuit dans du papier d’aluminium",
-          "source_index": 223
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- casalinga (alla ~) [ala kazalinga], “façon maison”",
-          "source_index": 224
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- chitarra (alla ~) [ala kitarra], sorte de sauce bolognaise",
-          "source_index": 225
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cognà [konyâ], sauce à base de raisins, de pommes, de poires et de fruits secs",
-          "source_index": 226
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- con bagnet verd [kom banyét vérd], avec une sauce verte (persil et ail)",
-          "source_index": 227
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- condimento [kondimènto], assaisonnement",
-          "source_index": 228
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- cren [krèn], raifort",
-          "source_index": 229
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- diavola (alla ~) [ala dyavola], plat épicé",
-          "source_index": 230
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- diavolicchio [diavolikyo], piment rouge",
-          "source_index": 231
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- erbe [èrbè], fines herbes",
-          "source_index": 232
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- fiorentina (alla ~) [ala fyoréntina], avec des épinards",
-          "source_index": 233
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- funghi (ai ~) [aï foungui], avec des champignons",
-          "source_index": 234
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- genovese (alla ~) [ala djénovèzé], sauce à base d’huile d’olive, d’ail et de fines herbes",
-          "source_index": 235
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- mantecato [mantékato], servi avec une purée",
-          "source_index": 236
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- marchigiana (alla ~) [ala markidjana], (sardines) marinées au four",
-          "source_index": 237
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- marinara (alla ~) [ala marinara], garniture au poisson ou aux fruits de mer",
-          "source_index": 238
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- milanese (alla ~) [ala milanèzé], escalope de veau panée, cuite au beurre, à la poêle",
-          "source_index": 239
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- misto /-a [misto /-a], mixte",
-          "source_index": 240
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- moscata [moskata], noix muscade",
-          "source_index": 241
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- napoletana (alla ~) [ala napolétana], sauce à base de tomates et d’ail",
-          "source_index": 242
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- nero (al ~) [al nèro], au noir de seiche",
-          "source_index": 243
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- olio (d’oliva) [olyo(d’oliva)], huile (d’olive)",
-          "source_index": 244
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- olive [olivè], olives",
-          "source_index": 245
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- pepe [pèpè], poivre",
-          "source_index": 246
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- peperoncini [pèpèrontchini], piment",
-          "source_index": 247
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- pesto [pèsto], sauce préparée avec du basilic frais, des pignons, de l’huile d’olive, de l’ail, du fromage et du sel",
-          "source_index": 248
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- piemontese (alla ~) [ala pyémontèzé], avec du vin blanc (et des truffes)",
-          "source_index": 249
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- pinoli [pinoli], pignons",
-          "source_index": 250
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- pizzaiola (alla ~) [ala pitsayola], sauce tomate à l’ail, à l’origan et à l’huile d’olive",
-          "source_index": 251
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- pomodoro (al ~) [al pomodoro], sauce tomate",
-          "source_index": 252
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- rafano [rafano], raifort",
-          "source_index": 253
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- romana (alla ~) [ala romana], avec une sauce tomate",
-          "source_index": 254
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- salsa [salsa], sauce",
-          "source_index": 255
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- saor, in [in saor], marinade pour poisson aigre-douce",
-          "source_index": 256
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- sbirraglia (alla ~) [ala zbirralya], avec du blanc de poulet",
-          "source_index": 257
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- scabeccio / scapece (in ~) [in-zgabètcho / skapètché], à l’escabèche (ail et vinaigre)",
-          "source_index": 258
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- senape [sènapè], moutarde",
-          "source_index": 259
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- siciliana (alla ~) [ala sitchilyana], à base d’ail, aubergines, anchois, olives, câpres et tomates",
-          "source_index": 260
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- sott’aceti [sot’atchèti], petits légumes marinés",
-          "source_index": 261
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- sott’olio [sot’olyo], petits légumes à l’huile",
-          "source_index": 262
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- spezie [spètziè], épices",
-          "source_index": 263
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- tòcco di carne [tôkko di karnè], sauce à base de veau",
-          "source_index": 264
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- tonnato [tonnato], sauce au thon, aux câpres et aux anchois",
-          "source_index": 265
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- trevisana (alla ~) [ala trévizana], avec de la saucisse ou du foie de poulet",
-          "source_index": 266
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- valdostana (alla ~) [ala valdostana], pané(e) avec du fromage fondu",
-          "source_index": 267
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- zenzero [dzèndzèro], gingembre",
-          "source_index": 268
+          "type": "glossaire",
+          "source_index": 208,
+          "lignes": [
+            {
+              "id": "guide-word-46-208",
+              "italien": "abruzzese",
+              "francais": "sauce à base de saucisson sec",
+              "source_index": 208
+            },
+            {
+              "id": "guide-word-46-209",
+              "italien": "aglio",
+              "francais": "ail",
+              "source_index": 209
+            },
+            {
+              "id": "guide-word-46-210",
+              "italien": "aglio e olio",
+              "francais": "sauce à l’ail et à l’huile d’olive",
+              "source_index": 210
+            },
+            {
+              "id": "guide-word-46-211",
+              "italien": "amatriciana (all’ ~)",
+              "francais": "sauce tomate et petit salé",
+              "source_index": 211
+            },
+            {
+              "id": "guide-word-46-212",
+              "italien": "arrabbiata (all’ ~)",
+              "francais": "sauce tomate épicée à l’ail et aux piments",
+              "source_index": 212
+            },
+            {
+              "id": "guide-word-46-213",
+              "italien": "bagnetto verde",
+              "francais": "sauce à base de persil et d’ail",
+              "source_index": 213
+            },
+            {
+              "id": "guide-word-46-214",
+              "italien": "basilico",
+              "francais": "basilic",
+              "source_index": 214
+            },
+            {
+              "id": "guide-word-46-215",
+              "italien": "besciamella",
+              "francais": "béchamel",
+              "source_index": 215
+            },
+            {
+              "id": "guide-word-46-216",
+              "italien": "bolognese (alla ~)",
+              "francais": "sauce à la tomate et à la viande de bœuf",
+              "source_index": 216
+            },
+            {
+              "id": "guide-word-46-217",
+              "italien": "boscaiola di funghi porcini",
+              "francais": "sauce à base de viande de bœuf et de porc, champignons, huile d’olive, tomates, oignon, ail et poivrons",
+              "source_index": 217
+            },
+            {
+              "id": "guide-word-46-218",
+              "italien": "brodo (in ~)",
+              "francais": "au bouillon",
+              "source_index": 218
+            },
+            {
+              "id": "guide-word-46-219",
+              "italien": "cacciatora (alla ~)",
+              "francais": "façon “chasseur”",
+              "source_index": 219
+            },
+            {
+              "id": "guide-word-46-220",
+              "italien": "cannella",
+              "francais": "cannelle",
+              "source_index": 220
+            },
+            {
+              "id": "guide-word-46-221",
+              "italien": "capperi",
+              "francais": "câpres",
+              "source_index": 221
+            },
+            {
+              "id": "guide-word-46-222",
+              "italien": "caprese",
+              "francais": "avec de la mozzarella, des tomates et du basilic",
+              "source_index": 222
+            },
+            {
+              "id": "guide-word-46-223",
+              "italien": "cartoccio",
+              "francais": "méthode de cuisson où le poisson, le poulet ou le gibier est cuit dans du papier d’aluminium",
+              "source_index": 223
+            },
+            {
+              "id": "guide-word-46-224",
+              "italien": "casalinga (alla ~)",
+              "francais": "“façon maison”",
+              "source_index": 224
+            },
+            {
+              "id": "guide-word-46-225",
+              "italien": "chitarra (alla ~)",
+              "francais": "sorte de sauce bolognaise",
+              "source_index": 225
+            },
+            {
+              "id": "guide-word-46-226",
+              "italien": "cognà",
+              "francais": "sauce à base de raisins, de pommes, de poires et de fruits secs",
+              "source_index": 226
+            },
+            {
+              "id": "guide-word-46-227",
+              "italien": "con bagnet verd",
+              "francais": "avec une sauce verte (persil et ail)",
+              "source_index": 227
+            },
+            {
+              "id": "guide-word-46-228",
+              "italien": "condimento",
+              "francais": "assaisonnement",
+              "source_index": 228
+            },
+            {
+              "id": "guide-word-46-229",
+              "italien": "cren",
+              "francais": "raifort",
+              "source_index": 229
+            },
+            {
+              "id": "guide-word-46-230",
+              "italien": "diavola (alla ~)",
+              "francais": "plat épicé",
+              "source_index": 230
+            },
+            {
+              "id": "guide-word-46-231",
+              "italien": "diavolicchio",
+              "francais": "piment rouge",
+              "source_index": 231
+            },
+            {
+              "id": "guide-word-46-232",
+              "italien": "erbe",
+              "francais": "fines herbes",
+              "source_index": 232
+            },
+            {
+              "id": "guide-word-46-233",
+              "italien": "fiorentina (alla ~)",
+              "francais": "avec des épinards",
+              "source_index": 233
+            },
+            {
+              "id": "guide-word-46-234",
+              "italien": "funghi (ai ~)",
+              "francais": "avec des champignons",
+              "source_index": 234
+            },
+            {
+              "id": "guide-word-46-235",
+              "italien": "genovese (alla ~)",
+              "francais": "sauce à base d’huile d’olive, d’ail et de fines herbes",
+              "source_index": 235
+            },
+            {
+              "id": "guide-word-46-236",
+              "italien": "mantecato",
+              "francais": "servi avec une purée",
+              "source_index": 236
+            },
+            {
+              "id": "guide-word-46-237",
+              "italien": "marchigiana (alla ~)",
+              "francais": "(sardines) marinées au four",
+              "source_index": 237
+            },
+            {
+              "id": "guide-word-46-238",
+              "italien": "marinara (alla ~)",
+              "francais": "garniture au poisson ou aux fruits de mer",
+              "source_index": 238
+            },
+            {
+              "id": "guide-word-46-239",
+              "italien": "milanese (alla ~)",
+              "francais": "escalope de veau panée, cuite au beurre, à la poêle",
+              "source_index": 239
+            },
+            {
+              "id": "guide-word-46-240",
+              "italien": "misto /-a",
+              "francais": "mixte",
+              "source_index": 240
+            },
+            {
+              "id": "guide-word-46-241",
+              "italien": "moscata",
+              "francais": "noix muscade",
+              "source_index": 241
+            },
+            {
+              "id": "guide-word-46-242",
+              "italien": "napoletana (alla ~)",
+              "francais": "sauce à base de tomates et d’ail",
+              "source_index": 242
+            },
+            {
+              "id": "guide-word-46-243",
+              "italien": "nero (al ~)",
+              "francais": "au noir de seiche",
+              "source_index": 243
+            },
+            {
+              "id": "guide-word-46-244",
+              "italien": "olio (d’oliva)",
+              "francais": "huile (d’olive)",
+              "source_index": 244
+            },
+            {
+              "id": "guide-word-46-245",
+              "italien": "olive",
+              "francais": "olives",
+              "source_index": 245
+            },
+            {
+              "id": "guide-word-46-246",
+              "italien": "pepe",
+              "francais": "poivre",
+              "source_index": 246
+            },
+            {
+              "id": "guide-word-46-247",
+              "italien": "peperoncini",
+              "francais": "piment",
+              "source_index": 247
+            },
+            {
+              "id": "guide-word-46-248",
+              "italien": "pesto",
+              "francais": "sauce préparée avec du basilic frais, des pignons, de l’huile d’olive, de l’ail, du fromage et du sel",
+              "source_index": 248
+            },
+            {
+              "id": "guide-word-46-249",
+              "italien": "piemontese (alla ~)",
+              "francais": "avec du vin blanc (et des truffes)",
+              "source_index": 249
+            },
+            {
+              "id": "guide-word-46-250",
+              "italien": "pinoli",
+              "francais": "pignons",
+              "source_index": 250
+            },
+            {
+              "id": "guide-word-46-251",
+              "italien": "pizzaiola (alla ~)",
+              "francais": "sauce tomate à l’ail, à l’origan et à l’huile d’olive",
+              "source_index": 251
+            },
+            {
+              "id": "guide-word-46-252",
+              "italien": "pomodoro (al ~)",
+              "francais": "sauce tomate",
+              "source_index": 252
+            },
+            {
+              "id": "guide-word-46-253",
+              "italien": "rafano",
+              "francais": "raifort",
+              "source_index": 253
+            },
+            {
+              "id": "guide-word-46-254",
+              "italien": "romana (alla ~)",
+              "francais": "avec une sauce tomate",
+              "source_index": 254
+            },
+            {
+              "id": "guide-word-46-255",
+              "italien": "salsa",
+              "francais": "sauce",
+              "source_index": 255
+            },
+            {
+              "id": "guide-word-46-256",
+              "italien": "saor, in",
+              "francais": "marinade pour poisson aigre-douce",
+              "source_index": 256
+            },
+            {
+              "id": "guide-word-46-257",
+              "italien": "sbirraglia (alla ~)",
+              "francais": "avec du blanc de poulet",
+              "source_index": 257
+            },
+            {
+              "id": "guide-word-46-258",
+              "italien": "scabeccio / scapece (in ~)",
+              "francais": "à l’escabèche (ail et vinaigre)",
+              "source_index": 258
+            },
+            {
+              "id": "guide-word-46-259",
+              "italien": "senape",
+              "francais": "moutarde",
+              "source_index": 259
+            },
+            {
+              "id": "guide-word-46-260",
+              "italien": "siciliana (alla ~)",
+              "francais": "à base d’ail, aubergines, anchois, olives, câpres et tomates",
+              "source_index": 260
+            },
+            {
+              "id": "guide-word-46-261",
+              "italien": "sott’aceti",
+              "francais": "petits légumes marinés",
+              "source_index": 261
+            },
+            {
+              "id": "guide-word-46-262",
+              "italien": "sott’olio",
+              "francais": "petits légumes à l’huile",
+              "source_index": 262
+            },
+            {
+              "id": "guide-word-46-263",
+              "italien": "spezie",
+              "francais": "épices",
+              "source_index": 263
+            },
+            {
+              "id": "guide-word-46-264",
+              "italien": "tòcco di carne",
+              "francais": "sauce à base de veau",
+              "source_index": 264
+            },
+            {
+              "id": "guide-word-46-265",
+              "italien": "tonnato",
+              "francais": "sauce au thon, aux câpres et aux anchois",
+              "source_index": 265
+            },
+            {
+              "id": "guide-word-46-266",
+              "italien": "trevisana (alla ~)",
+              "francais": "avec de la saucisse ou du foie de poulet",
+              "source_index": 266
+            },
+            {
+              "id": "guide-word-46-267",
+              "italien": "valdostana (alla ~)",
+              "francais": "pané(e) avec du fromage fondu",
+              "source_index": 267
+            },
+            {
+              "id": "guide-word-46-268",
+              "italien": "zenzero",
+              "francais": "gingembre",
+              "source_index": 268
+            }
+          ]
         },
         {
           "type": "titre_section",
@@ -12323,189 +12561,232 @@
           "source_index": 270
         },
         {
-          "type": "paragraphe",
-          "texte": "- asiago [azyago], fromage à pâte dure",
-          "source_index": 271
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- Bel Paese [bél paézé], fromage à pâte molle, un peu crèmeux",
-          "source_index": 272
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- bitto [bito], fromage lombard (vache)",
-          "source_index": 273
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- bocconcini [bokontchini], mozzarella",
-          "source_index": 274
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- bra [bra], fromage doux",
-          "source_index": 275
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- branzi [brandzi], fromage à pâte molle",
-          "source_index": 276
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- bross (bruss) [bross (brouss)], préparation à base de fromage de chèvre, grappa, huile d’olive, poivre, piments",
-          "source_index": 277
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- caciocavallo [katchokavalo], fromage au lait de vache",
-          "source_index": 278
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- caciotta [katchiota], fromage doux à pâte demi-molle",
-          "source_index": 279
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- capra [kapra], fromage de chèvre",
-          "source_index": 280
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- caprino [kaprino], fromage de chèvre à pâte molle",
-          "source_index": 281
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- castelmagno [kastèlmanyo], fromage bleu",
-          "source_index": 282
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- crescenza [krèchèntsa], fromage frais",
-          "source_index": 283
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- dolcelatte [doltchèlatè], fromage bleu",
-          "source_index": 284
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- fior di latte [fior di latè], fromage frais crémeux",
-          "source_index": 285
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- fonduta [fondouta], fondue de fromage",
-          "source_index": 286
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- fontina [fontina], fromage à pâte molle",
-          "source_index": 287
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- formaggio [formadjo], fromage",
-          "source_index": 288
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- gorgonzola [gorgondzola], fromage bleu",
-          "source_index": 289
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- grana (padana) [grana (padana)], fromage à pâte dure, qui ressemble au parmesan",
-          "source_index": 290
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- mascarpone [maskarponè], fromage à pâte molle, très crémeux",
-          "source_index": 291
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- montasio [montazio], fromage à pâte pressée",
-          "source_index": 292
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- mozzarella di bufala [motsarèla di boufala], fromage au lait de bufflonne",
-          "source_index": 293
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- nostrano [nostrano], fromage à pâte pressée, produit artisanal",
-          "source_index": 294
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- parmigiano (reggiano) [parmidjano (rèdjano)], parmesan, parfois appelé “grana”",
-          "source_index": 295
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- pecorino (romano) [pèkorino (romano)], fromage de brebis épicé à pâte dure",
-          "source_index": 296
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- provola [provola], fromage de lait de vache et de buflonne, à pâte demi-dure",
-          "source_index": 297
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- provolone [provolonè], fromage de vache savoureux à pâte demi-molle",
-          "source_index": 298
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- quartirolo [kouartirolo], fromage à pâte molle, doux et délicat",
-          "source_index": 299
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- ricotta [rikota], fromage frais de brebis",
-          "source_index": 300
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- robiola [robiola], fromage de vache doux",
-          "source_index": 301
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- scamorza [skamordza], fromage frais type mozzarella (fumé)",
-          "source_index": 302
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- stracchino [strakino], fromage frais délicat",
-          "source_index": 303
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- taleggio [talèdjo], fromage frais, gras, avec une petite croûte",
-          "source_index": 304
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- tornino [tornino], fromage frais",
-          "source_index": 305
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- tosella [tozéla], fromage frais frit",
-          "source_index": 306
-        },
-        {
-          "type": "paragraphe",
-          "texte": "- manteca [mantèka], boulettes de fromage frais farcies de beurre",
-          "source_index": 307
+          "type": "glossaire",
+          "source_index": 271,
+          "lignes": [
+            {
+              "id": "guide-word-46-271",
+              "italien": "asiago",
+              "francais": "fromage à pâte dure",
+              "source_index": 271
+            },
+            {
+              "id": "guide-word-46-272",
+              "italien": "Bel Paese",
+              "francais": "fromage à pâte molle, un peu crèmeux",
+              "source_index": 272
+            },
+            {
+              "id": "guide-word-46-273",
+              "italien": "bitto",
+              "francais": "fromage lombard (vache)",
+              "source_index": 273
+            },
+            {
+              "id": "guide-word-46-274",
+              "italien": "bocconcini",
+              "francais": "mozzarella",
+              "source_index": 274
+            },
+            {
+              "id": "guide-word-46-275",
+              "italien": "bra",
+              "francais": "fromage doux",
+              "source_index": 275
+            },
+            {
+              "id": "guide-word-46-276",
+              "italien": "branzi",
+              "francais": "fromage à pâte molle",
+              "source_index": 276
+            },
+            {
+              "id": "guide-word-46-277",
+              "italien": "bross (bruss)",
+              "francais": "préparation à base de fromage de chèvre, grappa, huile d’olive, poivre, piments",
+              "source_index": 277
+            },
+            {
+              "id": "guide-word-46-278",
+              "italien": "caciocavallo",
+              "francais": "fromage au lait de vache",
+              "source_index": 278
+            },
+            {
+              "id": "guide-word-46-279",
+              "italien": "caciotta",
+              "francais": "fromage doux à pâte demi-molle",
+              "source_index": 279
+            },
+            {
+              "id": "guide-word-46-280",
+              "italien": "capra",
+              "francais": "fromage de chèvre",
+              "source_index": 280
+            },
+            {
+              "id": "guide-word-46-281",
+              "italien": "caprino",
+              "francais": "fromage de chèvre à pâte molle",
+              "source_index": 281
+            },
+            {
+              "id": "guide-word-46-282",
+              "italien": "castelmagno",
+              "francais": "fromage bleu",
+              "source_index": 282
+            },
+            {
+              "id": "guide-word-46-283",
+              "italien": "crescenza",
+              "francais": "fromage frais",
+              "source_index": 283
+            },
+            {
+              "id": "guide-word-46-284",
+              "italien": "dolcelatte",
+              "francais": "fromage bleu",
+              "source_index": 284
+            },
+            {
+              "id": "guide-word-46-285",
+              "italien": "fior di latte",
+              "francais": "fromage frais crémeux",
+              "source_index": 285
+            },
+            {
+              "id": "guide-word-46-286",
+              "italien": "fonduta",
+              "francais": "fondue de fromage",
+              "source_index": 286
+            },
+            {
+              "id": "guide-word-46-287",
+              "italien": "fontina",
+              "francais": "fromage à pâte molle",
+              "source_index": 287
+            },
+            {
+              "id": "guide-word-46-288",
+              "italien": "formaggio",
+              "francais": "fromage",
+              "source_index": 288
+            },
+            {
+              "id": "guide-word-46-289",
+              "italien": "gorgonzola",
+              "francais": "fromage bleu",
+              "source_index": 289
+            },
+            {
+              "id": "guide-word-46-290",
+              "italien": "grana (padana)",
+              "francais": "fromage à pâte dure, qui ressemble au parmesan",
+              "source_index": 290
+            },
+            {
+              "id": "guide-word-46-291",
+              "italien": "mascarpone",
+              "francais": "fromage à pâte molle, très crémeux",
+              "source_index": 291
+            },
+            {
+              "id": "guide-word-46-292",
+              "italien": "montasio",
+              "francais": "fromage à pâte pressée",
+              "source_index": 292
+            },
+            {
+              "id": "guide-word-46-293",
+              "italien": "mozzarella di bufala",
+              "francais": "fromage au lait de bufflonne",
+              "source_index": 293
+            },
+            {
+              "id": "guide-word-46-294",
+              "italien": "nostrano",
+              "francais": "fromage à pâte pressée, produit artisanal",
+              "source_index": 294
+            },
+            {
+              "id": "guide-word-46-295",
+              "italien": "parmigiano (reggiano)",
+              "francais": "parmesan, parfois appelé “grana”",
+              "source_index": 295
+            },
+            {
+              "id": "guide-word-46-296",
+              "italien": "pecorino (romano)",
+              "francais": "fromage de brebis épicé à pâte dure",
+              "source_index": 296
+            },
+            {
+              "id": "guide-word-46-297",
+              "italien": "provola",
+              "francais": "fromage de lait de vache et de buflonne, à pâte demi-dure",
+              "source_index": 297
+            },
+            {
+              "id": "guide-word-46-298",
+              "italien": "provolone",
+              "francais": "fromage de vache savoureux à pâte demi-molle",
+              "source_index": 298
+            },
+            {
+              "id": "guide-word-46-299",
+              "italien": "quartirolo",
+              "francais": "fromage à pâte molle, doux et délicat",
+              "source_index": 299
+            },
+            {
+              "id": "guide-word-46-300",
+              "italien": "ricotta",
+              "francais": "fromage frais de brebis",
+              "source_index": 300
+            },
+            {
+              "id": "guide-word-46-301",
+              "italien": "robiola",
+              "francais": "fromage de vache doux",
+              "source_index": 301
+            },
+            {
+              "id": "guide-word-46-302",
+              "italien": "scamorza",
+              "francais": "fromage frais type mozzarella (fumé)",
+              "source_index": 302
+            },
+            {
+              "id": "guide-word-46-303",
+              "italien": "stracchino",
+              "francais": "fromage frais délicat",
+              "source_index": 303
+            },
+            {
+              "id": "guide-word-46-304",
+              "italien": "taleggio",
+              "francais": "fromage frais, gras, avec une petite croûte",
+              "source_index": 304
+            },
+            {
+              "id": "guide-word-46-305",
+              "italien": "tornino",
+              "francais": "fromage frais",
+              "source_index": 305
+            },
+            {
+              "id": "guide-word-46-306",
+              "italien": "tosella",
+              "francais": "fromage frais frit",
+              "source_index": 306
+            },
+            {
+              "id": "guide-word-46-307",
+              "italien": "manteca",
+              "francais": "boulettes de fromage frais farcies de beurre",
+              "source_index": 307
+            }
+          ]
         },
         {
           "type": "titre_section",
@@ -13189,7 +13470,7 @@
         },
         {
           "type": "paragraphe",
-          "texte": "En ce qui concerne les chaussures, scarpe [skarpé], voici le vocabulaire incontournable :",
+          "texte": "En ce qui concerne les chaussures, scarpe, voici le vocabulaire incontournable :",
           "source_index": 59
         },
         {
@@ -13501,7 +13782,7 @@
         },
         {
           "type": "paragraphe",
-          "texte": "Les équipements et le matériel de bureau, accessori per l’ufficio [atchéssori per l-oufitcho] :",
+          "texte": "Les équipements et le matériel de bureau, accessori per l’ufficio :",
           "source_index": 37
         },
         {

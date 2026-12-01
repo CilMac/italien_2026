@@ -36,3 +36,5 @@
 
 /* Shared return remains at the top left during contextual navigation. */
 #context-return{position:sticky;top:0;z-index:25;max-width:1400px;margin:0 auto;padding:8px 36px;background:var(--paper);border-bottom:1px solid var(--line);overflow:visible}#context-return[hidden]{display:none}#context-return a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;text-decoration:none;font-size:15px}.lessons-page #context-return,.dictionary-page #context-return,.expressions-page #context-return{max-width:1160px;padding-left:32px;padding-right:32px}@media(max-width:760px){#context-return,.lessons-page #context-return,.dictionary-page #context-return,.expressions-page #context-return{padding-left:18px;padding-right:18px}}
+/* Glossaires du guide : un mot italien ne se coupe pas au milieu. */
+.guide-module .guide-glossary td{min-width:0}.guide-module .guide-glossary td:first-child{width:40%}.guide-glossary .italian-audio{overflow-wrap:normal;word-break:normal}

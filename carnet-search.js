@@ -17,7 +17,7 @@ const CarnetSearch=(()=>{
  function parts(b){
   if(b.type==='expression')return [{lang:'it',text:b.italien},{lang:'fr',text:b.francais||''}];
   if(b.type==='dialogue')return b.repliques.flatMap(r=>[{lang:'it',text:r.italien},{lang:'fr',text:r.francais}]);
-  if(b.format==='bilingue')return b.lignes.flatMap(r=>[{lang:'it',text:r.italien},{lang:'fr',text:r.francais}]);
+  if(b.format==='bilingue'||b.type==='glossaire')return b.lignes.flatMap(r=>[{lang:'it',text:r.italien},{lang:'fr',text:r.francais}]);
   if(b.type==='exercice')return b.elements.map(r=>({lang:r.italien?'it':'fr',text:r.italien||r.francais}));
   return [{lang:'fr',text:b.texte||b.francais||b.elements?.join(' · ')||b.lignes?.map(r=>r.join(' · ')).join(' · ')||''}];
  }
