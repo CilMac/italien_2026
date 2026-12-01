@@ -1,0 +1,79 @@
+/* Alignement sur le modèle Nihongo (1er décembre 2026).
+   Chargé en dernier : reprend les mesures du site japonais pour le bandeau,
+   les onglets, les titres, le panneau latéral et le bouton d’écoute. */
+
+/* Bandeau : même largeur que le contenu, comme la .shell japonaise */
+.navigation-dock{width:min(1096px,calc(100% - 64px));margin:32px auto 0;padding:8px 0 0;border-bottom:1px solid var(--line)}
+:root body .navigation-dock .header,:root body .navigation-dock #nav{max-width:none;margin:0;padding-left:0;padding-right:0}
+:root body .navigation-dock #nav{padding-left:22px}
+.navigation-dock .header{display:flex;align-items:center;gap:12px;padding:8px 0 14px;flex-wrap:nowrap}
+.navigation-dock .brand{gap:14px;margin-right:auto;flex:0 1 auto;min-width:0}
+.navigation-dock .brand strong{font-size:29px;font-weight:550;letter-spacing:1px;line-height:1.65}
+.navigation-dock .brand small{font-size:10px;letter-spacing:2px;margin-top:0;color:var(--muted)}
+.navigation-dock .signature{flex:1;margin-left:0;text-align:right;font-size:14px}
+.navigation-dock .tools{gap:12px;margin-left:0}
+.navigation-dock .tools button,.navigation-dock .tools .icon{display:inline-flex;align-items:center;justify-content:center;flex:0 0 44px;width:44px;height:44px;min-height:0;padding:0;font-size:24px;line-height:1;border-radius:10px}
+
+/* Bandeau réduit : les icônes restent à droite */
+.navigation-dock.is-scrolled .header{padding:8px 0 7px}
+.navigation-dock.is-scrolled .brand strong{font-size:23px}
+.navigation-dock.is-scrolled .seal{width:51px;height:42px;font-size:23px;border-radius:13px}
+
+/* Onglets regroupés par source */
+.navigation-dock nav{display:flex;gap:18px;padding-bottom:0;border-bottom:0;overflow-x:auto}
+.navgroup{flex:0 0 auto;display:flex;flex-direction:column;min-width:0}
+.navlinks{display:flex;gap:4px;border-bottom:0}
+.navigation-dock .navlinks a,.navlinks a{display:flex;align-items:center;gap:14px;padding:10px 15px;font-size:16px;font-weight:400;color:var(--muted);border-radius:12px 12px 0 0;border-bottom:3px solid transparent}
+.navlinks a[aria-current]{background:var(--sage);border-bottom-color:#8ca18a;color:#334731;font-weight:400}
+.navlinks a[href="#grammaire"][aria-current]{background:var(--lavender);border-bottom-color:#a28eae}
+.navgroup.guide .navlinks a[aria-current]{background:#f4e9d2;border-bottom-color:#baa574}
+.navlinks .count{font-size:12px;background:#ffffff85;border-radius:20px;padding:3px 9px;margin-left:0}
+.navigation-dock .caption,.caption{margin-top:5px;padding:3px 8px 0;border-top:2px solid #a5b49f;border-radius:2px;text-align:center;font-size:10px;line-height:1.5;letter-spacing:.055em;color:#66745f}
+.navgroup.guide .caption{border-top-color:#c7b589;color:#877348}
+.navgroup.expressions .caption{border-top-color:#b9a8c6;color:#80708e}
+
+/* Titres de rubrique */
+:root body #main{padding-top:23px}
+.intro{margin:25px 0}
+.lesson-commands{margin-top:25px}
+.eyebrow{font-size:11px;font-weight:650;letter-spacing:2px;color:#6a806a;margin:0}
+.intro h1,main h1{font-size:34px;line-height:1.2;margin:8px 0 12px}
+#guide-active-title{font:700 20px/1.4 system-ui,-apple-system,sans-serif}
+
+/* Le contenu reçoit le focus après navigation, sans cadre visible (comme le modèle) */
+#main:focus{outline:none}
+
+/* Panneau « Autour de la leçon » : reste visible sous le bandeau */
+.lesson-aside{top:calc(var(--navigation-height,170px) + 16px);max-height:calc(100dvh - var(--navigation-height,170px) - 32px)}
+
+/* Bouton d’écoute rond, identique au modèle */
+.floating-audio{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:1000;width:54px;height:54px;padding:12px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#e1ecf3;border:1px solid #9eb8c6;box-shadow:0 3px 14px #243b4430;color:#345564}
+.floating-audio[aria-pressed=true]{background:#f7e6cc;border-color:#c9a56d;color:#77551c}
+.floating-audio:disabled{opacity:.65}
+.floating-audio[hidden]{display:none}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Petit écran : icônes sur la ligne du titre, logo masqué comme sur le modèle */
+@media(max-width:1100px){.navigation-dock .signature{display:none}}
+@media(max-width:760px){
+ .navigation-dock{width:calc(100% - 32px);margin-top:20px}
+ :root body .navigation-dock #nav{padding-left:0}
+ .navigation-dock .header{gap:4px;padding:6px 0}
+ .navigation-dock .brand{gap:6px}
+ .navigation-dock .brand strong{font-size:22px}
+ .navigation-dock .brand small{display:none}
+ .navigation-dock .seal{width:auto;height:auto;padding:0 7px;font-size:23px;border-radius:8px}
+ .navigation-dock .tools{gap:4px}
+ .navlinks a{font-size:13px;padding:8px 10px;gap:5px}
+ .navlinks .count{display:none}
+ .lesson-aside{position:static;max-height:none}
+}
+@media(max-width:440px){
+ .navigation-dock .brand .seal{display:none}
+ .navigation-dock .brand strong,.navigation-dock.is-scrolled .brand strong{font-size:16px;letter-spacing:0}
+}
+/* Sceau remplacé par l’icône du site (demande de CilMac, 1er décembre 2026) : même emplacement et mêmes dimensions que le sceau « It. ». */
+.seal.seal-icon{padding:0;background:none;overflow:hidden}
+.seal-icon img{display:block;width:100%;height:100%;object-fit:cover}
+.navigation-dock .seal.seal-icon{width:56px;height:56px}.navigation-dock.is-scrolled .seal.seal-icon{width:42px;height:42px}
+@media(max-width:760px){.navigation-dock .seal.seal-icon,.navigation-dock.is-scrolled .seal.seal-icon{width:40px;height:40px;padding:0}}

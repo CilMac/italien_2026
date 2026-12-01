@@ -5,12 +5,14 @@ const LessonAudio = (() => {
   let currentUtterance = null;
 
   function refresh() {
-    const panel = document.querySelector('#audio-player');
-    if (panel) panel.hidden = !active;
     const pause = document.querySelector('#pause-audio');
     if (pause) {
-      pause.textContent = paused ? '▶ Reprendre' : 'Ⅱ Pause';
+      const label = paused ? 'Reprendre l’écoute' : 'Mettre l’écoute en pause';
+      pause.hidden = typeof route === 'function' && route().tab !== 'lecons';
+      pause.disabled = !active;
       pause.setAttribute('aria-pressed', String(paused));
+      pause.setAttribute('aria-label', label);
+      pause.title = label;
     }
     const status = document.querySelector('#lesson-audio-status');
     if (status) status.textContent = active ? `${paused ? 'En pause' : 'Écoute'} · ${index + 1} / ${queue.length}` : '';
@@ -88,5 +90,7 @@ const LessonAudio = (() => {
     refresh();
   }
 
-  return { play, stop, togglePause };
+  if (typeof window.addEventListener === 'function') window.addEventListener('hashchange', refresh);
+  if (typeof document !== 'undefined' && typeof document.addEventListener === 'function') document.addEventListener('DOMContentLoaded', refresh);
+  return { play, stop, togglePause, refresh };
 })();

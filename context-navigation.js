@@ -5,7 +5,7 @@ const ContextNavigation=(()=>{
   const hash=()=>location.hash||'#lecons';
   function update(){const last=trail.at(-1);bar.hidden=!last;bar.innerHTML=last?`<a href="${esc(last.hash)}" data-context-back aria-label="${esc(last.label)}"><span aria-hidden="true">←</span> <span>${esc(last.label)}</span></a>`:'';}
   function capture(link){
-    return {hash:hash(),label:link.closest('#corpus-search')?'Retour à la recherche':link.closest('#saved')?'Retour aux favoris':({lecons:'Retour à la leçon',dictionnaire:'Retour au dictionnaire',guide:'Retour au guide',expressions:'Retour aux expressions',favoris:'Retour aux favoris',recherche:'Retour à la recherche'})[route().tab]||'Retour',scroll:scrollY,focus:link.getAttribute('href'),lesson:settings.lesson,
+    return {hash:hash(),label:link.closest('#corpus-search')?'Retour à la recherche':link.closest('#saved')?'Retour aux favoris':({lecons:'Retour à la leçon',dictionnaire:'Retour au dictionnaire',guide:'Retour au guide',expressions:'Retour aux expressions',grammaire:'Retour à la grammaire',favoris:'Retour aux favoris',recherche:'Retour à la recherche'})[route().tab]||'Retour',scroll:scrollY,focus:link.getAttribute('href'),lesson:settings.lesson,
       panels:window.CarnetShell?.capture(),globals:{search,page,category,favoritesOnly},dictionary:DictionaryView.captureState(),expressions:ExpressionView.captureState(),guide:GuideView.captureState(),
       details:[...document.querySelectorAll('#main details')].map((el,index)=>({index,open:el.open})),
       scrolls:[...document.querySelectorAll('#main .table-wrap')].map((el,index)=>({index,left:el.scrollLeft,top:el.scrollTop}))};

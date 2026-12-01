@@ -1,6 +1,6 @@
 /* Search over visible corpus data only. No invented grammatical annotation. */
 const CarnetSearch=(()=>{
- const sources={lecons:'Leçons',dictionnaire:'Dictionnaire',expressions:'Expressions',guide:'Guide'};
+ const sources={lecons:'Leçons',dictionnaire:'Dictionnaire',expressions:'Expressions',grammaire:'Grammaire',guide:'Guide'};
  const kinds={phrase:'Phrases',mot:'Mots',tableau:'Tableaux',explication:'Explications',exercice:'Exercices'};
  const notions=[
   {id:'possessifs',label:'Possessifs',triggers:['possessif','possessifs','possession'],terms:['possessif','possessifs','mio','tuo','suo','nostro','vostro']},
@@ -24,7 +24,8 @@ const CarnetSearch=(()=>{
  function all(){
   if(indexed===data.guide)return cache;
   indexed=data.guide;
-  cache=records.map(r=>({id:r.id,source:r.type,kind:r.type==='dictionnaire'?'mot':'phrase',title:r.it,location:r.source,category:r.cat||'',lesson:r.lesson,lessons:[...new Set((r.source?.match(/N\d+/g)||[r.lesson]).filter(Boolean))],chapter:'',themes:[],href:r.type==='lecons'?`#lecons/${r.lesson}/${r.id.split('-').at(-1)}`:`#${r.type}/${r.id}`,parts:[{lang:'it',text:r.it},{lang:'fr',text:r.fr}],context:[{lang:'it',text:r.example?.it||''},{lang:'fr',text:r.example?.fr||''},{lang:'fr',text:r.note||''}],record:r}));
+  cache=records.filter(r=>r.type!=='grammaire').map(r=>({id:r.id,source:r.type,kind:r.type==='dictionnaire'?'mot':'phrase',title:r.it,location:r.source,category:r.cat||'',lesson:r.lesson,lessons:[...new Set((r.source?.match(/N\d+/g)||[r.lesson]).filter(Boolean))],chapter:'',themes:[],href:r.type==='lecons'?`#lecons/${r.lesson}/${r.id.split('-').at(-1)}`:`#${r.type}/${r.id}`,parts:[{lang:'it',text:r.it},{lang:'fr',text:r.fr}],context:[{lang:'it',text:r.example?.it||''},{lang:'fr',text:r.example?.fr||''},{lang:'fr',text:r.note||''}],record:r}));
+  cache.push(...GrammarView.searchDocs());
   for(const row of GuideView.blocks){
    const b=row.block;cache.push({id:GuideView.passageId(row),source:'guide',kind:b.type==='tableau'?'tableau':b.type==='exercice'?'exercice':['expression','dialogue'].includes(b.type)?'phrase':'explication',title:b.type==='tableau'?row.title:row.text.slice(0,100),location:row.path.join(' → '),category:row.section,chapter:String(row.ci),lessons:[],themes:GuideThemes.filter(t=>guideThemeMatches(t,row)).map(t=>t.id),href:`#guide/${row.ci}/guide-${row.ci}-b${row.bi}`,parts:parts(b),context:[],row});
   }

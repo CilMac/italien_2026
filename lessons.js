@@ -68,8 +68,7 @@ const LessonView = (() => {
     const count = s.selected.reduce((sum, l) => sum + l.rows.length, 0);
     const notes = s.current.rows.filter(r => r.note);
     return intro('Leçons', 'Retrouvez les dialogues, une phrase après l’autre.', 'ÉCOUTER · LIRE · RÉPÉTER') + `
-      <div class="lesson-reading-bar"><span>Afficher</span><label><input id="lesson-french" type="checkbox" ${settings.translation ? 'checked' : ''}> Français</label><button data-action="display">Réglages de lecture</button></div>
-      <details class="lesson-commands" open><summary>Commandes</summary><div class="toolbar lesson-toolbar">
+      <div class="lesson-commands"><div class="toolbar lesson-toolbar">
         <div class="lesson-selector"><button data-go-lesson="${lessons[index-1]?.id || ''}" ${s.range || index===0 ? 'disabled' : ''} aria-label="Leçon précédente">←</button>
         <label for="lesson-select">Leçon</label><select id="lesson-select"><option value="plage" ${s.range ? 'selected' : ''}>Plage de leçons…</option>${options(s.range ? '' : s.current.id)}</select>
         <button data-go-lesson="${lessons[index+1]?.id || ''}" ${s.range || index===lessons.length-1 ? 'disabled' : ''} aria-label="Leçon suivante">→</button></div>
@@ -77,9 +76,9 @@ const LessonView = (() => {
         <button class="speak" id="play-lesson">▶ Écouter ${s.range ? 'la sélection' : 'la leçon'}</button><span class="muted">${count} phrases${s.range ? ` · leçons ${s.low} à ${s.high}` : ''}</span>
         <label for="lesson-display">Affichage <select id="lesson-display"><option value="normal" ${display==='normal'?'selected':''}>Normal</option><option value="compact" ${display==='compact'?'selected':''}>Compact · sans décorticage</option><option value="list" ${display==='list'?'selected':''}>Liste compressée · toutes les phrases</option></select></label>
         <div class="lesson-shortcuts"><a data-lesson-dictionary href="#dictionnaire/${dictionaryPath}">Vocabulaire →</a><span class="muted">Atelier à venir</span></div>
-      </div></details>
+      </div></div>
       <div class="lesson-layout ${s.range?'lesson-selection':''} ${display==='compact'?'lesson-compact':''} ${display==='list'?'lesson-list':''}"><div class="stack">${s.selected.map(l => `${s.range ? `<h2 class="lesson-list-heading"><a href="#lecons/${l.id}">Leçon ${l.id.slice(1)} — ${esc(l.fr)}</a></h2>` : ''}${[titleRecord(l),...l.rows].map(r => phrase(r,display)).join('')}`).join('')}</div>
-      ${s.range ? '' : `<aside class="panel lesson-aside" aria-label="Autour de la leçon" tabindex="0"><p class="eyebrow">AUTOUR DE LA LEÇON</p><h3>Pratiquer</h3><a data-lesson-dictionary href="#dictionnaire/${s.current.id}">Voir le vocabulaire de cette leçon →</a><p class="muted">L’Atelier et les fiches de grammaire seront construits dans une prochaine étape.</p><h3>À comprendre dans cette leçon</h3>${notes.length ? notes.map(r=>`<details><summary>Phrase ${r.id.split('-').at(-1).slice(1).replace(/^0/,'')}</summary><p>${esc(r.note)}</p><a href="#lecons/${s.current.id}/${r.id.split('-').at(-1)}">Repérer dans la phrase →</a></details>`).join('') : '<p class="muted">Aucune note pédagogique fournie pour cette leçon.</p>'}<p class="muted">Écoutez, puis répétez à voix haute. La pause entre les phrases se règle dans les réglages.</p></aside>`}</div>`;
+      ${s.range ? '' : `<aside class="panel lesson-aside" aria-label="Autour de la leçon" tabindex="0"><p class="eyebrow">AUTOUR DE LA LEÇON</p><h3>Pratiquer</h3><a data-lesson-dictionary href="#dictionnaire/${s.current.id}">Voir le vocabulaire de cette leçon →</a><p class="muted">L’Atelier sera construit dans une prochaine étape.</p><h3>À comprendre dans cette leçon</h3>${notes.length ? notes.map(r=>`<details><summary>${s.current.id} · ${r.id.split('-').at(-1)}</summary><p>${esc(r.note)}</p><a href="#lecons/${s.current.id}/${r.id.split('-').at(-1)}">Repérer dans la phrase →</a></details>`).join('') : '<p class="muted">Aucune note pédagogique fournie pour cette leçon.</p>'}<h3>Grammaire à retrouver</h3>${GrammarView.lessonLinks(s.current.id)}<p class="muted">Écoutez, puis répétez à voix haute. La pause entre les phrases se règle dans les réglages.</p></aside>`}</div>`;
   }
 
   function afterRender() {

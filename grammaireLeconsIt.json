@@ -1,0 +1,5590 @@
+{
+ "version": "0.3.0",
+ "date": "2026-12-01",
+ "titre": "Grammaire des leçons — 18 fiches",
+ "langue_explications": "fr",
+ "audio": {
+  "langue": "it-IT",
+  "champ_a_lire": "it",
+  "implementation": "synthèse native du navigateur, comme le reste du site"
+ },
+ "conventions": {
+  "N": "nom ou groupe nominal",
+  "V": "verbe",
+  "exemples": "Les phrases et leurs traductions viennent de methode_italien_phrases.json (référence leçon-ligne, S = dialogue, T = exercice de traduction) ; les cibles et commentaires sont rédigés pour la grammaire.",
+  "exercices": "Créés pour le module, distincts des citations des leçons.",
+  "liens": "Les liens de leçons sont une sélection pédagogique, pas un index exhaustif de toutes les occurrences.",
+  "redaction": "Explications, pièges, synthèses et exercices rédigés pour ce projet par Claude Opus 5.5 ; ils ne constituent pas une validation linguistique."
+ },
+ "fiches": [
+  {
+   "id": "G01",
+   "ordre": 1,
+   "titre": "Essere au présent : dire qui l’on est et comment on est",
+   "famille": "Premières phrases",
+   "niveau": "débutant",
+   "objectif": "Se présenter, présenter quelqu’un et décrire une personne ou une chose avec le verbe essere.",
+   "explication": "Essere correspond au verbe « être ». Sa terminaison suffit à indiquer la personne : on omet donc souvent le pronom sujet. On l’exprime quand on veut insister ou opposer deux personnes, comme dans « Io sono Luciano ». Avec un adjectif, celui-ci s’accorde avec le sujet en genre et en nombre. Pour nier, non se place devant le verbe.",
+   "constructions": [
+    {
+     "it": "Io sono Luciano.",
+     "fr": "Moi, c’est Luciano. Le pronom io met la personne en avant."
+    },
+    {
+     "it": "Sono molto stanca.",
+     "fr": "Je suis très fatiguée. Sans pronom : sono suffit à dire « je »."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Essere au présent. Le pronom sujet, entre parenthèses, est facultatif.",
+     "formes": [
+      {
+       "it": "(io) sono",
+       "fr": "je suis"
+      },
+      {
+       "it": "(tu) sei",
+       "fr": "tu es"
+      },
+      {
+       "it": "(lui, lei) è",
+       "fr": "il, elle est"
+      },
+      {
+       "it": "(Lei) è",
+       "fr": "vous êtes (vouvoiement d’une personne)"
+      },
+      {
+       "it": "(noi) siamo",
+       "fr": "nous sommes"
+      },
+      {
+       "it": "(voi) siete",
+       "fr": "vous êtes (plusieurs personnes)"
+      },
+      {
+       "it": "(loro) sono",
+       "fr": "ils, elles sont"
+      }
+     ]
+    },
+    {
+     "texte": "La négation : non directement devant le verbe.",
+     "formes": [
+      {
+       "it": "è un palazzo",
+       "fr": "c’est un palais"
+      },
+      {
+       "it": "non è un palazzo",
+       "fr": "ce n’est pas un palais"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Sono sert pour « je suis » et pour « ils, elles sont » : le contexte ou le pronom lève l’ambiguïté.",
+    "È, verbe, porte un accent ; e, sans accent, signifie « et ». La phrase « e lei è mia moglie » contient les deux.",
+    "L’adjectif s’accorde avec la personne : stanco pour un homme, stanca pour une femme, simpatici au masculin pluriel.",
+    "Pour dire « il y a », l’italien n’emploie pas è seul mais c’è / ci sono : voir la fiche G11."
+   ],
+   "exemples": [
+    {
+     "source": "N1-S04",
+     "cible": {
+      "it": "Io sono Luciano",
+      "fr": "Moi, c’est Luciano"
+     },
+     "commentaire": "Le pronom io est exprimé pour se présenter face aux autres personnes.",
+     "it": "Io sono Luciano,",
+     "fr": "Moi, c'est Luciano,"
+    },
+    {
+     "source": "N1-S05",
+     "cible": {
+      "it": "lei è mia moglie",
+      "fr": "voici ma femme"
+     },
+     "commentaire": "Troisième personne : è. Le e du début, sans accent, signifie « et ».",
+     "it": "e lei è mia moglie, Luisa.",
+     "fr": "et voici ma femme, Luisa."
+    },
+    {
+     "source": "N1-S02",
+     "cible": {
+      "it": "Siamo i vostri nuovi vicini",
+      "fr": "Nous sommes vos nouveaux voisins"
+     },
+     "commentaire": "Siamo suffit à dire « nous sommes » : aucun pronom n’est nécessaire.",
+     "it": "Siamo i vostri nuovi vicini!",
+     "fr": "Nous sommes vos nouveaux voisins !"
+    },
+    {
+     "source": "N4-S05",
+     "cible": {
+      "it": "sono molto stanca",
+      "fr": "je suis très fatiguée"
+     },
+     "commentaire": "Une femme parle : l’adjectif prend la terminaison -a.",
+     "it": "Scusi, sono molto stanca, c’è l’ascensore?",
+     "fr": "Excusez-moi, je suis très fatiguée, il y a un ascenseur ?"
+    },
+    {
+     "source": "N3-S07",
+     "cible": {
+      "it": "Gli spagnoli sono molto simpatici",
+      "fr": "Les Espagnols sont très sympathiques"
+     },
+     "commentaire": "Ici sono signifie « ils sont » ; simpatici est au masculin pluriel.",
+     "it": "Gli spagnoli sono molto simpatici!",
+     "fr": "Les Espagnols sont très sympathiques !"
+    },
+    {
+     "source": "N6-S02",
+     "cible": {
+      "it": "Non è un palazzo",
+      "fr": "Ce n’est pas un palais"
+     },
+     "commentaire": "Non devant è suffit pour la négation ; la suite rectifie : è il Colosseo.",
+     "it": "Non è un palazzo, signora, è il Colosseo!",
+     "fr": "Ce n’est pas un palais, madame, c’est le Colisée !"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Quelle phrase signifie « Nous sommes les nouveaux voisins » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Siete i nuovi vicini.",
+      "fr": "Vous êtes les nouveaux voisins."
+     },
+     {
+      "id": "choix-2",
+      "it": "Siamo i nuovi vicini.",
+      "fr": "Nous sommes les nouveaux voisins."
+     },
+     {
+      "id": "choix-3",
+      "it": "Sono i nuovi vicini.",
+      "fr": "Ce sont les nouveaux voisins."
+     }
+    ],
+    "bonne_reponse": "choix-2",
+    "explication": "Siamo est la forme de « nous ». Siete correspond à « vous » (plusieurs personnes) et sono, avec un nom au pluriel, à « ils sont ».",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Quelle phrase signifie « Nous sommes les nouveaux voisins » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Siete i nuovi vicini.",
+       "fr": "Vous êtes les nouveaux voisins."
+      },
+      {
+       "id": "choix-2",
+       "it": "Siamo i nuovi vicini.",
+       "fr": "Nous sommes les nouveaux voisins."
+      },
+      {
+       "id": "choix-3",
+       "it": "Sono i nuovi vicini.",
+       "fr": "Ce sont les nouveaux voisins."
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Siamo est la forme de « nous ». Siete correspond à « vous » (plusieurs personnes) et sono, avec un nom au pluriel, à « ils sont ».",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Laura parle à une amie blonde. Quelle forme complète « Tu … bionda » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "è",
+       "fr": "il, elle est ; vous êtes (politesse)"
+      },
+      {
+       "id": "choix-2",
+       "it": "siete",
+       "fr": "vous êtes (plusieurs personnes)"
+      },
+      {
+       "id": "choix-3",
+       "it": "sei",
+       "fr": "tu es"
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Avec tu, essere prend la forme sei : « Tu sei bionda ». On retrouve cette phrase dans la leçon N8.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0851",
+     "mot": "essere",
+     "fr": "être ; (passif, auxiliaire)"
+    },
+    {
+     "id": "vocab-1224",
+     "mot": "io",
+     "fr": "je, moi"
+    },
+    {
+     "id": "vocab-2401",
+     "mot": "stanco",
+     "fr": "fatigué"
+    },
+    {
+     "id": "vocab-1470",
+     "mot": "moglie",
+     "fr": "épouse, femme"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Copula",
+     "url": "https://www.treccani.it/enciclopedia/copula_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [],
+   "pour_aller_plus_loin": "Le vouvoiement avec Lei est présenté dans la fiche G02 ; c’è et ci sono dans la fiche G11. Essere sert aussi d’auxiliaire au passé composé : voir la fiche G25.",
+   "synthese": {
+    "reperes": [
+     "La terminaison du verbe indique la personne : le pronom sujet est facultatif.",
+     "L’adjectif s’accorde avec le sujet ; non se place devant le verbe."
+    ],
+    "lignes": [
+     {
+      "usage": "Se présenter",
+      "exemple": {
+       "it": "Io sono Laura.",
+       "fr": "Moi, c’est Laura."
+      }
+     },
+     {
+      "usage": "Décrire",
+      "exemple": {
+       "it": "Sono molto stanca.",
+       "fr": "Je suis très fatiguée."
+      }
+     },
+     {
+      "usage": "Nier",
+      "exemple": {
+       "it": "Non è un palazzo.",
+       "fr": "Ce n’est pas un palais."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N1",
+    "N4",
+    "N3",
+    "N6"
+   ]
+  },
+  {
+   "id": "G02",
+   "ordre": 2,
+   "titre": "Tu, Lei, voi : tutoyer et vouvoyer",
+   "famille": "Premières phrases",
+   "niveau": "débutant",
+   "objectif": "Choisir entre le tutoiement et le vouvoiement, et conjuguer le verbe en conséquence.",
+   "explication": "On tutoie avec tu, comme en français. Pour vouvoyer une seule personne, l’italien emploie Lei, avec le verbe à la troisième personne du singulier : « Lei è » signifie donc « vous êtes ». Voi s’adresse à plusieurs personnes, que l’on tutoie ou que l’on vouvoie. Dare del tu, dare del lei veulent dire « tutoyer », « vouvoyer ».",
+   "constructions": [
+    {
+     "it": "E tu?",
+     "fr": "Et toi ?"
+    },
+    {
+     "it": "E lei?",
+     "fr": "Et vous ? (une seule personne vouvoyée)"
+    },
+    {
+     "it": "Di dove siete?",
+     "fr": "D’où êtes-vous ? (plusieurs personnes)"
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Le même verbe selon la personne à qui l’on parle.",
+     "formes": [
+      {
+       "it": "(tu) sei",
+       "fr": "tu es — une personne tutoyée"
+      },
+      {
+       "it": "(Lei) è",
+       "fr": "vous êtes — une personne vouvoyée"
+      },
+      {
+       "it": "(voi) siete",
+       "fr": "vous êtes — plusieurs personnes"
+      }
+     ]
+    },
+    {
+     "texte": "Les formules d’excuse suivent la même logique.",
+     "formes": [
+      {
+       "it": "Scusa",
+       "fr": "Excuse-moi (tu)"
+      },
+      {
+       "it": "Scusi",
+       "fr": "Excusez-moi (Lei)"
+      },
+      {
+       "it": "Scusate",
+       "fr": "Excusez-moi (voi)"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Avec Lei, le verbe est à la troisième personne : « Lei è », jamais « Lei siete ».",
+    "Le pronom complément de politesse suit la même logique : Le piace ? signifie « Cela vous plaît ? ».",
+    "Lei peut aussi vouloir dire « elle » : seul le contexte permet de trancher. Dans les textes, la majuscule de politesse est facultative ; la méthode écrit souvent lei.",
+    "Voi sert aujourd’hui au pluriel, que l’on tutoie ou que l’on vouvoie ; Loro, au pluriel de politesse, est rare et très formel."
+   ],
+   "exemples": [
+    {
+     "source": "N1-S03",
+     "cible": {
+      "it": "e lei?",
+      "fr": "et vous ?"
+     },
+     "commentaire": "Lei vouvoie une seule personne.",
+     "it": "Io mi chiamo Paolo, e lei?",
+     "fr": "Je m'appelle Paolo, et vous ?"
+    },
+    {
+     "source": "N6-S04",
+     "cible": {
+      "it": "Le piace Roma?",
+      "fr": "Rome vous plaît ?"
+     },
+     "commentaire": "Le, pronom de politesse ; le verbe piace est à la troisième personne.",
+     "it": "Le piace Roma?",
+     "fr": "Rome vous plaît ?"
+    },
+    {
+     "source": "N4-S05",
+     "cible": {
+      "it": "Scusi",
+      "fr": "Excusez-moi"
+     },
+     "commentaire": "Une cliente s’adresse poliment au réceptionniste.",
+     "it": "Scusi, sono molto stanca, c’è l’ascensore?",
+     "fr": "Excusez-moi, je suis très fatiguée, il y a un ascenseur ?"
+    },
+    {
+     "source": "N3-S01",
+     "cible": {
+      "it": "Scusa",
+      "fr": "Excuse-moi"
+     },
+     "commentaire": "Entre étudiants, on se tutoie spontanément.",
+     "it": "Scusa, questo posto è libero?",
+     "fr": "Excuse-moi, cette place est libre ?"
+    },
+    {
+     "source": "N5-T02",
+     "cible": {
+      "it": "Scusa se ti do del tu",
+      "fr": "Excuse-moi de te tutoyer"
+     },
+     "commentaire": "Dare del tu : « tutoyer ».",
+     "it": "Scusa se ti do del tu.",
+     "fr": "Excuse-moi de te tutoyer."
+    },
+    {
+     "source": "N7-S03",
+     "cible": {
+      "it": "Ti do del tu o ti do del lei?",
+      "fr": "Je te tutoie ou je te vouvoie ?"
+     },
+     "commentaire": "Les deux expressions sont réunies dans une même question.",
+     "it": "Ti do del tu o ti do del lei?",
+     "fr": "Je te tutoie ou je te vouvoie ?"
+    },
+    {
+     "source": "N10-S01",
+     "cible": {
+      "it": "Di dove siete?",
+      "fr": "D’où êtes-vous ?"
+     },
+     "commentaire": "Siete s’adresse à plusieurs personnes.",
+     "it": "Di dove siete?",
+     "fr": "D'où êtes-vous ?"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Vous parlez à une dame que vous vouvoyez. Comment lui demander si Rome lui plaît ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Ti piace Roma?",
+      "fr": "Rome te plaît ?"
+     },
+     {
+      "id": "choix-2",
+      "it": "Le piace Roma?",
+      "fr": "Rome vous plaît ?"
+     },
+     {
+      "id": "choix-3",
+      "it": "Vi piace Roma?",
+      "fr": "Rome vous plaît ? (à plusieurs personnes)"
+     }
+    ],
+    "bonne_reponse": "choix-2",
+    "explication": "Pour vouvoyer une seule personne, on emploie la forme de politesse Le. Ti tutoie ; vi s’adresse à plusieurs personnes.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Vous parlez à une dame que vous vouvoyez. Comment lui demander si Rome lui plaît ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Ti piace Roma?",
+       "fr": "Rome te plaît ?"
+      },
+      {
+       "id": "choix-2",
+       "it": "Le piace Roma?",
+       "fr": "Rome vous plaît ?"
+      },
+      {
+       "id": "choix-3",
+       "it": "Vi piace Roma?",
+       "fr": "Rome vous plaît ? (à plusieurs personnes)"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Pour vouvoyer une seule personne, on emploie la forme de politesse Le. Ti tutoie ; vi s’adresse à plusieurs personnes.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Dans la rue, vous interpellez poliment un inconnu. Que dites-vous ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Scusi",
+       "fr": "Excusez-moi (une personne vouvoyée)"
+      },
+      {
+       "id": "choix-2",
+       "it": "Scusa",
+       "fr": "Excuse-moi"
+      },
+      {
+       "id": "choix-3",
+       "it": "Scusate",
+       "fr": "Excusez-moi (plusieurs personnes)"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Scusi correspond à Lei, le vouvoiement d’une seule personne.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-2584",
+     "mot": "tu",
+     "fr": "tu, toi"
+    },
+    {
+     "id": "vocab-1271",
+     "mot": "lei",
+     "fr": "elle ; vous (politesse, Lei)"
+    },
+    {
+     "id": "vocab-2709",
+     "mot": "voi",
+     "fr": "vous (pluriel)"
+    },
+    {
+     "id": "vocab-2299",
+     "mot": "signore",
+     "fr": "monsieur ; madame (signora) ; Seigneur"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Allocutivi, pronomi",
+     "url": "https://www.treccani.it/enciclopedia/pronomi-allocutivi_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Lei, uso del",
+     "url": "https://www.treccani.it/enciclopedia/uso-del-lei_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G01"
+   ],
+   "pour_aller_plus_loin": "L’impératif de politesse (Senta, Venga, Prenda…) est traité dans la fiche G34 ; les pronoms compléments dans la fiche G19.",
+   "synthese": {
+    "reperes": [
+     "Tu : une personne tutoyée. Lei + verbe à la 3e personne : une personne vouvoyée.",
+     "Voi : plusieurs personnes, tutoyées ou vouvoyées."
+    ],
+    "lignes": [
+     {
+      "usage": "Tutoyer",
+      "exemple": {
+       "it": "Scusa, come ti chiami?",
+       "fr": "Excuse-moi, comment tu t’appelles ?"
+      }
+     },
+     {
+      "usage": "Vouvoyer une personne",
+      "exemple": {
+       "it": "Le piace Roma?",
+       "fr": "Rome vous plaît ?"
+      }
+     },
+     {
+      "usage": "S’adresser à plusieurs",
+      "exemple": {
+       "it": "Di dove siete?",
+       "fr": "D’où êtes-vous ?"
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N1",
+    "N6",
+    "N4",
+    "N3",
+    "N5",
+    "N7",
+    "N10"
+   ]
+  },
+  {
+   "id": "G03",
+   "ordre": 3,
+   "titre": "Poser une question : intonation et mots interrogatifs",
+   "famille": "Premières phrases",
+   "niveau": "débutant",
+   "objectif": "Poser une question fermée par l’intonation, puis une question ouverte avec chi, che cosa, dove, come, quando, perché, quanto ou quale.",
+   "explication": "Pour une question fermée, l’italien garde l’ordre de la phrase affirmative : seule l’intonation, à l’oral, et le point d’interrogation, à l’écrit, changent. Le sujet peut aussi passer après le verbe. Pour une question ouverte, le mot interrogatif vient en tête et le sujet, s’il est exprimé, suit généralement le verbe. Il n’existe pas d’équivalent de « est-ce que ».",
+   "constructions": [
+    {
+     "it": "Hai fame?",
+     "fr": "Tu as faim ? Même ordre qu’à l’affirmative."
+    },
+    {
+     "it": "Dove lavorano ora Carlo e Luisa?",
+     "fr": "Où travaillent Carlo et Luisa maintenant ? Le sujet suit le verbe."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Les principaux mots interrogatifs.",
+     "formes": [
+      {
+       "it": "chi?",
+       "fr": "qui ?"
+      },
+      {
+       "it": "che cosa? / che? / cosa?",
+       "fr": "que ? quoi ? qu’est-ce que ?"
+      },
+      {
+       "it": "dove? / di dove?",
+       "fr": "où ? / d’où ?"
+      },
+      {
+       "it": "come?",
+       "fr": "comment ?"
+      },
+      {
+       "it": "quando?",
+       "fr": "quand ?"
+      },
+      {
+       "it": "perché?",
+       "fr": "pourquoi ?"
+      },
+      {
+       "it": "quanto? quanta? quanti? quante?",
+       "fr": "combien ?"
+      },
+      {
+       "it": "quale? quali?",
+       "fr": "quel ? lequel ?"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Perché signifie « pourquoi » dans une question et « parce que » dans la réponse.",
+    "Quanto s’accorde avec le nom qui suit : quanti quaderni, quante persone. Employé seul, il reste au masculin singulier : Quanto le devo ?",
+    "Devant è, che cosa s’élide : che cos’è ? De même, dove devient dov’è. En revanche, qual è s’écrit sans apostrophe.",
+    "Une préposition se place devant le mot interrogatif : di dove ? (d’où ?), a che nome ? (à quel nom ?)."
+   ],
+   "exemples": [
+    {
+     "source": "N2-S01",
+     "cible": {
+      "it": "hai fame?",
+      "fr": "tu as faim ?"
+     },
+     "commentaire": "Question fermée : seul le point d’interrogation la distingue de l’affirmation.",
+     "it": "Ciao, Michele, hai fame?",
+     "fr": "Salut Michele, tu as faim ?"
+    },
+    {
+     "source": "N7-S05",
+     "cible": {
+      "it": "È libero questo posto?",
+      "fr": "Cette place est libre ?"
+     },
+     "commentaire": "Le sujet questo posto est placé après le verbe ; comparez avec N3-S01, « questo posto è libero ? ».",
+     "it": "È libero questo posto?",
+     "fr": "Cette place est libre ?"
+    },
+    {
+     "source": "N3-S05",
+     "cible": {
+      "it": "Tu come ti chiami?",
+      "fr": "Et toi, comment tu t’appelles ?"
+     },
+     "commentaire": "Tu est mis en avant, puis vient le mot interrogatif come.",
+     "it": "Tu come ti chiami?",
+     "fr": "Et toi, comment tu t'appelles ?"
+    },
+    {
+     "source": "N6-S01",
+     "cible": {
+      "it": "che cos’è questo palazzo?",
+      "fr": "qu’est-ce que c’est que ce palais ?"
+     },
+     "commentaire": "Che cosa + è devient che cos’è.",
+     "it": "Scusi, signore, che cos’è questo palazzo?",
+     "fr": "Excusez-moi, monsieur, qu’est-ce que c’est que ce palais ?"
+    },
+    {
+     "source": "N10-S05",
+     "cible": {
+      "it": "Perché ora abiti qui a Milano?",
+      "fr": "Pourquoi tu habites ici à Milan maintenant ?"
+     },
+     "commentaire": "Perché ouvre la question.",
+     "it": "Perché ora abiti qui a Milano?",
+     "fr": "Pourquoi tu habites ici à Milan maintenant ?"
+    },
+    {
+     "source": "N35-S01",
+     "cible": {
+      "it": "chi parla?",
+      "fr": "qui est à l’appareil ?"
+     },
+     "commentaire": "Formule du téléphone : littéralement « qui parle ? ».",
+     "it": "Pronto, chi parla?",
+     "fr": "Allô, qui est à l'appareil ?"
+    },
+    {
+     "source": "N66-S11",
+     "cible": {
+      "it": "Quanto le devo?",
+      "fr": "Combien je vous dois ?"
+     },
+     "commentaire": "Quanto employé seul, avec le pronom de politesse le.",
+     "it": "Grazie mille, che gentile! Quanto le devo?",
+     "fr": "Merci beaucoup, comme c'est gentil ! Combien je vous dois ?"
+    },
+    {
+     "source": "N66-S08",
+     "cible": {
+      "it": "Quali elettrodomestici ha?",
+      "fr": "Quels appareils électroménagers avez-vous ?"
+     },
+     "commentaire": "Quali s’accorde avec un nom au pluriel.",
+     "it": "Quali elettrodomestici ha?",
+     "fr": "Quels appareils électroménagers avez-vous ?"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Vous demandez à deux personnes d’où elles viennent. Quelle question convient ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Dove siete?",
+      "fr": "Où êtes-vous ?"
+     },
+     {
+      "id": "choix-2",
+      "it": "Di dov’è?",
+      "fr": "D’où êtes-vous ? (une personne vouvoyée)"
+     },
+     {
+      "id": "choix-3",
+      "it": "Di dove siete?",
+      "fr": "D’où êtes-vous ? (plusieurs personnes)"
+     }
+    ],
+    "bonne_reponse": "choix-3",
+    "explication": "Di dove demande l’origine ; siete s’adresse à plusieurs personnes. Dove seul demande l’endroit où l’on se trouve.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Vous demandez à deux personnes d’où elles viennent. Quelle question convient ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Dove siete?",
+       "fr": "Où êtes-vous ?"
+      },
+      {
+       "id": "choix-2",
+       "it": "Di dov’è?",
+       "fr": "D’où êtes-vous ? (une personne vouvoyée)"
+      },
+      {
+       "id": "choix-3",
+       "it": "Di dove siete?",
+       "fr": "D’où êtes-vous ? (plusieurs personnes)"
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Di dove demande l’origine ; siete s’adresse à plusieurs personnes. Dove seul demande l’endroit où l’on se trouve.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Au moment de payer, vous voulez demander « Combien je vous dois ? ». Que dites-vous ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Quando le devo?",
+       "fr": "Quand est-ce que je vous dois ?"
+      },
+      {
+       "id": "choix-2",
+       "it": "Quanto le devo?",
+       "fr": "Combien je vous dois ?"
+      },
+      {
+       "id": "choix-3",
+       "it": "Quale le devo?",
+       "fr": "Lequel je vous dois ?"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Quanto demande une quantité ou un prix. Quando porte sur le moment, quale sur un choix.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0439",
+     "mot": "chi",
+     "fr": "qui"
+    },
+    {
+     "id": "vocab-0626",
+     "mot": "cosa",
+     "fr": "quoi, qu'est-ce que"
+    },
+    {
+     "id": "vocab-0790",
+     "mot": "dove",
+     "fr": "où"
+    },
+    {
+     "id": "vocab-0514",
+     "mot": "come",
+     "fr": "comment ; comme"
+    },
+    {
+     "id": "vocab-1949",
+     "mot": "quando",
+     "fr": "quand"
+    },
+    {
+     "id": "vocab-1721",
+     "mot": "perché",
+     "fr": "parce que ; pourquoi ; pour que"
+    },
+    {
+     "id": "vocab-1950",
+     "mot": "quanto",
+     "fr": "combien ; autant que"
+    },
+    {
+     "id": "vocab-1945",
+     "mot": "quale",
+     "fr": "quel ; lequel"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Interrogative dirette",
+     "url": "https://www.treccani.it/enciclopedia/interrogative-dirette_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G01",
+    "G02"
+   ],
+   "pour_aller_plus_loin": "Les questions rapportées (mi ha chiesto se…) relèvent du discours rapporté, fiche G42.",
+   "synthese": {
+    "reperes": [
+     "Question fermée : même ordre qu’à l’affirmative, intonation montante.",
+     "Question ouverte : mot interrogatif en tête, sujet après le verbe."
+    ],
+    "lignes": [
+     {
+      "usage": "Question fermée",
+      "exemple": {
+       "it": "Hai fame?",
+       "fr": "Tu as faim ?"
+      }
+     },
+     {
+      "usage": "Demander l’identité",
+      "exemple": {
+       "it": "Chi parla?",
+       "fr": "Qui est à l’appareil ?"
+      }
+     },
+     {
+      "usage": "Demander un prix",
+      "exemple": {
+       "it": "Quanto le devo?",
+       "fr": "Combien je vous dois ?"
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N2",
+    "N7",
+    "N3",
+    "N6",
+    "N10",
+    "N35",
+    "N66"
+   ]
+  },
+  {
+   "id": "G04",
+   "ordre": 4,
+   "titre": "La négation : non, non… mai, più, niente, nessuno",
+   "famille": "Premières phrases",
+   "niveau": "débutant",
+   "objectif": "Nier une phrase avec non, puis renforcer ou préciser la négation avec mai, più, niente, nessuno ou mica.",
+   "explication": "Non se place juste avant le verbe, ou avant les pronoms qui le précèdent. Il n’y a pas de second mot obligatoire comme « pas » en français. Pour dire « jamais », « plus », « rien » ou « personne », on garde non devant le verbe et on ajoute mai, più, niente ou nessuno après : c’est la double négation. Si nessuno ou niente vient avant le verbe, non disparaît.",
+   "constructions": [
+    {
+     "it": "Io stamattina non ho fame.",
+     "fr": "Moi, ce matin, je n’ai pas faim. Non seul suffit."
+    },
+    {
+     "it": "Non c’è mai posto.",
+     "fr": "Il n’y a jamais de place. Non + verbe + mai."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Non devant le verbe, puis le mot qui précise la négation.",
+     "formes": [
+      {
+       "it": "non… mai",
+       "fr": "ne… jamais"
+      },
+      {
+       "it": "non… più",
+       "fr": "ne… plus"
+      },
+      {
+       "it": "non… niente / nulla",
+       "fr": "ne… rien"
+      },
+      {
+       "it": "non… nessuno",
+       "fr": "ne… personne ; aucun"
+      },
+      {
+       "it": "non… ancora",
+       "fr": "ne… pas encore"
+      },
+      {
+       "it": "non… mica",
+       "fr": "ne… pas du tout (familier, marque la surprise)"
+      }
+     ]
+    },
+    {
+     "texte": "Quand le mot négatif vient avant le verbe, non disparaît.",
+     "formes": [
+      {
+       "it": "non viene nessuno",
+       "fr": "personne ne vient"
+      },
+      {
+       "it": "nessuno viene",
+       "fr": "personne ne vient"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Ne traduisez pas « pas » : non suffit. « Non ho fame », et non « non ho pas fame ».",
+    "Non précède aussi les pronoms placés devant le verbe : non ti assumeranno, non ci sono.",
+    "Avec nessuno ou niente placé avant le verbe, on n’ajoute pas non : nessuno fa niente.",
+    "Più a deux sens : « plus » dans non… più (négation) et « plus » de comparaison (più bello). Le contexte tranche.",
+    "Mica est familier : il renforce la négation et exprime souvent l’étonnement."
+   ],
+   "exemples": [
+    {
+     "source": "N2-S04",
+     "cible": {
+      "it": "non ho fame",
+      "fr": "je n'ai pas faim"
+     },
+     "commentaire": "Négation simple : non devant le verbe, sans autre mot.",
+     "it": "Io stamattina non ho fame.",
+     "fr": "Moi, ce matin, je n'ai pas faim."
+    },
+    {
+     "source": "N3-S04",
+     "cible": {
+      "it": "non c’è mai posto",
+      "fr": "il n'y a jamais de place"
+     },
+     "commentaire": "Non + c’è + mai : « ne… jamais ».",
+     "it": "e non c’è mai posto!",
+     "fr": "et il n'y a jamais de place !"
+    },
+    {
+     "source": "N18-S05",
+     "cible": {
+      "it": "non fanno più salire nessuno",
+      "fr": "ne laissent plus monter personne"
+     },
+     "commentaire": "Trois mots négatifs : non, più et nessuno se cumulent sans s’annuler.",
+     "it": "Pensa che a volte gli autisti non fanno più salire nessuno alle fermate,",
+     "fr": "Figure-toi que parfois les chauffeurs ne laissent plus monter personne aux arrêts,"
+    },
+    {
+     "source": "N18-S08",
+     "cible": {
+      "it": "nessuno fa niente",
+      "fr": "personne ne fait rien"
+     },
+     "commentaire": "Nessuno ouvre la proposition : non n’apparaît pas.",
+     "it": "Sì, tutti sanno che ci sono dei problemi e nessuno fa niente!",
+     "fr": "Oui, tout le monde sait qu'il y a des problèmes et personne ne fait rien !"
+    },
+    {
+     "source": "N33-S08",
+     "cible": {
+      "it": "non so ancora usare la forma di cortesia",
+      "fr": "je ne sais pas encore utiliser la forme de politesse"
+     },
+     "commentaire": "Non… ancora : « ne… pas encore ».",
+     "it": "Sono qui per imparare l’italiano e non so ancora usare la forma di cortesia con il \"lei\".",
+     "fr": "Je suis ici pour apprendre l'italien et je ne sais pas encore utiliser la forme de politesse avec le « lei »."
+    },
+    {
+     "source": "N8-S05",
+     "cible": {
+      "it": "non sembri mica portoghese",
+      "fr": "tu n'as pas du tout l'air portugaise"
+     },
+     "commentaire": "Mica renforce la négation et exprime la surprise.",
+     "it": "Ma tu sei bionda, non sembri mica portoghese!",
+     "fr": "Mais tu es blonde, tu n'as pas du tout l'air portugaise !"
+    },
+    {
+     "source": "N30-S06",
+     "cible": {
+      "it": "io non sono per niente difficile col cibo",
+      "fr": "moi je ne suis pas du tout difficile pour la nourriture"
+     },
+     "commentaire": "Non… per niente : « pas du tout ».",
+     "it": "Guardi, io non sono per niente difficile col cibo, ma i miei parenti sì, allora vorrei sapere:",
+     "fr": "Voyez-vous, moi je ne suis pas du tout difficile pour la nourriture, mais ma famille, si ; alors je voudrais savoir :"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « Il n’y a jamais de place » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Non c’è più posto.",
+      "fr": "Il n’y a plus de place."
+     },
+     {
+      "id": "choix-2",
+      "it": "C’è mai posto.",
+      "fr": "Il y a jamais de place (incorrect : il manque non)."
+     },
+     {
+      "id": "choix-3",
+      "it": "Non c’è mai posto.",
+      "fr": "Il n’y a jamais de place."
+     }
+    ],
+    "bonne_reponse": "choix-3",
+    "explication": "Mai, placé après le verbe, a besoin de non devant le verbe. Più signifierait « plus ».",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Il n’y a jamais de place » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Non c’è più posto.",
+       "fr": "Il n’y a plus de place."
+      },
+      {
+       "id": "choix-2",
+       "it": "C’è mai posto.",
+       "fr": "Il y a jamais de place (incorrect : il manque non)."
+      },
+      {
+       "id": "choix-3",
+       "it": "Non c’è mai posto.",
+       "fr": "Il n’y a jamais de place."
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Mai, placé après le verbe, a besoin de non devant le verbe. Più signifierait « plus ».",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Quelle phrase signifie « Personne ne fait rien » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Nessuno fa niente.",
+       "fr": "Personne ne fait rien."
+      },
+      {
+       "id": "choix-2",
+       "it": "Nessuno non fa niente.",
+       "fr": "Forme incorrecte : non est de trop."
+      },
+      {
+       "id": "choix-3",
+       "it": "Non fa niente.",
+       "fr": "Il ne fait rien. / Ça ne fait rien."
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Quand nessuno précède le verbe, on n’ajoute pas non. Sans nessuno, la phrase perd son sujet.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1535",
+     "mot": "non",
+     "fr": "ne... pas, non"
+    },
+    {
+     "id": "vocab-1337",
+     "mot": "mai",
+     "fr": "jamais"
+    },
+    {
+     "id": "vocab-1792",
+     "mot": "più",
+     "fr": "plus"
+    },
+    {
+     "id": "vocab-1528",
+     "mot": "niente",
+     "fr": "rien"
+    },
+    {
+     "id": "vocab-1524",
+     "mot": "nessuno",
+     "fr": "personne ; aucun"
+    },
+    {
+     "id": "vocab-1432",
+     "mot": "mica",
+     "fr": "pas du tout (renforce la négation)"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Negazione",
+     "url": "https://www.treccani.it/enciclopedia/negazione_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G01"
+   ],
+   "pour_aller_plus_loin": "Les indéfinis nessuno, niente, qualcuno et ognuno sont repris dans la fiche G44.",
+   "synthese": {
+    "reperes": [
+     "Non se place devant le verbe et ses pronoms ; aucun second mot n’est obligatoire.",
+     "Mai, più, niente, nessuno viennent après le verbe et s’ajoutent à non."
+    ],
+    "lignes": [
+     {
+      "usage": "Nier",
+      "exemple": {
+       "it": "Non ho fame.",
+       "fr": "Je n’ai pas faim."
+      }
+     },
+     {
+      "usage": "Dire « jamais »",
+      "exemple": {
+       "it": "Non c’è mai posto.",
+       "fr": "Il n’y a jamais de place."
+      }
+     },
+     {
+      "usage": "Dire « personne… rien »",
+      "exemple": {
+       "it": "Nessuno fa niente.",
+       "fr": "Personne ne fait rien."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N2",
+    "N3",
+    "N18",
+    "N33",
+    "N8",
+    "N30"
+   ]
+  },
+  {
+   "id": "G05",
+   "ordre": 5,
+   "titre": "Genre et pluriel des noms et des adjectifs",
+   "famille": "Noms, articles et déterminants",
+   "niveau": "débutant",
+   "objectif": "Reconnaître le genre d’un nom et former le pluriel des noms et des adjectifs.",
+   "explication": "Chaque nom est masculin ou féminin, et le genre ne correspond pas toujours au français. La terminaison change au pluriel : -o devient -i, -a devient -e, -e devient -i. L’adjectif s’accorde avec le nom et suit les mêmes règles. Certains noms ne changent pas au pluriel : ceux qui finissent par une voyelle accentuée, les mots abrégés et la plupart des mots étrangers.",
+   "constructions": [
+    {
+     "it": "Gli spagnoli sono molto simpatici.",
+     "fr": "Les Espagnols sont très sympathiques. Masculin pluriel en -i."
+    },
+    {
+     "it": "le scarpe nere",
+     "fr": "les chaussures noires. Féminin pluriel en -e."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Les trois modèles réguliers.",
+     "formes": [
+      {
+       "it": "gatto → gatti",
+       "fr": "chat → chats (masculin en -o)"
+      },
+      {
+       "it": "scarpa → scarpe",
+       "fr": "chaussure → chaussures (féminin en -a)"
+      },
+      {
+       "it": "cane → cani",
+       "fr": "chien → chiens (masculin ou féminin en -e)"
+      },
+      {
+       "it": "portoghese → portoghesi",
+       "fr": "portugais, portugaise → portugais, portugaises"
+      }
+     ]
+    },
+    {
+     "texte": "Des noms invariables.",
+     "formes": [
+      {
+       "it": "la città → le città",
+       "fr": "la ville → les villes (voyelle finale accentuée)"
+      },
+      {
+       "it": "la foto → le foto",
+       "fr": "la photo → les photos (mot abrégé de fotografia)"
+      },
+      {
+       "it": "il film → i film",
+       "fr": "le film → les films (mot étranger)"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Un adjectif en -e a la même forme au masculin et au féminin : portoghese, portoghesi.",
+    "Foto est féminin, car c’est l’abréviation de fotografia : la foto, le foto.",
+    "Seul l’article indique alors le nombre : la città, le città.",
+    "Les noms en -trice sont le féminin de noms en -tore : pittore, pittrice ; au pluriel, pittrici."
+   ],
+   "exemples": [
+    {
+     "source": "N3-S07",
+     "cible": {
+      "it": "Gli spagnoli sono molto simpatici",
+      "fr": "Les Espagnols sont très sympathiques"
+     },
+     "commentaire": "Spagnolo devient spagnoli ; simpatico devient simpatici.",
+     "it": "Gli spagnoli sono molto simpatici!",
+     "fr": "Les Espagnols sont très sympathiques !"
+    },
+    {
+     "source": "N8-T03",
+     "cible": {
+      "it": "Siete bionde, non sembrate mica portoghesi",
+      "fr": "Vous êtes blondes, vous n'avez pas du tout l'air portugaises"
+     },
+     "commentaire": "Bionda devient bionde ; portoghese devient portoghesi, au féminin comme au masculin.",
+     "it": "Siete bionde, non sembrate mica portoghesi!",
+     "fr": "Vous êtes blondes, vous n'avez pas du tout l'air portugaises !"
+    },
+    {
+     "source": "N9-S01",
+     "cible": {
+      "it": "le scarpe nere",
+      "fr": "les chaussures noires"
+     },
+     "commentaire": "Scarpa et nera, féminins en -a, prennent -e au pluriel.",
+     "it": "Vorrei provare le scarpe nere che sono in vetrina.",
+     "fr": "Je voudrais essayer les chaussures noires qui sont en vitrine."
+    },
+    {
+     "source": "N13-S08",
+     "cible": {
+      "it": "i gatti, i cani e tutti gli animali",
+      "fr": "les chats, les chiens et tous les animaux"
+     },
+     "commentaire": "Gatto → gatti ; cane → cani ; animale → animali.",
+     "it": "loro adorano i gatti, i cani e tutti gli animali!",
+     "fr": "ils adorent les chats, les chiens et tous les animaux !"
+    },
+    {
+     "source": "N15-S01",
+     "cible": {
+      "it": "Sono le foto delle mie vacanze",
+      "fr": "Ce sont les photos de mes vacances"
+     },
+     "commentaire": "Foto ne change pas : l’article le indique le pluriel.",
+     "it": "Vedete? Sono le foto delle mie vacanze in Sardegna con Anna e Massimo.",
+     "fr": "Vous voyez ? Ce sont les photos de mes vacances en Sardaigne avec Anna et Massimo."
+    },
+    {
+     "source": "N40-T03",
+     "cible": {
+      "it": "le città da visitare",
+      "fr": "les villes à visiter"
+     },
+     "commentaire": "Città, terminé par une voyelle accentuée, est invariable.",
+     "it": "Quando saremo tornati dall’Italia vi diremo quali sono le città da visitare.",
+     "fr": "Quand nous serons rentrés d'Italie, nous vous dirons quelles sont les villes à visiter."
+    },
+    {
+     "source": "N19-S05",
+     "cible": {
+      "it": "pittrici, scultrici, scrittrici",
+      "fr": "des femmes peintres, des sculptrices, des écrivaines"
+     },
+     "commentaire": "Pluriels de pittrice, scultrice, scrittrice, féminins en -trice.",
+     "it": "Perché non ci sono mai film su pittrici, scultrici, scrittrici e poetesse,",
+     "fr": "Pourquoi n’y a-t-il jamais de films sur des femmes peintres, des sculptrices, des écrivaines et des poétesses,"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Quel est le pluriel de « la scarpa nera » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "le scarpe nere",
+      "fr": "les chaussures noires"
+     },
+     {
+      "id": "choix-2",
+      "it": "le scarpi neri",
+      "fr": "forme incorrecte"
+     },
+     {
+      "id": "choix-3",
+      "it": "la scarpe nere",
+      "fr": "forme incorrecte : l’article reste au singulier"
+     }
+    ],
+    "bonne_reponse": "choix-1",
+    "explication": "Au féminin, -a devient -e pour le nom comme pour l’adjectif, et la devient le.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Quel est le pluriel de « la scarpa nera » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "le scarpe nere",
+       "fr": "les chaussures noires"
+      },
+      {
+       "id": "choix-2",
+       "it": "le scarpi neri",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-3",
+       "it": "la scarpe nere",
+       "fr": "forme incorrecte : l’article reste au singulier"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Au féminin, -a devient -e pour le nom comme pour l’adjectif, et la devient le.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « les villes » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "le citte",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-2",
+       "it": "le città",
+       "fr": "les villes"
+      },
+      {
+       "id": "choix-3",
+       "it": "i città",
+       "fr": "forme incorrecte : città est féminin"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Città finit par une voyelle accentuée : le nom ne change pas, seul l’article passe au pluriel.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1012",
+     "mot": "gatto",
+     "fr": "chat"
+    },
+    {
+     "id": "vocab-0369",
+     "mot": "cane",
+     "fr": "chien"
+    },
+    {
+     "id": "vocab-2196",
+     "mot": "scarpa",
+     "fr": "chaussure"
+    },
+    {
+     "id": "vocab-0966",
+     "mot": "foto",
+     "fr": "photo"
+    },
+    {
+     "id": "vocab-0483",
+     "mot": "città",
+     "fr": "ville"
+    },
+    {
+     "id": "vocab-1826",
+     "mot": "portoghese",
+     "fr": "portugais"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Morfologia",
+     "url": "https://www.treccani.it/enciclopedia/morfologia_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Genere e numero degli aggettivi",
+     "url": "https://www.treccani.it/enciclopedia/genere-e-numero-degli-aggettivi_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G01"
+   ],
+   "pour_aller_plus_loin": "Le choix de l’article selon la première lettre du nom est traité dans les fiches G06 et G07.",
+   "synthese": {
+    "reperes": [
+     "-o → -i, -a → -e, -e → -i ; l’adjectif suit le nom.",
+     "Voyelle accentuée, mot abrégé ou mot étranger : le nom ne change pas."
+    ],
+    "lignes": [
+     {
+      "usage": "Masculin pluriel",
+      "exemple": {
+       "it": "Gli spagnoli sono simpatici.",
+       "fr": "Les Espagnols sont sympathiques."
+      }
+     },
+     {
+      "usage": "Féminin pluriel",
+      "exemple": {
+       "it": "le scarpe nere",
+       "fr": "les chaussures noires"
+      }
+     },
+     {
+      "usage": "Nom invariable",
+      "exemple": {
+       "it": "le città",
+       "fr": "les villes"
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N3",
+    "N8",
+    "N9",
+    "N13",
+    "N15",
+    "N40",
+    "N19"
+   ]
+  },
+  {
+   "id": "G06",
+   "ordre": 6,
+   "titre": "L’article défini : il, lo, la, l’, i, gli, le",
+   "famille": "Noms, articles et déterminants",
+   "niveau": "débutant",
+   "objectif": "Choisir la forme de l’article défini selon le genre, le nombre et la première lettre du mot qui suit.",
+   "explication": "L’article défini change selon le genre et le nombre, mais aussi selon le son qui commence le mot suivant. Au masculin, on emploie il et i devant la plupart des consonnes, lo et gli devant s + consonne, z, gn, ps, x ou y, et l’ et gli devant une voyelle. Au féminin, la devient l’ devant une voyelle ; le pluriel est toujours le. C’est le mot qui suit immédiatement l’article qui compte, nom ou adjectif.",
+   "constructions": [
+    {
+     "it": "lo stivale e il sandalo",
+     "fr": "la botte et la sandale : lo devant s + consonne, il ailleurs."
+    },
+    {
+     "it": "l’ascensore",
+     "fr": "l’ascenseur : l’ devant une voyelle."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Masculin.",
+     "formes": [
+      {
+       "it": "il sandalo → i sandali",
+       "fr": "devant la plupart des consonnes"
+      },
+      {
+       "it": "lo stivale → gli stivali",
+       "fr": "devant s + consonne, z, gn, ps, x, y"
+      },
+      {
+       "it": "l’autunno → gli alberi",
+       "fr": "devant une voyelle"
+      }
+     ]
+    },
+    {
+     "texte": "Féminin.",
+     "formes": [
+      {
+       "it": "la scarpa → le scarpe",
+       "fr": "devant une consonne"
+      },
+      {
+       "it": "l’università → le università",
+       "fr": "devant une voyelle ; le pluriel le ne s’élide pas"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Le choix dépend du mot qui suit l’article : lo studente, mais il nuovo studente.",
+    "Gli s’emploie au pluriel devant une voyelle comme devant s + consonne : gli italiani, gli stivali.",
+    "On parle de quelqu’un avec l’article : i signori Biagini. On s’adresse à lui sans article : signor Biagini !",
+    "Comme en français, les noms de langues et les notions générales prennent l’article : studiamo l’italiano, amo il caldo."
+   ],
+   "exemples": [
+    {
+     "source": "N9-S04",
+     "cible": {
+      "it": "lo stivale in inverno e il sandalo in estate",
+      "fr": "les bottes en hiver et les sandales en été"
+     },
+     "commentaire": "Lo devant st- ; il devant s + voyelle (sandalo).",
+     "it": "Sì, lo stivale in inverno e il sandalo in estate, vero?",
+     "fr": "Oui, les bottes en hiver et les sandales en été, n'est-ce pas ?"
+    },
+    {
+     "source": "N9-S06",
+     "cible": {
+      "it": "gli stivali",
+      "fr": "des bottes"
+     },
+     "commentaire": "Le pluriel de lo est gli.",
+     "it": "Io porto gli stivali anche con la bella stagione,",
+     "fr": "Moi, je porte des bottes même à la belle saison,"
+    },
+    {
+     "source": "N8-S07",
+     "cible": {
+      "it": "né gli italiani né i portoghesi",
+      "fr": "ni les Italiens ni les Portugais"
+     },
+     "commentaire": "Gli devant une voyelle ; i devant une consonne simple.",
+     "it": "Allora né gli italiani né i portoghesi sono tutti mori!",
+     "fr": "Alors ni les Italiens ni les Portugais ne sont tous bruns !"
+    },
+    {
+     "source": "N4-S05",
+     "cible": {
+      "it": "c’è l’ascensore?",
+      "fr": "il y a un ascenseur ?"
+     },
+     "commentaire": "L’ devant voyelle. Le français préfère ici l’article indéfini.",
+     "it": "Scusi, sono molto stanca, c’è l’ascensore?",
+     "fr": "Excusez-moi, je suis très fatiguée, il y a un ascenseur ?"
+    },
+    {
+     "source": "N9-S01",
+     "cible": {
+      "it": "le scarpe nere",
+      "fr": "les chaussures noires"
+     },
+     "commentaire": "Féminin pluriel : le.",
+     "it": "Vorrei provare le scarpe nere che sono in vetrina.",
+     "fr": "Je voudrais essayer les chaussures noires qui sont en vitrine."
+    },
+    {
+     "source": "N23-S12",
+     "cible": {
+      "it": "la stagione più bella è l’autunno",
+      "fr": "la plus belle saison, c'est l'automne"
+     },
+     "commentaire": "La devant consonne, l’ devant voyelle.",
+     "it": "Per me la stagione più bella è l’autunno: adoro gli alberi coperti di foglie di tutti i colori!",
+     "fr": "Pour moi, la plus belle saison, c'est l'automne : j'adore les arbres couverts de feuilles de toutes les couleurs !"
+    },
+    {
+     "source": "N4-T05",
+     "cible": {
+      "it": "Siamo i signori Biagini",
+      "fr": "Nous sommes monsieur et madame Biagini"
+     },
+     "commentaire": "On parle des personnes : signori prend l’article. Comparez avec N4-S04, « signor Biagini », où l’on s’adresse à lui.",
+     "it": "Siamo i signori Biagini.",
+     "fr": "Nous sommes monsieur et madame Biagini."
+    },
+    {
+     "source": "N9-T04",
+     "cible": {
+      "it": "Studiamo l’italiano",
+      "fr": "Nous étudions l'italien"
+     },
+     "commentaire": "Un nom de langue prend l’article, comme en français.",
+     "it": "Studiamo l’italiano all’università di Milano.",
+     "fr": "Nous étudions l'italien à l'université de Milan."
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Quel article convient devant « stivali » (bottes, masculin pluriel) ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "i stivali",
+      "fr": "forme incorrecte"
+     },
+     {
+      "id": "choix-2",
+      "it": "le stivali",
+      "fr": "forme incorrecte : stivale est masculin"
+     },
+     {
+      "id": "choix-3",
+      "it": "gli stivali",
+      "fr": "les bottes"
+     }
+    ],
+    "bonne_reponse": "choix-3",
+    "explication": "Stivale commence par s + consonne : lo au singulier, gli au pluriel.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Quel article convient devant « stivali » (bottes, masculin pluriel) ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "i stivali",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-2",
+       "it": "le stivali",
+       "fr": "forme incorrecte : stivale est masculin"
+      },
+      {
+       "id": "choix-3",
+       "it": "gli stivali",
+       "fr": "les bottes"
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Stivale commence par s + consonne : lo au singulier, gli au pluriel.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Vous saluez M. Biagini à la réception. Que dites-vous ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Buongiorno, il signor Biagini!",
+       "fr": "forme incorrecte pour s’adresser à quelqu’un"
+      },
+      {
+       "id": "choix-2",
+       "it": "Buongiorno, signor Biagini!",
+       "fr": "Bonjour, monsieur Biagini !"
+      },
+      {
+       "id": "choix-3",
+       "it": "Buongiorno, lo signor Biagini!",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "On s’adresse à une personne sans article. Signore devient signor devant le nom de famille.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1110",
+     "mot": "il",
+     "fr": "le, la, les (article défini)"
+    },
+    {
+     "id": "vocab-2415",
+     "mot": "stivale",
+     "fr": "botte"
+    },
+    {
+     "id": "vocab-0189",
+     "mot": "ascensore",
+     "fr": "ascenseur"
+    },
+    {
+     "id": "vocab-2196",
+     "mot": "scarpa",
+     "fr": "chaussure"
+    },
+    {
+     "id": "vocab-2299",
+     "mot": "signore",
+     "fr": "monsieur ; madame (signora) ; Seigneur"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Articolo",
+     "url": "https://www.treccani.it/enciclopedia/articolo_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Articoli",
+     "url": "https://www.treccani.it/enciclopedia/articoli_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G05"
+   ],
+   "pour_aller_plus_loin": "L’article se soude aux prépositions a, di, da, in, su : voir la fiche G08. Avec les possessifs, voir la fiche G09.",
+   "synthese": {
+    "reperes": [
+     "Il / i devant consonne ; lo / gli devant s + consonne, z, gn, ps ; l’ / gli devant voyelle.",
+     "La / le au féminin ; la devient l’ devant voyelle."
+    ],
+    "lignes": [
+     {
+      "usage": "Masculin, consonne",
+      "exemple": {
+       "it": "il sandalo",
+       "fr": "la sandale"
+      }
+     },
+     {
+      "usage": "Masculin, s + consonne",
+      "exemple": {
+       "it": "gli stivali",
+       "fr": "les bottes"
+      }
+     },
+     {
+      "usage": "Voyelle",
+      "exemple": {
+       "it": "l’ascensore",
+       "fr": "l’ascenseur"
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N9",
+    "N8",
+    "N4",
+    "N23"
+   ]
+  },
+  {
+   "id": "G07",
+   "ordre": 7,
+   "titre": "L’article indéfini : un, uno, una, un’",
+   "famille": "Noms, articles et déterminants",
+   "niveau": "débutant",
+   "objectif": "Choisir entre un, uno, una et un’, et exprimer « des » au pluriel.",
+   "explication": "Au masculin, on emploie un devant la plupart des mots, y compris devant une voyelle, et uno devant s + consonne, z, gn, ps, x ou y, comme pour lo. Au féminin, una devient un’ devant une voyelle. L’article indéfini n’a pas de pluriel : pour dire « des », on utilise di + article défini (dei, degli, delle), ou rien du tout.",
+   "constructions": [
+    {
+     "it": "Un caffè e una brioche",
+     "fr": "Un café et un croissant."
+    },
+    {
+     "it": "uno spuntino",
+     "fr": "un en-cas : uno devant s + consonne."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Singulier.",
+     "formes": [
+      {
+       "it": "un caffè, un appuntamento",
+       "fr": "masculin, devant consonne ou voyelle"
+      },
+      {
+       "it": "uno spuntino, uno snack",
+       "fr": "masculin, devant s + consonne, z, gn, ps"
+      },
+      {
+       "it": "una brioche",
+       "fr": "féminin, devant consonne"
+      },
+      {
+       "it": "un’ora, un’ottima scelta",
+       "fr": "féminin, devant voyelle"
+      }
+     ]
+    },
+    {
+     "texte": "« Des » au pluriel.",
+     "formes": [
+      {
+       "it": "dei problemi",
+       "fr": "des problèmes (di + i)"
+      },
+      {
+       "it": "delle sardine",
+       "fr": "des sardines (di + le)"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Pas d’apostrophe au masculin : un appuntamento, un ottimo cuoco.",
+    "Apostrophe obligatoire au féminin devant une voyelle : un’ora, un’ottima scelta.",
+    "Comme pour l’article défini, c’est le mot qui suit qui compte : un’ottima scelta, mais una scelta.",
+    "Au pluriel, « des » peut aussi rester sans traduction : Ho fatto foto (j’ai fait des photos)."
+   ],
+   "exemples": [
+    {
+     "source": "N2-S02",
+     "cible": {
+      "it": "Un caffè e una brioche",
+      "fr": "Un café et un croissant"
+     },
+     "commentaire": "Un au masculin, una au féminin. Brioche est féminin en italien.",
+     "it": "Un caffè e una brioche, come al solito?",
+     "fr": "Un café et un croissant, comme d'habitude ?"
+    },
+    {
+     "source": "N16-T01",
+     "cible": {
+      "it": "Vuoi fare uno spuntino?",
+      "fr": "Tu veux manger un morceau ?"
+     },
+     "commentaire": "Uno devant sp-.",
+     "it": "Vuoi fare uno spuntino? - Magari!",
+     "fr": "Tu veux manger un morceau ? – Avec plaisir !"
+    },
+    {
+     "source": "N28-S03",
+     "cible": {
+      "it": "Ho un appuntamento molto importante",
+      "fr": "J'ai un rendez-vous très important"
+     },
+     "commentaire": "Masculin devant voyelle : un, sans apostrophe.",
+     "it": "Ho un appuntamento molto importante per trovare un appartamento in affitto.",
+     "fr": "J'ai un rendez-vous très important pour trouver un appartement à louer."
+    },
+    {
+     "source": "N24-S04",
+     "cible": {
+      "it": "Fra un’ora?",
+      "fr": "Dans une heure ?"
+     },
+     "commentaire": "Ora est féminin : una devient un’.",
+     "it": "Fra un’ora? Ma io muoio di fame!",
+     "fr": "Dans une heure ? Mais je meurs de faim !"
+    },
+    {
+     "source": "N9-S02",
+     "cible": {
+      "it": "è un’ottima scelta",
+      "fr": "c’est un excellent choix"
+     },
+     "commentaire": "L’adjectif ottima, qui commence par une voyelle, provoque l’élision.",
+     "it": "Bravissima! La scarpa sportiva ma elegante è un’ottima scelta!",
+     "fr": "Bravo ! Une chaussure à la fois sportive et élégante, c’est un excellent choix !"
+    },
+    {
+     "source": "N18-S08",
+     "cible": {
+      "it": "ci sono dei problemi",
+      "fr": "il y a des problèmes"
+     },
+     "commentaire": "Dei (di + i) joue le rôle de pluriel de un.",
+     "it": "Sì, tutti sanno che ci sono dei problemi e nessuno fa niente!",
+     "fr": "Oui, tout le monde sait qu'il y a des problèmes et personne ne fait rien !"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Quelle forme convient pour « un rendez-vous » (appuntamento, masculin) ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "un’appuntamento",
+      "fr": "forme incorrecte : pas d’apostrophe au masculin"
+     },
+     {
+      "id": "choix-2",
+      "it": "un appuntamento",
+      "fr": "un rendez-vous"
+     },
+     {
+      "id": "choix-3",
+      "it": "uno appuntamento",
+      "fr": "forme incorrecte"
+     }
+    ],
+    "bonne_reponse": "choix-2",
+    "explication": "Devant une voyelle, le masculin garde un, sans apostrophe. Uno est réservé à s + consonne, z, gn, ps.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Quelle forme convient pour « un rendez-vous » (appuntamento, masculin) ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "un’appuntamento",
+       "fr": "forme incorrecte : pas d’apostrophe au masculin"
+      },
+      {
+       "id": "choix-2",
+       "it": "un appuntamento",
+       "fr": "un rendez-vous"
+      },
+      {
+       "id": "choix-3",
+       "it": "uno appuntamento",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Devant une voyelle, le masculin garde un, sans apostrophe. Uno est réservé à s + consonne, z, gn, ps.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « dans une heure » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "fra un’ora",
+       "fr": "dans une heure"
+      },
+      {
+       "id": "choix-2",
+       "it": "fra un ora",
+       "fr": "forme incorrecte : ora est féminin"
+      },
+      {
+       "id": "choix-3",
+       "it": "fra uno ora",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Ora est féminin et commence par une voyelle : una s’élide en un’.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-2608",
+     "mot": "uno",
+     "fr": "un, une (article indéfini)"
+    },
+    {
+     "id": "vocab-0343",
+     "mot": "caffè",
+     "fr": "café"
+    },
+    {
+     "id": "vocab-2387",
+     "mot": "spuntino",
+     "fr": "en-cas, casse-croûte"
+    },
+    {
+     "id": "vocab-0159",
+     "mot": "appuntamento",
+     "fr": "rendez-vous"
+    },
+    {
+     "id": "vocab-1596",
+     "mot": "ora",
+     "fr": "heure"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Indeterminativi, articoli",
+     "url": "https://www.treccani.it/enciclopedia/articoli-indeterminativi_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G06"
+   ],
+   "pour_aller_plus_loin": "Dei, degli, delle sont des prépositions articulées : la fiche G08 en donne toutes les formes.",
+   "synthese": {
+    "reperes": [
+     "Un devant consonne ou voyelle ; uno devant s + consonne, z, gn, ps.",
+     "Una devient un’ devant voyelle ; « des » se dit dei, degli, delle."
+    ],
+    "lignes": [
+     {
+      "usage": "Masculin",
+      "exemple": {
+       "it": "un appuntamento",
+       "fr": "un rendez-vous"
+      }
+     },
+     {
+      "usage": "Masculin, s + consonne",
+      "exemple": {
+       "it": "uno spuntino",
+       "fr": "un en-cas"
+      }
+     },
+     {
+      "usage": "Féminin, voyelle",
+      "exemple": {
+       "it": "un’ora",
+       "fr": "une heure"
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N2",
+    "N16",
+    "N28",
+    "N24",
+    "N9",
+    "N18"
+   ]
+  },
+  {
+   "id": "G08",
+   "ordre": 8,
+   "titre": "Les prépositions articulées : al, del, nel, dal, sul…",
+   "famille": "Noms, articles et déterminants",
+   "niveau": "débutant",
+   "objectif": "Souder les prépositions a, di, da, in, su à l’article défini.",
+   "explication": "Devant un article défini, les prépositions a, di, da, in et su se soudent à lui en un seul mot, comme « au » ou « du » en français, mais de façon beaucoup plus systématique. In devient ne- et di devient de- : in + il donne nel, di + il donne del. La forme obtenue suit les règles de l’article : al, allo, all’, alla, ai, agli, alle. Con et per se combinent rarement : on écrit plutôt con il, per la.",
+   "constructions": [
+    {
+     "it": "al secondo piano",
+     "fr": "au deuxième étage : a + il."
+    },
+    {
+     "it": "nel Sud",
+     "fr": "dans le Sud : in + il."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Les cinq prépositions qui se soudent, devant il, lo, l’, la, i, gli, le.",
+     "formes": [
+      {
+       "it": "a → al, allo, all’, alla, ai, agli, alle",
+       "fr": "à"
+      },
+      {
+       "it": "di → del, dello, dell’, della, dei, degli, delle",
+       "fr": "de"
+      },
+      {
+       "it": "da → dal, dallo, dall’, dalla, dai, dagli, dalle",
+       "fr": "de (provenance), chez, par"
+      },
+      {
+       "it": "in → nel, nello, nell’, nella, nei, negli, nelle",
+       "fr": "dans, en"
+      },
+      {
+       "it": "su → sul, sullo, sull’, sulla, sui, sugli, sulle",
+       "fr": "sur"
+      }
+     ]
+    },
+    {
+     "texte": "Les prépositions qui restent séparées dans l’usage courant.",
+     "formes": [
+      {
+       "it": "con gli occhi azzurri",
+       "fr": "avec les yeux bleus"
+      },
+      {
+       "it": "per l’informazione",
+       "fr": "pour le renseignement"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "La soudure suit les règles de l’article : allo scoglio (s + consonne), all’università (voyelle).",
+    "Sans article, pas de soudure : in Italia, a Milano, di Botticelli.",
+    "La préposition italienne ne correspond pas toujours à la française : sul calendario se traduit « dans le calendrier ».",
+    "Del, della, dei… servent aussi de partitif : dei problemi (des problèmes)."
+   ],
+   "exemples": [
+    {
+     "source": "N4-S04",
+     "cible": {
+      "it": "al secondo piano",
+      "fr": "au deuxième étage"
+     },
+     "commentaire": "A + il = al.",
+     "it": "Benissimo, signor Biagini, è la stanza ottantacinque, al secondo piano.",
+     "fr": "Très bien, monsieur Biagini, c'est la chambre quatre-vingt-cinq, au deuxième étage."
+    },
+    {
+     "source": "N8-S04",
+     "cible": {
+      "it": "studiamo all’università per stranieri",
+      "fr": "nous étudions à l'université pour étrangers"
+     },
+     "commentaire": "A + l’ = all’ ; per reste séparé.",
+     "it": "Siamo portoghesi e studiamo all’università per stranieri.",
+     "fr": "Nous sommes portugais et nous étudions à l'université pour étrangers."
+    },
+    {
+     "source": "N10-S07",
+     "cible": {
+      "it": "nel Sud",
+      "fr": "dans le Sud"
+     },
+     "commentaire": "In + il = nel.",
+     "it": "Purtroppo è difficile trovare lavoro nel Sud!",
+     "fr": "Malheureusement, c'est difficile de trouver du travail dans le Sud !"
+    },
+    {
+     "source": "N15-S01",
+     "cible": {
+      "it": "le foto delle mie vacanze",
+      "fr": "les photos de mes vacances"
+     },
+     "commentaire": "Di + le = delle.",
+     "it": "Vedete? Sono le foto delle mie vacanze in Sardegna con Anna e Massimo.",
+     "fr": "Vous voyez ? Ce sont les photos de mes vacances en Sardaigne avec Anna et Massimo."
+    },
+    {
+     "source": "N20-S06",
+     "cible": {
+      "it": "vengono dalla Spagna",
+      "fr": "elles viennent d'Espagne"
+     },
+     "commentaire": "Da + la = dalla : provenance. Les noms de pays prennent l’article en italien.",
+     "it": "No, signora, vengono dalla Spagna.",
+     "fr": "Non, madame, elles viennent d'Espagne."
+    },
+    {
+     "source": "N22-S06",
+     "cible": {
+      "it": "Guarda sul calendario del tuo cellulare",
+      "fr": "Regarde dans le calendrier de ton portable"
+     },
+     "commentaire": "Su + il = sul, di + il = del. Le français dit « dans ».",
+     "it": "Guarda sul calendario del tuo cellulare, sicuramente c’è scritto.",
+     "fr": "Regarde dans le calendrier de ton portable, c'est sûrement noté."
+    },
+    {
+     "source": "N18-T02",
+     "cible": {
+      "it": "Gli autisti degli autobus affollati non fanno più salire nessuno alle fermate",
+      "fr": "Les chauffeurs des bus bondés ne laissent plus monter personne aux arrêts"
+     },
+     "commentaire": "Di + gli = degli ; a + le = alle.",
+     "it": "Gli autisti degli autobus affollati non fanno più salire nessuno alle fermate.",
+     "fr": "Les chauffeurs des bus bondés ne laissent plus monter personne aux arrêts."
+    },
+    {
+     "source": "N30-S10",
+     "cible": {
+      "it": "le nostre taglioline allo scoglio",
+      "fr": "nos pâtes fines aux fruits de mer"
+     },
+     "commentaire": "A + lo = allo, devant s + consonne.",
+     "it": "I nostri clienti hanno sempre apprezzato le nostre taglioline allo scoglio.",
+     "fr": "Nos clients ont toujours apprécié nos pâtes fines aux fruits de mer."
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « dans le Sud » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "in il Sud",
+      "fr": "forme incorrecte : la préposition doit se souder"
+     },
+     {
+      "id": "choix-2",
+      "it": "nel Sud",
+      "fr": "dans le Sud"
+     },
+     {
+      "id": "choix-3",
+      "it": "nello Sud",
+      "fr": "forme incorrecte"
+     }
+    ],
+    "bonne_reponse": "choix-2",
+    "explication": "In + il donne nel. Nello s’emploierait devant s + consonne : nello stadio.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « dans le Sud » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "in il Sud",
+       "fr": "forme incorrecte : la préposition doit se souder"
+      },
+      {
+       "id": "choix-2",
+       "it": "nel Sud",
+       "fr": "dans le Sud"
+      },
+      {
+       "id": "choix-3",
+       "it": "nello Sud",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "In + il donne nel. Nello s’emploierait devant s + consonne : nello stadio.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Complétez : « Studiamo … università di Milano » (a + l’).",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "all’università",
+       "fr": "à l’université"
+      },
+      {
+       "id": "choix-2",
+       "it": "alla università",
+       "fr": "forme évitée : l’article s’élide devant voyelle"
+      },
+      {
+       "id": "choix-3",
+       "it": "al università",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Università commence par une voyelle : l’article est l’, et a + l’ donne all’.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0001",
+     "mot": "a",
+     "fr": "à"
+    },
+    {
+     "id": "vocab-0708",
+     "mot": "di",
+     "fr": "de ; du, de la, des (partitif)"
+    },
+    {
+     "id": "vocab-0671",
+     "mot": "da",
+     "fr": "de, depuis ; chez ; par"
+    },
+    {
+     "id": "vocab-1140",
+     "mot": "in",
+     "fr": "en, dans, à"
+    },
+    {
+     "id": "vocab-2440",
+     "mot": "su",
+     "fr": "sur ; en haut"
+    },
+    {
+     "id": "vocab-0544",
+     "mot": "con",
+     "fr": "avec"
+    },
+    {
+     "id": "vocab-1720",
+     "mot": "per",
+     "fr": "pour ; par"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Preposizioni",
+     "url": "https://www.treccani.it/enciclopedia/preposizioni_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Lingua italiana — È corretto scrivere « coi normanni » ?",
+     "url": "https://www.treccani.it/magazine/lingua_italiana/domande_e_risposte/grammatica/grammatica_220.html",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G06"
+   ],
+   "pour_aller_plus_loin": "Le tableau « Les prépositions en un coup d’œil » compare leurs principaux rôles.",
+   "synthese": {
+    "reperes": [
+     "A, di, da, in, su + article défini = un seul mot.",
+     "In → ne-, di → de- ; la fin suit l’article : nel, nello, nell’, nella…"
+    ],
+    "lignes": [
+     {
+      "usage": "a + il",
+      "exemple": {
+       "it": "al secondo piano",
+       "fr": "au deuxième étage"
+      }
+     },
+     {
+      "usage": "in + il",
+      "exemple": {
+       "it": "nel Sud",
+       "fr": "dans le Sud"
+      }
+     },
+     {
+      "usage": "da + la",
+      "exemple": {
+       "it": "dalla Spagna",
+       "fr": "d’Espagne"
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N4",
+    "N8",
+    "N10",
+    "N15",
+    "N20",
+    "N22",
+    "N18",
+    "N30"
+   ]
+  },
+  {
+   "id": "G09",
+   "ordre": 9,
+   "titre": "Les possessifs : il mio, mia moglie, il loro…",
+   "famille": "Noms, articles et déterminants",
+   "niveau": "débutant",
+   "objectif": "Employer les possessifs avec l’article, et savoir quand l’article disparaît.",
+   "explication": "En italien, le possessif est en général précédé de l’article : il mio vicino, la mia macchina. Il s’accorde avec la chose possédée, pas avec le possesseur. Exception importante : devant un nom de parenté au singulier, sans adjectif ni suffixe, on omet l’article : mia moglie, mio fratello. Loro est invariable et garde toujours l’article. Suo correspond à « son, sa » mais aussi à « votre » quand on vouvoie avec Lei.",
+   "constructions": [
+    {
+     "it": "Porto anche i miei vicini.",
+     "fr": "J’emmène aussi mes voisins. Article + possessif."
+    },
+    {
+     "it": "Lei è mia moglie.",
+     "fr": "C’est ma femme. Parenté au singulier : pas d’article."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Formes, accordées avec la chose possédée.",
+     "formes": [
+      {
+       "it": "il mio, la mia, i miei, le mie",
+       "fr": "mon, ma, mes"
+      },
+      {
+       "it": "il tuo, la tua, i tuoi, le tue",
+       "fr": "ton, ta, tes"
+      },
+      {
+       "it": "il suo, la sua, i suoi, le sue",
+       "fr": "son, sa, ses ; votre, vos (Lei)"
+      },
+      {
+       "it": "il nostro, la nostra, i nostri, le nostre",
+       "fr": "notre, nos"
+      },
+      {
+       "it": "il vostro, la vostra, i vostri, le vostre",
+       "fr": "votre, vos (voi)"
+      },
+      {
+       "it": "il loro, la loro, i loro, le loro",
+       "fr": "leur, leurs"
+      }
+     ]
+    },
+    {
+     "texte": "Avec les noms de parenté.",
+     "formes": [
+      {
+       "it": "mia moglie, mio fratello",
+       "fr": "singulier : sans article"
+      },
+      {
+       "it": "i miei nonni, i suoi zii",
+       "fr": "pluriel : avec article"
+      },
+      {
+       "it": "la tua mammina",
+       "fr": "nom modifié (suffixe, adjectif) : avec article"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Le possessif s’accorde avec l’objet : la sua macchina signifie « sa voiture », que le possesseur soit un homme ou une femme.",
+    "Suo peut vouloir dire « son » ou « votre » (Lei) : seul le contexte tranche.",
+    "Loro ne change jamais et garde l’article, même avec un nom de parenté : il loro figlio.",
+    "Mamma et papà, mots affectifs, prennent souvent l’article : la mia mamma."
+   ],
+   "exemples": [
+    {
+     "source": "N13-T05",
+     "cible": {
+      "it": "i miei vicini",
+      "fr": "mes voisins"
+     },
+     "commentaire": "Article + possessif, accordés au masculin pluriel.",
+     "it": "Porto anche i miei vicini.",
+     "fr": "J'emmène aussi mes voisins."
+    },
+    {
+     "source": "N1-S05",
+     "cible": {
+      "it": "mia moglie",
+      "fr": "ma femme"
+     },
+     "commentaire": "Nom de parenté au singulier : pas d’article.",
+     "it": "e lei è mia moglie, Luisa.",
+     "fr": "et voici ma femme, Luisa."
+    },
+    {
+     "source": "N18-S07",
+     "cible": {
+      "it": "mio fratello è autista",
+      "fr": "mon frère est chauffeur"
+     },
+     "commentaire": "Même règle : mio fratello, sans article.",
+     "it": "Lo so, mio fratello è autista e mi parla sempre del problema del traffico in centro.",
+     "fr": "Je sais, mon frère est chauffeur et il me parle toujours du problème de la circulation dans le centre."
+    },
+    {
+     "source": "N13-T01",
+     "cible": {
+      "it": "Come stanno i suoi zii?",
+      "fr": "Comment vont votre oncle et votre tante ?"
+     },
+     "commentaire": "Parenté au pluriel : l’article revient. Suoi signifie ici « vos » (Lei).",
+     "it": "Come stanno i suoi zii?",
+     "fr": "Comment vont votre oncle et votre tante ?"
+    },
+    {
+     "source": "N12-S06",
+     "cible": {
+      "it": "Anche sua moglie è dottoressa?",
+      "fr": "Votre femme aussi est médecin ?"
+     },
+     "commentaire": "Sua moglie : « votre femme » quand on vouvoie avec Lei.",
+     "it": "Anche sua moglie è dottoressa?",
+     "fr": "Votre femme aussi est médecin ?"
+    },
+    {
+     "source": "N24-S11",
+     "cible": {
+      "it": "dalla tua mammina",
+      "fr": "par ta petite maman"
+     },
+     "commentaire": "Mammina porte un suffixe : l’article réapparaît (da + la).",
+     "it": "Qui a casa, invece, i pasti sono sempre ottimi e sono sempre cucinati dalla tua mammina,",
+     "fr": "Ici, à la maison, en revanche, les repas sont toujours excellents et toujours cuisinés par ta petite maman,"
+    },
+    {
+     "source": "N23-S05",
+     "cible": {
+      "it": "con la loro atmosfera davvero speciale",
+      "fr": "avec leur atmosphère vraiment spéciale"
+     },
+     "commentaire": "Loro reste invariable ; l’article la porte le genre.",
+     "it": "E poi in inverno ci sono le feste di Natale, con la loro atmosfera davvero speciale...",
+     "fr": "Et puis en hiver il y a les fêtes de Noël, avec leur atmosphère vraiment spéciale..."
+    },
+    {
+     "source": "N23-S01",
+     "cible": {
+      "it": "Qual è la vostra stagione preferita?",
+      "fr": "Quelle est votre saison préférée ?"
+     },
+     "commentaire": "Vostra s’adresse à plusieurs personnes.",
+     "it": "Qual è la vostra stagione preferita?",
+     "fr": "Quelle est votre saison préférée ?"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment présenter « ma femme » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "la mia moglie",
+      "fr": "forme incorrecte : parenté au singulier"
+     },
+     {
+      "id": "choix-2",
+      "it": "mia moglie",
+      "fr": "ma femme"
+     },
+     {
+      "id": "choix-3",
+      "it": "mio moglie",
+      "fr": "forme incorrecte : moglie est féminin"
+     }
+    ],
+    "bonne_reponse": "choix-2",
+    "explication": "Devant un nom de parenté au singulier, sans adjectif ni suffixe, le possessif s’emploie sans article.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment présenter « ma femme » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "la mia moglie",
+       "fr": "forme incorrecte : parenté au singulier"
+      },
+      {
+       "id": "choix-2",
+       "it": "mia moglie",
+       "fr": "ma femme"
+      },
+      {
+       "id": "choix-3",
+       "it": "mio moglie",
+       "fr": "forme incorrecte : moglie est féminin"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Devant un nom de parenté au singulier, sans adjectif ni suffixe, le possessif s’emploie sans article.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « leur atmosphère » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "la loro atmosfera",
+       "fr": "leur atmosphère"
+      },
+      {
+       "id": "choix-2",
+       "it": "la lora atmosfera",
+       "fr": "forme incorrecte : loro est invariable"
+      },
+      {
+       "id": "choix-3",
+       "it": "loro atmosfera",
+       "fr": "forme incorrecte : loro garde l’article"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Loro ne s’accorde pas et garde toujours l’article, qui indique le genre et le nombre.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1457",
+     "mot": "mio",
+     "fr": "mon, ma, mes ; le mien"
+    },
+    {
+     "id": "vocab-2585",
+     "mot": "tuo",
+     "fr": "ton, ta, tes"
+    },
+    {
+     "id": "vocab-2448",
+     "mot": "suo",
+     "fr": "son, sa, ses ; votre (Lei)"
+    },
+    {
+     "id": "vocab-1541",
+     "mot": "nostro",
+     "fr": "notre, nos"
+    },
+    {
+     "id": "vocab-2719",
+     "mot": "vostro",
+     "fr": "votre, vos ; le vôtre"
+    },
+    {
+     "id": "vocab-1306",
+     "mot": "loro",
+     "fr": "leur, leurs"
+    },
+    {
+     "id": "vocab-1470",
+     "mot": "moglie",
+     "fr": "épouse, femme"
+    },
+    {
+     "id": "vocab-0974",
+     "mot": "fratello",
+     "fr": "frère"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Possessivi, aggettivi e pronomi",
+     "url": "https://www.treccani.it/enciclopedia/aggettivi-e-pronomi-possessivi_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G02",
+    "G06"
+   ],
+   "pour_aller_plus_loin": "Le vouvoiement avec Lei, qui explique suo = « votre », est présenté dans la fiche G02.",
+   "synthese": {
+    "reperes": [
+     "Article + possessif, accordés avec la chose possédée.",
+     "Parenté au singulier sans adjectif ni suffixe : pas d’article ; loro garde toujours l’article."
+    ],
+    "lignes": [
+     {
+      "usage": "Cas général",
+      "exemple": {
+       "it": "i miei vicini",
+       "fr": "mes voisins"
+      }
+     },
+     {
+      "usage": "Parenté au singulier",
+      "exemple": {
+       "it": "mia moglie",
+       "fr": "ma femme"
+      }
+     },
+     {
+      "usage": "Loro",
+      "exemple": {
+       "it": "la loro atmosfera",
+       "fr": "leur atmosphère"
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N13",
+    "N1",
+    "N18",
+    "N12",
+    "N24",
+    "N23"
+   ]
+  },
+  {
+   "id": "G10",
+   "ordre": 10,
+   "titre": "Les démonstratifs : questo, quello",
+   "famille": "Noms, articles et déterminants",
+   "niveau": "débutant",
+   "objectif": "Désigner ce qui est proche avec questo et ce qui est éloigné avec quello, en choisissant la bonne forme.",
+   "explication": "Questo désigne ce qui est proche de la personne qui parle, quello ce qui est éloigné, dans l’espace ou dans le temps. Questo se comporte comme un adjectif ordinaire : questo, questa, questi, queste ; il peut s’élider devant une voyelle (quest’ora). Devant un nom, quello change de forme comme l’article défini : quel, quello, quell’, quella, quei, quegli, quelle. Employé seul, comme pronom, il garde ses formes pleines : quello, quella, quelli, quelle.",
+   "constructions": [
+    {
+     "it": "questo posto",
+     "fr": "cette place-ci, près de moi"
+    },
+    {
+     "it": "quel ristorante",
+     "fr": "ce restaurant-là, plus loin"
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Quello devant un nom suit l’article défini.",
+     "formes": [
+      {
+       "it": "il ristorante → quel ristorante",
+       "fr": "i → quei"
+      },
+      {
+       "it": "lo strano aspetto → quello strano aspetto",
+       "fr": "gli → quegli"
+      },
+      {
+       "it": "l’uomo → quell’uomo",
+       "fr": "devant voyelle"
+      },
+      {
+       "it": "la piazza → quella piazza",
+       "fr": "le → quelle"
+      }
+     ]
+    },
+    {
+     "texte": "Questo, adjectif régulier.",
+     "formes": [
+      {
+       "it": "questo posto, questi posti",
+       "fr": "cette place, ces places"
+      },
+      {
+       "it": "questa piazza, queste piazze",
+       "fr": "cette place (de ville), ces places"
+      },
+      {
+       "it": "a quest’ora",
+       "fr": "à cette heure-ci (élision facultative)"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "On ne dit pas « quello ristorante » : devant un nom, quello prend la forme quel, comme il.",
+    "Employé seul, le pronom reprend ses formes pleines : proprio quella ! (celle-là précisément).",
+    "Quello che signifie « ce que » : copiate quello che ho scritto.",
+    "Le français « ce » ne distingue pas toujours proche et lointain ; l’italien choisit presque toujours entre questo et quello."
+   ],
+   "exemples": [
+    {
+     "source": "N3-S01",
+     "cible": {
+      "it": "questo posto è libero?",
+      "fr": "cette place est libre ?"
+     },
+     "commentaire": "Questo : la place est juste à côté de la personne qui parle.",
+     "it": "Scusa, questo posto è libero?",
+     "fr": "Excuse-moi, cette place est libre ?"
+    },
+    {
+     "source": "N18-S03",
+     "cible": {
+      "it": "a quest’ora devi prendere i mezzi pubblici",
+      "fr": "à cette heure-ci, tu dois prendre les transports en commun"
+     },
+     "commentaire": "Questa s’élide devant ora.",
+     "it": "Adesso sai, per la prossima volta, che a quest’ora devi prendere i mezzi pubblici!",
+     "fr": "Maintenant, tu le sauras pour la prochaine fois : à cette heure-ci, tu dois prendre les transports en commun !"
+    },
+    {
+     "source": "N16-S03",
+     "cible": {
+      "it": "in questo bar, quel ristorante è troppo caro",
+      "fr": "dans ce café, ce restaurant est trop cher"
+     },
+     "commentaire": "Opposition entre le café tout proche (questo) et le restaurant plus loin (quel).",
+     "it": "Forse è meglio se prendiamo uno snack in questo bar, quel ristorante è troppo caro.",
+     "fr": "Il vaut peut-être mieux prendre un en-cas dans ce café, ce restaurant est trop cher."
+    },
+    {
+     "source": "N15-S03",
+     "cible": {
+      "it": "quell’uomo dietro di lei",
+      "fr": "cet homme derrière elle"
+     },
+     "commentaire": "Quell’ devant une voyelle, comme l’.",
+     "it": "E quell’uomo dietro di lei, con gli occhi azzurri e il cappello, è Massimo?",
+     "fr": "Et cet homme derrière elle, avec les yeux bleus et le chapeau, c'est Massimo ?"
+    },
+    {
+     "source": "N15-S07",
+     "cible": {
+      "it": "quello strano aspetto",
+      "fr": "cet air bizarre"
+     },
+     "commentaire": "Quello devant st-, comme lo.",
+     "it": "Sì, ma nonostante quello strano aspetto, Massimo è una cara persona!",
+     "fr": "Oui, mais malgré cet air bizarre, Massimo est quelqu'un d'adorable !"
+    },
+    {
+     "source": "N77-S03",
+     "cible": {
+      "it": "tutte quelle macchine sulla statale",
+      "fr": "toutes ces voitures sur la nationale"
+     },
+     "commentaire": "Féminin pluriel : quelle.",
+     "it": "Oltre tutto, tutte quelle macchine sulla statale creano un inquinamento colossale.",
+     "fr": "En plus, toutes ces voitures sur la nationale créent une pollution colossale."
+    },
+    {
+     "source": "N90-S09",
+     "cible": {
+      "it": "quei soldi ci tornerebbero in tasca",
+      "fr": "cet argent nous reviendrait"
+     },
+     "commentaire": "Quei, comme i. Soldi est pluriel en italien.",
+     "it": "e quei soldi ci tornerebbero in tasca, specie se poi uno dovesse vendere.",
+     "fr": "et cet argent nous reviendrait, surtout si quelqu'un devait vendre."
+    },
+    {
+     "source": "N29-S05",
+     "cible": {
+      "it": "proprio quella!",
+      "fr": "celle-là !"
+     },
+     "commentaire": "Pronom : quella reprend la piazza de la réplique précédente.",
+     "it": "Sì, proprio quella! Arriva fin lì, poi attraversa la piazza.",
+     "fr": "Oui, celle-là ! Va jusque-là, puis traverse la place."
+    },
+    {
+     "source": "N34-S02",
+     "cible": {
+      "it": "copiate quello che ho scritto alla lavagna",
+      "fr": "recopiez ce que j'ai écrit au tableau"
+     },
+     "commentaire": "Quello che : « ce que ».",
+     "it": "Prendete il quaderno e la penna e copiate quello che ho scritto alla lavagna:",
+     "fr": "Prenez votre cahier et votre stylo et recopiez ce que j'ai écrit au tableau :"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « ce restaurant-là » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "quello ristorante",
+      "fr": "forme incorrecte"
+     },
+     {
+      "id": "choix-2",
+      "it": "quel ristorante",
+      "fr": "ce restaurant-là"
+     },
+     {
+      "id": "choix-3",
+      "it": "quell’ristorante",
+      "fr": "forme incorrecte"
+     }
+    ],
+    "bonne_reponse": "choix-2",
+    "explication": "Ristorante prend l’article il : quello devient donc quel.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « ce restaurant-là » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "quello ristorante",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-2",
+       "it": "quel ristorante",
+       "fr": "ce restaurant-là"
+      },
+      {
+       "id": "choix-3",
+       "it": "quell’ristorante",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Ristorante prend l’article il : quello devient donc quel.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « cet homme-là » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "quell’uomo",
+       "fr": "cet homme-là"
+      },
+      {
+       "id": "choix-2",
+       "it": "quel uomo",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-3",
+       "it": "quello uomo",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Uomo commence par une voyelle : l’uomo, donc quell’uomo.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1963",
+     "mot": "questo",
+     "fr": "ce, cette ; celui-ci"
+    },
+    {
+     "id": "vocab-1961",
+     "mot": "quello",
+     "fr": "ce, cette ; celui-là"
+    },
+    {
+     "id": "vocab-1835",
+     "mot": "posto",
+     "fr": "place ; endroit"
+    },
+    {
+     "id": "vocab-1772",
+     "mot": "piazza",
+     "fr": "place"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Dimostrativi, aggettivi e pronomi",
+     "url": "https://www.treccani.it/enciclopedia/aggettivi-e-pronomi-dimostrativi_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Dimostrativi, aggettivi",
+     "url": "https://www.treccani.it/enciclopedia/aggettivi-dimostrativi_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G06"
+   ],
+   "pour_aller_plus_loin": "Quello che introduit une relative : voir la fiche G23.",
+   "synthese": {
+    "reperes": [
+     "Questo : proche ; quello : éloigné.",
+     "Devant un nom, quello suit l’article : quel, quello, quell’, quella, quei, quegli, quelle."
+    ],
+    "lignes": [
+     {
+      "usage": "Proche",
+      "exemple": {
+       "it": "questo posto",
+       "fr": "cette place"
+      }
+     },
+     {
+      "usage": "Éloigné",
+      "exemple": {
+       "it": "quel ristorante",
+       "fr": "ce restaurant-là"
+      }
+     },
+     {
+      "usage": "Pronom",
+      "exemple": {
+       "it": "Proprio quella!",
+       "fr": "Celle-là !"
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N3",
+    "N18",
+    "N16",
+    "N15",
+    "N77",
+    "N90",
+    "N29",
+    "N34"
+   ]
+  },
+  {
+   "id": "G11",
+   "ordre": 11,
+   "titre": "C’è, ci sono : dire qu’il y a",
+   "famille": "Noms, articles et déterminants",
+   "niveau": "débutant",
+   "objectif": "Signaler la présence de quelque chose ou de quelqu’un avec c’è et ci sono.",
+   "explication": "« Il y a » se dit c’è devant un singulier et ci sono devant un pluriel : le verbe essere s’accorde avec ce qui suit. On l’emploie pour dire qu’une chose existe ou se trouve quelque part. Pour situer une chose déjà connue, on emploie essere seul : l’ascenseur dont on parle « è in fondo al corridoio ». Au passé, c’è devient c’era et ci sono devient c’erano.",
+   "constructions": [
+    {
+     "it": "C’è l’ascensore?",
+     "fr": "Il y a un ascenseur ? On demande s’il existe."
+    },
+    {
+     "it": "È in fondo al corridoio.",
+     "fr": "Il est au fond du couloir. On situe l’ascenseur dont on parle."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Accord avec ce qui suit.",
+     "formes": [
+      {
+       "it": "c’è posto",
+       "fr": "il y a de la place (singulier)"
+      },
+      {
+       "it": "ci sono molti studenti",
+       "fr": "il y a beaucoup d’étudiants (pluriel)"
+      },
+      {
+       "it": "non c’è problema",
+       "fr": "il n’y a pas de problème"
+      },
+      {
+       "it": "c’era, c’erano",
+       "fr": "il y avait (imparfait)"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Accord obligatoire : ci sono molte bici, jamais c’è molte bici.",
+    "On écrit c’è, avec apostrophe et accent ; ci è ne s’emploie pas.",
+    "« Il y a une heure » (dans le passé) ne se dit pas avec c’è mais avec fa : un’ora fa.",
+    "Pour situer un objet déjà identifié, on n’utilise pas c’è : l’ascensore è in fondo al corridoio."
+   ],
+   "exemples": [
+    {
+     "source": "N4-S05",
+     "cible": {
+      "it": "c’è l’ascensore?",
+      "fr": "il y a un ascenseur ?"
+     },
+     "commentaire": "On demande si l’ascenseur existe dans l’hôtel.",
+     "it": "Scusi, sono molto stanca, c’è l’ascensore?",
+     "fr": "Excusez-moi, je suis très fatiguée, il y a un ascenseur ?"
+    },
+    {
+     "source": "N4-S06",
+     "cible": {
+      "it": "è in fondo al corridoio",
+      "fr": "il est au fond du couloir"
+     },
+     "commentaire": "Réponse : l’ascenseur est situé avec essere seul.",
+     "it": "Naturalmente, signora, è in fondo al corridoio.",
+     "fr": "Bien sûr, madame, il est au fond du couloir."
+    },
+    {
+     "source": "N3-S03",
+     "cible": {
+      "it": "Ci sono sempre molti studenti in questo corso",
+      "fr": "Il y a toujours beaucoup d'étudiants dans ce cours"
+     },
+     "commentaire": "Studenti est pluriel : ci sono.",
+     "it": "Ci sono sempre molti studenti in questo corso",
+     "fr": "Il y a toujours beaucoup d'étudiants dans ce cours"
+    },
+    {
+     "source": "N26-S04",
+     "cible": {
+      "it": "ci sono molte bici in strada",
+      "fr": "il y a beaucoup de vélos dans les rues"
+     },
+     "commentaire": "Bici, invariable, est ici au pluriel : molte le montre.",
+     "it": "Nella mia città ci sono molte bici in strada:",
+     "fr": "Dans ma ville, il y a beaucoup de vélos dans les rues :"
+    },
+    {
+     "source": "N5-S06",
+     "cible": {
+      "it": "Non c’è problema!",
+      "fr": "Pas de problème !"
+     },
+     "commentaire": "Formule figée très courante.",
+     "it": "Non c’è problema!",
+     "fr": "Pas de problème !"
+    },
+    {
+     "source": "N11-S06",
+     "cible": {
+      "it": "Che c’è di male?",
+      "fr": "Qu'est-ce qu'il y a de mal à ça ?"
+     },
+     "commentaire": "C’è dans une question ouverte.",
+     "it": "Che c’è di male?",
+     "fr": "Qu'est-ce qu'il y a de mal à ça ?"
+    },
+    {
+     "source": "N69-S02",
+     "cible": {
+      "it": "non c’era lo stop",
+      "fr": "il n'y avait pas de stop"
+     },
+     "commentaire": "Imparfait : c’era.",
+     "it": "Eh sì, signora, avevo io la precedenza: venivo da destra, e non c’era lo stop.",
+     "fr": "Eh oui, madame, c'est moi qui avais la priorité : je venais de droite et il n'y avait pas de stop."
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « Il y a beaucoup de vélos » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "C’è molte bici.",
+      "fr": "forme incorrecte : bici est ici au pluriel"
+     },
+     {
+      "id": "choix-2",
+      "it": "Sono molte bici.",
+      "fr": "Ce sont beaucoup de vélos."
+     },
+     {
+      "id": "choix-3",
+      "it": "Ci sono molte bici.",
+      "fr": "Il y a beaucoup de vélos."
+     }
+    ],
+    "bonne_reponse": "choix-3",
+    "explication": "Molte bici est pluriel : on emploie ci sono.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Il y a beaucoup de vélos » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "C’è molte bici.",
+       "fr": "forme incorrecte : bici est ici au pluriel"
+      },
+      {
+       "id": "choix-2",
+       "it": "Sono molte bici.",
+       "fr": "Ce sont beaucoup de vélos."
+      },
+      {
+       "id": "choix-3",
+       "it": "Ci sono molte bici.",
+       "fr": "Il y a beaucoup de vélos."
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Molte bici est pluriel : on emploie ci sono.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "On vous demande où est l’ascenseur. Que répondez-vous ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "È in fondo al corridoio.",
+       "fr": "Il est au fond du couloir."
+      },
+      {
+       "id": "choix-2",
+       "it": "C’è in fondo al corridoio.",
+       "fr": "Forme maladroite : l’ascenseur est déjà identifié."
+      },
+      {
+       "id": "choix-3",
+       "it": "Ci sono in fondo al corridoio.",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "On situe une chose déjà connue avec essere seul ; c’è sert à dire qu’elle existe.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0457",
+     "mot": "ci",
+     "fr": "y ; nous ; (c'è / ci sono = il y a)"
+    },
+    {
+     "id": "vocab-0851",
+     "mot": "essere",
+     "fr": "être ; (passif, auxiliaire)"
+    },
+    {
+     "id": "vocab-1835",
+     "mot": "posto",
+     "fr": "place ; endroit"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Sinonimi e Contrari — Essere¹ (esserci)",
+     "url": "https://www.treccani.it/vocabolario/essere1_(Sinonimi-e-Contrari)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G01"
+   ],
+   "pour_aller_plus_loin": "Ci a d’autres emplois (« y », « nous ») : voir la fiche G21.",
+   "synthese": {
+    "reperes": [
+     "C’è + singulier ; ci sono + pluriel.",
+     "C’è dit qu’une chose existe ; essere seul situe une chose connue."
+    ],
+    "lignes": [
+     {
+      "usage": "Singulier",
+      "exemple": {
+       "it": "C’è l’ascensore?",
+       "fr": "Il y a un ascenseur ?"
+      }
+     },
+     {
+      "usage": "Pluriel",
+      "exemple": {
+       "it": "Ci sono molti studenti.",
+       "fr": "Il y a beaucoup d’étudiants."
+      }
+     },
+     {
+      "usage": "Négation",
+      "exemple": {
+       "it": "Non c’è problema!",
+       "fr": "Pas de problème !"
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N4",
+    "N3",
+    "N26",
+    "N5",
+    "N11",
+    "N69"
+   ]
+  },
+  {
+   "id": "G12",
+   "ordre": 12,
+   "titre": "Avere au présent et ses expressions",
+   "famille": "Verbes au présent",
+   "niveau": "débutant",
+   "objectif": "Conjuguer avere et employer les expressions courantes : avere fame, ragione, bisogno, X anni…",
+   "explication": "Avere correspond à « avoir ». Le h de ho, hai, ha, hanno ne se prononce pas : il sert seulement à distinguer ces formes d’autres mots (o, ai, a, anno). Comme en français, on « a » faim, raison, besoin de quelque chose, ou tel âge. En revanche, la météo se dit avec fare : fa caldo, « il fait chaud ».",
+   "constructions": [
+    {
+     "it": "Ho fame.",
+     "fr": "J’ai faim."
+    },
+    {
+     "it": "Ha tredici anni.",
+     "fr": "Il a treize ans."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Avere au présent.",
+     "formes": [
+      {
+       "it": "(io) ho",
+       "fr": "j’ai"
+      },
+      {
+       "it": "(tu) hai",
+       "fr": "tu as"
+      },
+      {
+       "it": "(lui, lei, Lei) ha",
+       "fr": "il, elle a ; vous avez (Lei)"
+      },
+      {
+       "it": "(noi) abbiamo",
+       "fr": "nous avons"
+      },
+      {
+       "it": "(voi) avete",
+       "fr": "vous avez"
+      },
+      {
+       "it": "(loro) hanno",
+       "fr": "ils, elles ont"
+      }
+     ]
+    },
+    {
+     "texte": "Expressions avec avere.",
+     "formes": [
+      {
+       "it": "avere fame, sete, sonno",
+       "fr": "avoir faim, soif, sommeil"
+      },
+      {
+       "it": "avere ragione, torto",
+       "fr": "avoir raison, tort"
+      },
+      {
+       "it": "avere bisogno di…",
+       "fr": "avoir besoin de…"
+      },
+      {
+       "it": "avere tredici anni",
+       "fr": "avoir treize ans"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Ho (j’ai) et o (ou), ha (il a) et a (à), hanno (ils ont) et anno (année) se prononcent de la même façon.",
+    "Le temps qu’il fait se dit avec fare : fa caldo (il fait chaud). Ho caldo signifie « j’ai chaud ».",
+    "Pour l’âge, anni est obligatoire : ha tredici anni, pas « ha tredici »."
+   ],
+   "exemples": [
+    {
+     "source": "N2-S01",
+     "cible": {
+      "it": "hai fame?",
+      "fr": "tu as faim ?"
+     },
+     "commentaire": "Avere fame, comme en français.",
+     "it": "Ciao, Michele, hai fame?",
+     "fr": "Salut Michele, tu as faim ?"
+    },
+    {
+     "source": "N24-S01",
+     "cible": {
+      "it": "ho fame",
+      "fr": "j'ai faim"
+     },
+     "commentaire": "Première personne : ho, h muet.",
+     "it": "Mamma, ho fame, posso mangiare una merendina?",
+     "fr": "Maman, j'ai faim, je peux manger un petit gâteau ?"
+    },
+    {
+     "source": "N25-T02",
+     "cible": {
+      "it": "ha tredici anni",
+      "fr": "il a treize ans"
+     },
+     "commentaire": "L’âge avec avere et anni.",
+     "it": "Mio cugino è solo un ragazzino, ha tredici anni.",
+     "fr": "Mon cousin n'est qu'un gamin, il a treize ans."
+    },
+    {
+     "source": "N30-S04",
+     "cible": {
+      "it": "ho bisogno di qualche informazione",
+      "fr": "j'ai besoin de quelques renseignements"
+     },
+     "commentaire": "Avere bisogno di + nom.",
+     "it": "ma ho bisogno di qualche informazione sul menù.",
+     "fr": "mais j'ai besoin de quelques renseignements sur le menu."
+    },
+    {
+     "source": "N31-S10",
+     "cible": {
+      "it": "hai ragione tu",
+      "fr": "tu as raison"
+     },
+     "commentaire": "Avere ragione ; tu, placé après, insiste sur la personne.",
+     "it": "E va bene, hai ragione tu, così sono decisamente ridicolo.",
+     "fr": "Bon, d'accord, tu as raison, comme ça je suis franchement ridicule."
+    },
+    {
+     "source": "N5-S03",
+     "cible": {
+      "it": "abbiamo pochi soldi",
+      "fr": "nous n'avons pas beaucoup d'argent"
+     },
+     "commentaire": "Avere au sens de posséder.",
+     "it": "No, va bene la seconda classe, abbiamo pochi soldi!",
+     "fr": "Non, la seconde classe, ça ira, nous n'avons pas beaucoup d'argent !"
+    },
+    {
+     "source": "N9-S05",
+     "cible": {
+      "it": "quando fa caldo",
+      "fr": "quand il fait chaud"
+     },
+     "commentaire": "Météo : fare, pas avere.",
+     "it": "Le mie clienti comprano spesso i sandali quando fa caldo.",
+     "fr": "Mes clientes achètent souvent des sandales quand il fait chaud."
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « Il a treize ans » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "È tredici anni.",
+      "fr": "forme incorrecte"
+     },
+     {
+      "id": "choix-2",
+      "it": "Ha tredici anni.",
+      "fr": "Il a treize ans."
+     },
+     {
+      "id": "choix-3",
+      "it": "Ha tredici.",
+      "fr": "forme incomplète : il manque anni"
+     }
+    ],
+    "bonne_reponse": "choix-2",
+    "explication": "L’âge se dit avec avere suivi du nombre et de anni.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Il a treize ans » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "È tredici anni.",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-2",
+       "it": "Ha tredici anni.",
+       "fr": "Il a treize ans."
+      },
+      {
+       "id": "choix-3",
+       "it": "Ha tredici.",
+       "fr": "forme incomplète : il manque anni"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "L’âge se dit avec avere suivi du nombre et de anni.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Il fait chaud » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Ha caldo.",
+       "fr": "Il a chaud."
+      },
+      {
+       "id": "choix-2",
+       "it": "Fa caldo.",
+       "fr": "Il fait chaud."
+      },
+      {
+       "id": "choix-3",
+       "it": "C’è caldo.",
+       "fr": "forme incorrecte dans ce sens"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "La météo s’exprime avec fare. Avere caldo parle de la sensation d’une personne.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0239",
+     "mot": "avere",
+     "fr": "avoir"
+    },
+    {
+     "id": "vocab-0879",
+     "mot": "fame",
+     "fr": "faim"
+    },
+    {
+     "id": "vocab-1985",
+     "mot": "ragione",
+     "fr": "raison"
+    },
+    {
+     "id": "vocab-0305",
+     "mot": "bisogno",
+     "fr": "besoin"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Coniugazione verbale",
+     "url": "https://www.treccani.it/enciclopedia/coniugazione-verbale_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G01"
+   ],
+   "pour_aller_plus_loin": "Avere sert aussi d’auxiliaire au passé composé : voir la fiche G24.",
+   "synthese": {
+    "reperes": [
+     "Ho, hai, ha, abbiamo, avete, hanno : le h ne se prononcent pas.",
+     "Faim, raison, besoin, âge : avere ; météo : fare."
+    ],
+    "lignes": [
+     {
+      "usage": "Sensation",
+      "exemple": {
+       "it": "Ho fame.",
+       "fr": "J’ai faim."
+      }
+     },
+     {
+      "usage": "Âge",
+      "exemple": {
+       "it": "Ha tredici anni.",
+       "fr": "Il a treize ans."
+      }
+     },
+     {
+      "usage": "Besoin",
+      "exemple": {
+       "it": "Ho bisogno di qualche informazione.",
+       "fr": "J’ai besoin de quelques renseignements."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N2",
+    "N24",
+    "N25",
+    "N30",
+    "N31",
+    "N5",
+    "N9"
+   ]
+  },
+  {
+   "id": "G13",
+   "ordre": 13,
+   "titre": "Le présent des verbes réguliers : -are, -ere, -ire",
+   "famille": "Verbes au présent",
+   "niveau": "débutant",
+   "objectif": "Conjuguer au présent les verbes réguliers des trois groupes, y compris ceux en -isc-.",
+   "explication": "On retire la terminaison de l’infinitif (-are, -ere, -ire) et on ajoute celle de la personne. Les terminaisons de io, tu et noi sont les mêmes partout : -o, -i, -iamo. Les trois groupes diffèrent surtout à la 3e personne et à voi. Beaucoup de verbes en -ire, comme capire ou preferire, ajoutent -isc- au singulier et à la 3e personne du pluriel. Le présent sert aussi pour un futur proche et pour une action qui dure encore (abito qui da dieci anni).",
+   "constructions": [
+    {
+     "it": "Anche tu parli un po’ italiano.",
+     "fr": "Toi aussi, tu parles un peu italien."
+    },
+    {
+     "it": "Preferisco l’attualità.",
+     "fr": "Je préfère l’actualité. Verbe en -isc-."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Les trois modèles.",
+     "formes": [
+      {
+       "it": "parlare : parlo, parli, parla, parliamo, parlate, parlano",
+       "fr": "parler"
+      },
+      {
+       "it": "prendere : prendo, prendi, prende, prendiamo, prendete, prendono",
+       "fr": "prendre"
+      },
+      {
+       "it": "partire : parto, parti, parte, partiamo, partite, partono",
+       "fr": "partir"
+      }
+     ]
+    },
+    {
+     "texte": "Les verbes en -isc-.",
+     "formes": [
+      {
+       "it": "capire : capisco, capisci, capisce, capiamo, capite, capiscono",
+       "fr": "comprendre"
+      },
+      {
+       "it": "preferire : preferisco, preferisci, preferisce, preferiamo, preferite, preferiscono",
+       "fr": "préférer"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "À la 3e personne du pluriel, l’accent ne tombe pas sur la terminaison : pàrlano, prèndono.",
+    "Les verbes en -care et -gare ajoutent un h pour garder le son dur : paghi, cerchi.",
+    "Studiare ne double pas le i : studi, studiamo.",
+    "« Depuis » + présent se dit da + présent : abito a Milano da dieci anni.",
+    "Le -isc- disparaît à noi et voi : capiamo, capite."
+   ],
+   "exemples": [
+    {
+     "source": "N8-T01",
+     "cible": {
+      "it": "Anche tu parli un po’ italiano",
+      "fr": "Toi aussi, tu parles un peu italien"
+     },
+     "commentaire": "Parlare : tu parli.",
+     "it": "Anche tu parli un po’ italiano.",
+     "fr": "Toi aussi, tu parles un peu italien."
+    },
+    {
+     "source": "N10-S02",
+     "cible": {
+      "it": "abito a Milano da dieci anni",
+      "fr": "j'habite à Milan depuis dix ans"
+     },
+     "commentaire": "Présent + da : l’action dure encore.",
+     "it": "Io sono bolognese, ma abito a Milano da dieci anni.",
+     "fr": "Moi, je suis de Bologne, mais j'habite à Milan depuis dix ans."
+    },
+    {
+     "source": "N8-S04",
+     "cible": {
+      "it": "studiamo all’università per stranieri",
+      "fr": "nous étudions à l'université pour étrangers"
+     },
+     "commentaire": "Studiare : noi studiamo, un seul i.",
+     "it": "Siamo portoghesi e studiamo all’università per stranieri.",
+     "fr": "Nous sommes portugais et nous étudions à l'université pour étrangers."
+    },
+    {
+     "source": "N9-S05",
+     "cible": {
+      "it": "Le mie clienti comprano spesso i sandali",
+      "fr": "Mes clientes achètent souvent des sandales"
+     },
+     "commentaire": "Loro comprano : accent sur com-.",
+     "it": "Le mie clienti comprano spesso i sandali quando fa caldo.",
+     "fr": "Mes clientes achètent souvent des sandales quand il fait chaud."
+    },
+    {
+     "source": "N17-S03",
+     "cible": {
+      "it": "Che tipo di libri leggi?",
+      "fr": "Quel genre de livres lis-tu ?"
+     },
+     "commentaire": "Leggere : tu leggi.",
+     "it": "Che tipo di libri leggi? Narrativa o saggi?",
+     "fr": "Quel genre de livres lis-tu ? De la fiction ou des essais ?"
+    },
+    {
+     "source": "N7-S08",
+     "cible": {
+      "it": "prendo solo un caffè",
+      "fr": "je prends juste un café"
+     },
+     "commentaire": "Prendere : io prendo.",
+     "it": "No, prendo solo un caffè.",
+     "fr": "Non, je prends juste un café."
+    },
+    {
+     "source": "N38-S01",
+     "cible": {
+      "it": "da che binario parte il treno per Ancona?",
+      "fr": "de quel quai part le train pour Ancône ?"
+     },
+     "commentaire": "Partire : il treno parte.",
+     "it": "Scusi, da che binario parte il treno per Ancona?",
+     "fr": "Excusez-moi, de quel quai part le train pour Ancône ?"
+    },
+    {
+     "source": "N17-S04",
+     "cible": {
+      "it": "preferisco l’attualità",
+      "fr": "je préfère l'actualité"
+     },
+     "commentaire": "Preferire : io preferisco, avec -isc-.",
+     "it": "Non mi piacciono i romanzi, preferisco l’attualità: politica, economia...",
+     "fr": "Je n'aime pas les romans, je préfère l'actualité : la politique, l'économie..."
+    },
+    {
+     "source": "N5-S04",
+     "cible": {
+      "it": "paghi in contanti",
+      "fr": "tu paies en liquide"
+     },
+     "commentaire": "Pagare : tu paghi, avec h.",
+     "it": "Hai il bancomat o paghi in contanti?",
+     "fr": "Tu as une carte bancaire ou tu paies en liquide ?"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « nous étudions » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "studiamo",
+      "fr": "nous étudions"
+     },
+     {
+      "id": "choix-2",
+      "it": "studiate",
+      "fr": "vous étudiez"
+     },
+     {
+      "id": "choix-3",
+      "it": "studiano",
+      "fr": "ils étudient"
+     }
+    ],
+    "bonne_reponse": "choix-1",
+    "explication": "La terminaison de noi est -iamo pour tous les verbes ; studiare ne double pas le i.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « nous étudions » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "studiamo",
+       "fr": "nous étudions"
+      },
+      {
+       "id": "choix-2",
+       "it": "studiate",
+       "fr": "vous étudiez"
+      },
+      {
+       "id": "choix-3",
+       "it": "studiano",
+       "fr": "ils étudient"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "La terminaison de noi est -iamo pour tous les verbes ; studiare ne double pas le i.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « je préfère » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "prefero",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-2",
+       "it": "preferisco",
+       "fr": "je préfère"
+      },
+      {
+       "id": "choix-3",
+       "it": "preferiamo",
+       "fr": "nous préférons"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Preferire est un verbe en -isc- : preferisco, preferisci, preferisce.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1666",
+     "mot": "parlare",
+     "fr": "parler"
+    },
+    {
+     "id": "vocab-0012",
+     "mot": "abitare",
+     "fr": "habiter"
+    },
+    {
+     "id": "vocab-1854",
+     "mot": "prendere",
+     "fr": "prendre"
+    },
+    {
+     "id": "vocab-1268",
+     "mot": "leggere",
+     "fr": "lire"
+    },
+    {
+     "id": "vocab-1672",
+     "mot": "partire",
+     "fr": "partir"
+    },
+    {
+     "id": "vocab-0376",
+     "mot": "capire",
+     "fr": "comprendre"
+    },
+    {
+     "id": "vocab-1848",
+     "mot": "preferire",
+     "fr": "préférer"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Coniugazione",
+     "url": "https://www.treccani.it/enciclopedia/coniugazione_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G01"
+   ],
+   "pour_aller_plus_loin": "Les verbes les plus fréquents sont irréguliers : voir la fiche G14.",
+   "synthese": {
+    "reperes": [
+     "Io -o, tu -i, noi -iamo dans les trois groupes.",
+     "Capire, preferire, finire : -isc- sauf à noi et voi."
+    ],
+    "lignes": [
+     {
+      "usage": "-are",
+      "exemple": {
+       "it": "Parli un po’ italiano.",
+       "fr": "Tu parles un peu italien."
+      }
+     },
+     {
+      "usage": "-ere",
+      "exemple": {
+       "it": "Prendo solo un caffè.",
+       "fr": "Je prends juste un café."
+      }
+     },
+     {
+      "usage": "-ire en -isc-",
+      "exemple": {
+       "it": "Preferisco l’attualità.",
+       "fr": "Je préfère l’actualité."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N8",
+    "N10",
+    "N9",
+    "N17",
+    "N7",
+    "N38",
+    "N5"
+   ]
+  },
+  {
+   "id": "G14",
+   "ordre": 14,
+   "titre": "Les verbes irréguliers fréquents : andare, fare, venire, stare…",
+   "famille": "Verbes au présent",
+   "niveau": "débutant",
+   "objectif": "Reconnaître et conjuguer au présent les verbes irréguliers les plus courants.",
+   "explication": "Les verbes les plus utilisés sont souvent irréguliers au présent. Il faut les apprendre par cœur, mais ils suivent des tendances : io et loro se ressemblent (vado, vanno ; vengo, vengono), noi et voi restent proches de l’infinitif (andiamo, andate). Plusieurs ont aussi des emplois propres : stare indique l’état ou la santé, fare sert pour la météo et les métiers, andare a + infinitif dit où l’on va faire quelque chose.",
+   "constructions": [
+    {
+     "it": "Vado in pizzeria.",
+     "fr": "Je vais à la pizzeria."
+    },
+    {
+     "it": "Faccio il meccanico.",
+     "fr": "Je suis mécanicien. Le métier avec fare."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Les plus fréquents.",
+     "formes": [
+      {
+       "it": "andare : vado, vai, va, andiamo, andate, vanno",
+       "fr": "aller"
+      },
+      {
+       "it": "fare : faccio, fai, fa, facciamo, fate, fanno",
+       "fr": "faire"
+      },
+      {
+       "it": "venire : vengo, vieni, viene, veniamo, venite, vengono",
+       "fr": "venir"
+      },
+      {
+       "it": "stare : sto, stai, sta, stiamo, state, stanno",
+       "fr": "être, se trouver, aller (santé)"
+      },
+      {
+       "it": "uscire : esco, esci, esce, usciamo, uscite, escono",
+       "fr": "sortir"
+      },
+      {
+       "it": "sapere : so, sai, sa, sappiamo, sapete, sanno",
+       "fr": "savoir"
+      },
+      {
+       "it": "dare : do, dai, dà, diamo, date, danno",
+       "fr": "donner"
+      },
+      {
+       "it": "bere : bevo, bevi, beve, beviamo, bevete, bevono",
+       "fr": "boire"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Dà (il donne) porte un accent pour le distinguer de la préposition da.",
+    "Come stai ? et come sta ? demandent des nouvelles avec stare, pas essere.",
+    "Le métier se dit souvent avec fare + article : faccio il meccanico.",
+    "Andare a + infinitif : va a mangiare (elle va manger), sans le sens de futur proche du français."
+   ],
+   "exemples": [
+    {
+     "source": "N11-S04",
+     "cible": {
+      "it": "quando vado in pizzeria",
+      "fr": "quand je vais à la pizzeria"
+     },
+     "commentaire": "Andare : io vado.",
+     "it": "quando vado in pizzeria di solito mangio un primo.",
+     "fr": "quand je vais à la pizzeria, je prends généralement un premier plat."
+    },
+    {
+     "source": "N11-T02",
+     "cible": {
+      "it": "La mia vicina va a mangiare in pizzeria",
+      "fr": "Ma voisine va manger à la pizzeria"
+     },
+     "commentaire": "Andare a + infinitif.",
+     "it": "La mia vicina va a mangiare in pizzeria.",
+     "fr": "Ma voisine va manger à la pizzeria."
+    },
+    {
+     "source": "N12-T01",
+     "cible": {
+      "it": "io invece faccio il meccanico",
+      "fr": "moi, en revanche, je suis mécanicien"
+     },
+     "commentaire": "Fare + article pour un métier.",
+     "it": "Mia moglie è professoressa, io invece faccio il meccanico.",
+     "fr": "Ma femme est professeure ; moi, en revanche, je suis mécanicien."
+    },
+    {
+     "source": "N20-S06",
+     "cible": {
+      "it": "vengono dalla Spagna",
+      "fr": "elles viennent d'Espagne"
+     },
+     "commentaire": "Venire : loro vengono.",
+     "it": "No, signora, vengono dalla Spagna.",
+     "fr": "Non, madame, elles viennent d'Espagne."
+    },
+    {
+     "source": "N21-S07",
+     "cible": {
+      "it": "vengo con te",
+      "fr": "je viens avec toi"
+     },
+     "commentaire": "Venire : io vengo.",
+     "it": "Per questa volta, vengo con te, ma domani sera non posso.",
+     "fr": "Pour cette fois, je viens avec toi, mais demain soir je ne peux pas."
+    },
+    {
+     "source": "N13-T01",
+     "cible": {
+      "it": "Come stanno i suoi zii?",
+      "fr": "Comment vont votre oncle et votre tante ?"
+     },
+     "commentaire": "Stare pour prendre des nouvelles.",
+     "it": "Come stanno i suoi zii?",
+     "fr": "Comment vont votre oncle et votre tante ?"
+    },
+    {
+     "source": "N23-T02",
+     "cible": {
+      "it": "esco ogni sera",
+      "fr": "je sors tous les soirs"
+     },
+     "commentaire": "Uscire : io esco, avec e-.",
+     "it": "Io, invece, rimango in città ed esco ogni sera.",
+     "fr": "Moi, en revanche, je reste en ville et je sors tous les soirs."
+    },
+    {
+     "source": "N18-S02",
+     "cible": {
+      "it": "Non so come fare",
+      "fr": "Je ne sais pas comment"
+     },
+     "commentaire": "Sapere : io so.",
+     "it": "Non so come fare per arrivare puntuale, con tutti questi ingorghi!",
+     "fr": "Je ne sais pas comment arriver à l'heure, avec tous ces embouteillages !"
+    },
+    {
+     "source": "N16-S06",
+     "cible": {
+      "it": "cosa bevi?",
+      "fr": "qu'est-ce que tu bois ?"
+     },
+     "commentaire": "Bere se conjugue sur la base bev-.",
+     "it": "E tu che cosa vuoi mangiare e cosa bevi?",
+     "fr": "Et toi, qu'est-ce que tu veux manger, et qu'est-ce que tu bois ?"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « je sors tous les soirs » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Uscio ogni sera.",
+      "fr": "forme incorrecte"
+     },
+     {
+      "id": "choix-2",
+      "it": "Esco ogni sera.",
+      "fr": "Je sors tous les soirs."
+     },
+     {
+      "id": "choix-3",
+      "it": "Esce ogni sera.",
+      "fr": "Il sort tous les soirs."
+     }
+    ],
+    "bonne_reponse": "choix-2",
+    "explication": "Uscire change de base au singulier et à loro : esco, esci, esce, escono.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « je sors tous les soirs » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Uscio ogni sera.",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-2",
+       "it": "Esco ogni sera.",
+       "fr": "Je sors tous les soirs."
+      },
+      {
+       "id": "choix-3",
+       "it": "Esce ogni sera.",
+       "fr": "Il sort tous les soirs."
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Uscire change de base au singulier et à loro : esco, esci, esce, escono.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment demander à une personne que vous tutoyez comment elle va ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Come sei?",
+       "fr": "Comment es-tu ? (caractère, apparence)"
+      },
+      {
+       "id": "choix-2",
+       "it": "Come vai?",
+       "fr": "forme peu naturelle"
+      },
+      {
+       "id": "choix-3",
+       "it": "Come stai?",
+       "fr": "Comment vas-tu ?"
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "On prend des nouvelles avec stare : come stai ?, come sta ? (Lei).",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0119",
+     "mot": "andare",
+     "fr": "aller ; partir (andare via) ; aller (convenir)"
+    },
+    {
+     "id": "vocab-0888",
+     "mot": "fare",
+     "fr": "faire"
+    },
+    {
+     "id": "vocab-2650",
+     "mot": "venire",
+     "fr": "venir"
+    },
+    {
+     "id": "vocab-2404",
+     "mot": "stare",
+     "fr": "être, se trouver ; aller (santé) ; rester"
+    },
+    {
+     "id": "vocab-2616",
+     "mot": "uscire",
+     "fr": "sortir"
+    },
+    {
+     "id": "vocab-2177",
+     "mot": "sapere",
+     "fr": "savoir"
+    },
+    {
+     "id": "vocab-0676",
+     "mot": "dare",
+     "fr": "donner ; passer (un film)"
+    },
+    {
+     "id": "vocab-0285",
+     "mot": "bere",
+     "fr": "boire"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Coniugazione verbale",
+     "url": "https://www.treccani.it/enciclopedia/coniugazione-verbale_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Suppletivismo",
+     "url": "https://www.treccani.it/enciclopedia/suppletivismo_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G13"
+   ],
+   "pour_aller_plus_loin": "Stare sert aussi à exprimer une action en cours : voir la fiche G18. Sapere + infinitif est comparé à potere dans la fiche G17.",
+   "synthese": {
+    "reperes": [
+     "Io et loro changent souvent de base : vado / vanno, vengo / vengono, esco / escono.",
+     "Stare : nouvelles et état ; fare : météo et métiers."
+    ],
+    "lignes": [
+     {
+      "usage": "Aller",
+      "exemple": {
+       "it": "Vado in pizzeria.",
+       "fr": "Je vais à la pizzeria."
+      }
+     },
+     {
+      "usage": "Prendre des nouvelles",
+      "exemple": {
+       "it": "Come stanno i suoi zii?",
+       "fr": "Comment vont votre oncle et votre tante ?"
+      }
+     },
+     {
+      "usage": "Dire un métier",
+      "exemple": {
+       "it": "Faccio il meccanico.",
+       "fr": "Je suis mécanicien."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N11",
+    "N12",
+    "N20",
+    "N21",
+    "N13",
+    "N23",
+    "N18",
+    "N16"
+   ]
+  },
+  {
+   "id": "G15",
+   "ordre": 15,
+   "titre": "Les verbes pronominaux : mi chiamo, mi vesto…",
+   "famille": "Verbes au présent",
+   "niveau": "débutant",
+   "objectif": "Conjuguer un verbe pronominal et placer correctement le pronom.",
+   "explication": "Un verbe pronominal s’emploie avec un pronom de la même personne que le sujet : mi, ti, si, ci, vi, si. À l’infinitif, le pronom se soude à la fin du verbe, qui perd son e : chiamarsi, vestirsi. Au présent, le pronom se place devant le verbe conjugué. Beaucoup de verbes sont pronominaux dans les deux langues (chiamarsi, s’appeler), mais pas toujours.",
+   "constructions": [
+    {
+     "it": "Mi chiamo Paolo.",
+     "fr": "Je m’appelle Paolo."
+    },
+    {
+     "it": "Come ti chiami?",
+     "fr": "Comment tu t’appelles ?"
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Chiamarsi au présent.",
+     "formes": [
+      {
+       "it": "mi chiamo",
+       "fr": "je m’appelle"
+      },
+      {
+       "it": "ti chiami",
+       "fr": "tu t’appelles"
+      },
+      {
+       "it": "si chiama",
+       "fr": "il, elle s’appelle ; vous vous appelez (Lei)"
+      },
+      {
+       "it": "ci chiamiamo",
+       "fr": "nous nous appelons"
+      },
+      {
+       "it": "vi chiamate",
+       "fr": "vous vous appelez"
+      },
+      {
+       "it": "si chiamano",
+       "fr": "ils, elles s’appellent"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Ci correspond à « nous » : ci vestiamo, « nous nous habillons ».",
+    "Si sert à la 3e personne du singulier et du pluriel, et au vouvoiement avec Lei.",
+    "Avec un verbe modal, le pronom se place devant ou se soude à l’infinitif : mi voglio riposare = voglio riposarmi.",
+    "Ci si veste (on s’habille) est la forme impersonnelle d’un pronominal : voir la fiche G22."
+   ],
+   "exemples": [
+    {
+     "source": "N1-S03",
+     "cible": {
+      "it": "Io mi chiamo Paolo",
+      "fr": "Je m'appelle Paolo"
+     },
+     "commentaire": "Mi devant le verbe conjugué.",
+     "it": "Io mi chiamo Paolo, e lei?",
+     "fr": "Je m'appelle Paolo, et vous ?"
+    },
+    {
+     "source": "N3-S05",
+     "cible": {
+      "it": "come ti chiami?",
+      "fr": "comment tu t'appelles ?"
+     },
+     "commentaire": "Ti pour tu.",
+     "it": "Tu come ti chiami?",
+     "fr": "Et toi, comment tu t'appelles ?"
+    },
+    {
+     "source": "N31-S02",
+     "cible": {
+      "it": "mi vesto sempre elegante",
+      "fr": "je m'habille toujours de façon élégante"
+     },
+     "commentaire": "Vestirsi : mi vesto.",
+     "it": "Quando esco mi vesto sempre elegante, con giacca e cravatta, rasato e pettinato.",
+     "fr": "Quand je sors, je m'habille toujours de façon élégante, avec veste et cravate, rasé et peigné."
+    },
+    {
+     "source": "N31-S03",
+     "cible": {
+      "it": "mi lavo e mi pettino per uscire",
+      "fr": "je me lave et je me coiffe pour sortir"
+     },
+     "commentaire": "Le pronom se répète devant chaque verbe.",
+     "it": "Anch’io mi lavo e mi pettino per uscire, ma tu ti vesti troppo all’antica! Modernizzati un po’!",
+     "fr": "Moi aussi je me lave et je me coiffe pour sortir, mais tu t'habilles trop à l'ancienne ! Modernise-toi un peu !"
+    },
+    {
+     "source": "N31-S07",
+     "cible": {
+      "it": "Oggi non ci vestiamo più così",
+      "fr": "Aujourd’hui, nous ne nous habillons plus comme ça"
+     },
+     "commentaire": "Ci pour noi ; non se place avant le pronom.",
+     "it": "Oggi non ci vestiamo più così! Non ci si veste più così da un pezzo!",
+     "fr": "Aujourd’hui, nous ne nous habillons plus comme ça ! Ça fait belle lurette qu’on ne s’habille plus comme ça !"
+    },
+    {
+     "source": "N29-S02",
+     "cible": {
+      "it": "io non mi ricordo bene",
+      "fr": "je ne me souviens pas bien"
+     },
+     "commentaire": "Ricordarsi : se souvenir.",
+     "it": "Spiega tu, io non mi ricordo bene.",
+     "fr": "Explique, toi, je ne me souviens pas bien."
+    },
+    {
+     "source": "N33-S13",
+     "cible": {
+      "it": "mi sento già meglio",
+      "fr": "je me sens déjà mieux"
+     },
+     "commentaire": "Sentirsi : se sentir.",
+     "it": "Grazie, dottoressa, mi sento già meglio!",
+     "fr": "Merci, docteur, je me sens déjà mieux !"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « nous nous habillons » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "si vestiamo",
+      "fr": "forme incorrecte"
+     },
+     {
+      "id": "choix-2",
+      "it": "vi vestiamo",
+      "fr": "forme incorrecte"
+     },
+     {
+      "id": "choix-3",
+      "it": "ci vestiamo",
+      "fr": "nous nous habillons"
+     }
+    ],
+    "bonne_reponse": "choix-3",
+    "explication": "Le pronom correspond au sujet : noi → ci.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « nous nous habillons » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "si vestiamo",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-2",
+       "it": "vi vestiamo",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-3",
+       "it": "ci vestiamo",
+       "fr": "nous nous habillons"
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Le pronom correspond au sujet : noi → ci.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Vous vouvoyez quelqu’un. Comment lui demander son nom ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Come si chiama?",
+       "fr": "Comment vous appelez-vous ?"
+      },
+      {
+       "id": "choix-2",
+       "it": "Come ti chiami?",
+       "fr": "Comment tu t’appelles ?"
+      },
+      {
+       "id": "choix-3",
+       "it": "Come vi chiama?",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Avec Lei, on emploie la 3e personne : si chiama.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0441",
+     "mot": "chiamare",
+     "fr": "appeler ; s'appeler (chiamarsi)"
+    },
+    {
+     "id": "vocab-2667",
+     "mot": "vestire",
+     "fr": "habiller ; s'habiller (vestirsi)"
+    },
+    {
+     "id": "vocab-2048",
+     "mot": "ricordare",
+     "fr": "se souvenir ; rappeler"
+    },
+    {
+     "id": "vocab-2261",
+     "mot": "sentire",
+     "fr": "entendre ; se sentir (sentirsi) ; se sentir"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Clitici",
+     "url": "https://www.treccani.it/enciclopedia/clitici_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G02",
+    "G13"
+   ],
+   "pour_aller_plus_loin": "Au passé composé, les verbes pronominaux prennent essere : voir la fiche G25.",
+   "synthese": {
+    "reperes": [
+     "Mi, ti, si, ci, vi, si devant le verbe conjugué.",
+     "À l’infinitif, le pronom se soude : chiamarsi, vestirsi."
+    ],
+    "lignes": [
+     {
+      "usage": "Se présenter",
+      "exemple": {
+       "it": "Mi chiamo Paolo.",
+       "fr": "Je m’appelle Paolo."
+      }
+     },
+     {
+      "usage": "Nous",
+      "exemple": {
+       "it": "Non ci vestiamo più così.",
+       "fr": "Nous ne nous habillons plus comme ça."
+      }
+     },
+     {
+      "usage": "Se sentir",
+      "exemple": {
+       "it": "Mi sento già meglio.",
+       "fr": "Je me sens déjà mieux."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N1",
+    "N3",
+    "N31",
+    "N29",
+    "N33"
+   ]
+  },
+  {
+   "id": "G16",
+   "ordre": 16,
+   "titre": "Piacere : mi piace, mi piacciono",
+   "famille": "Verbes au présent",
+   "niveau": "débutant",
+   "objectif": "Dire ce que l’on aime avec piacere, en accordant le verbe avec ce qui plaît.",
+   "explication": "Pour dire « j’aime », l’italien emploie surtout piacere, « plaire ». La chose qui plaît est le sujet ; la personne est un complément : mi piace Roma, littéralement « Rome me plaît ». Le verbe s’accorde donc avec la chose : piace pour un singulier ou un infinitif, piacciono pour un pluriel. Les pronoms sont ceux du complément indirect : mi, ti, gli, le, Le, ci, vi, gli.",
+   "constructions": [
+    {
+     "it": "Mi piace Roma.",
+     "fr": "J’aime Rome. Littéralement : Rome me plaît."
+    },
+    {
+     "it": "Mi piacciono le scarpe comode.",
+     "fr": "J’aime les chaussures confortables. Pluriel : piacciono."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "La personne qui aime.",
+     "formes": [
+      {
+       "it": "mi piace",
+       "fr": "j’aime"
+      },
+      {
+       "it": "ti piace",
+       "fr": "tu aimes"
+      },
+      {
+       "it": "gli piace / le piace",
+       "fr": "il aime / elle aime"
+      },
+      {
+       "it": "Le piace",
+       "fr": "vous aimez (Lei)"
+      },
+      {
+       "it": "ci piace, vi piace",
+       "fr": "nous aimons, vous aimez"
+      },
+      {
+       "it": "gli piace",
+       "fr": "ils, elles aiment (courant à l’oral)"
+      }
+     ]
+    },
+    {
+     "texte": "L’accord avec ce qui plaît.",
+     "formes": [
+      {
+       "it": "mi piace la pizza",
+       "fr": "singulier"
+      },
+      {
+       "it": "mi piace viaggiare",
+       "fr": "infinitif"
+      },
+      {
+       "it": "mi piacciono le grandi città",
+       "fr": "pluriel"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Accordez avec la chose, pas avec la personne : ci piacciono le grandi città (nous aimons les grandes villes).",
+    "Gli signifie « à lui » ; le, « à elle » ; Le, « à vous » (politesse).",
+    "Avec un nom de personne, on ajoute a : a Sandro piace il mare.",
+    "Amare et adorare existent aussi, avec la personne comme sujet : adoro gli alberi."
+   ],
+   "exemples": [
+    {
+     "source": "N6-S04",
+     "cible": {
+      "it": "Le piace Roma?",
+      "fr": "Rome vous plaît ?"
+     },
+     "commentaire": "Le : « à vous », vouvoiement.",
+     "it": "Le piace Roma?",
+     "fr": "Rome vous plaît ?"
+    },
+    {
+     "source": "N6-S05",
+     "cible": {
+      "it": "mi piace moltissimo",
+      "fr": "j'adore"
+     },
+     "commentaire": "Le sujet, Roma, est sous-entendu.",
+     "it": "Sì, mi piace moltissimo!",
+     "fr": "Oui, j'adore !"
+    },
+    {
+     "source": "N9-S03",
+     "cible": {
+      "it": "mi piacciono soprattutto le scarpe comode",
+      "fr": "j'aime surtout les chaussures confortables"
+     },
+     "commentaire": "Scarpe est pluriel : piacciono.",
+     "it": "D’estate mi piacciono soprattutto le scarpe comode.",
+     "fr": "L'été, j'aime surtout les chaussures confortables."
+    },
+    {
+     "source": "N11-S03",
+     "cible": {
+      "it": "La pizza non mi piace",
+      "fr": "je n'aime pas la pizza"
+     },
+     "commentaire": "Non se place devant le pronom.",
+     "it": "La pizza non mi piace;",
+     "fr": "Moi, je n'aime pas la pizza ;"
+    },
+    {
+     "source": "N28-S06",
+     "cible": {
+      "it": "Non mi piace vivere in condominio",
+      "fr": "Je n'aime pas vivre en immeuble"
+     },
+     "commentaire": "Avec un infinitif : piace au singulier.",
+     "it": "Non mi piace vivere in condominio, preferisco la campagna.",
+     "fr": "Je n'aime pas vivre en immeuble, je préfère la campagne."
+    },
+    {
+     "source": "N45-S08",
+     "cible": {
+      "it": "non gli piace viaggiare",
+      "fr": "n'aime pas voyager"
+     },
+     "commentaire": "Gli : « à lui », Sandro.",
+     "it": "Sandro adora il mare e non gli piace viaggiare, così andiamo qui vicino,",
+     "fr": "Sandro adore la mer et n'aime pas voyager, alors nous allons tout près d'ici,"
+    },
+    {
+     "source": "N28-S11",
+     "cible": {
+      "it": "ci piacciono le grandi città",
+      "fr": "nous aimons les grandes villes"
+     },
+     "commentaire": "Ci : « à nous » ; città est ici pluriel.",
+     "it": "No grazie, ci piacciono le grandi città, i bar, i cinema e le vetrine!",
+     "fr": "Non merci, nous aimons les grandes villes, les cafés, les cinémas et les vitrines !"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « J’aime les chaussures confortables » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Mi piace le scarpe comode.",
+      "fr": "forme incorrecte : scarpe est pluriel"
+     },
+     {
+      "id": "choix-2",
+      "it": "Mi piacciono le scarpe comode.",
+      "fr": "J’aime les chaussures confortables."
+     },
+     {
+      "id": "choix-3",
+      "it": "Io piaccio le scarpe comode.",
+      "fr": "forme incorrecte"
+     }
+    ],
+    "bonne_reponse": "choix-2",
+    "explication": "Ce qui plaît, le scarpe, est le sujet et il est pluriel : piacciono.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « J’aime les chaussures confortables » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Mi piace le scarpe comode.",
+       "fr": "forme incorrecte : scarpe est pluriel"
+      },
+      {
+       "id": "choix-2",
+       "it": "Mi piacciono le scarpe comode.",
+       "fr": "J’aime les chaussures confortables."
+      },
+      {
+       "id": "choix-3",
+       "it": "Io piaccio le scarpe comode.",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Ce qui plaît, le scarpe, est le sujet et il est pluriel : piacciono.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Il n’aime pas voyager » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Non gli piace viaggiare.",
+       "fr": "Il n’aime pas voyager."
+      },
+      {
+       "id": "choix-2",
+       "it": "Non gli piacciono viaggiare.",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-3",
+       "it": "Non lo piace viaggiare.",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Un infinitif est singulier : piace. « À lui » se dit gli.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1758",
+     "mot": "piacere",
+     "fr": "plaire"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Vocabolario — Piacére²",
+     "url": "https://www.treccani.it/vocabolario/piacere2/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G02"
+   ],
+   "pour_aller_plus_loin": "Les pronoms mi, ti, gli, le… sont présentés avec les autres pronoms compléments dans la fiche G19.",
+   "synthese": {
+    "reperes": [
+     "Ce qui plaît est le sujet : piace (singulier, infinitif), piacciono (pluriel).",
+     "La personne : mi, ti, gli, le, Le, ci, vi, gli."
+    ],
+    "lignes": [
+     {
+      "usage": "Une chose",
+      "exemple": {
+       "it": "Mi piace Roma.",
+       "fr": "J’aime Rome."
+      }
+     },
+     {
+      "usage": "Plusieurs choses",
+      "exemple": {
+       "it": "Mi piacciono le scarpe comode.",
+       "fr": "J’aime les chaussures confortables."
+      }
+     },
+     {
+      "usage": "Une activité",
+      "exemple": {
+       "it": "Non mi piace vivere in condominio.",
+       "fr": "Je n’aime pas vivre en immeuble."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N6",
+    "N9",
+    "N11",
+    "N28",
+    "N45"
+   ]
+  },
+  {
+   "id": "G17",
+   "ordre": 17,
+   "titre": "Potere, volere, dovere + infinitif",
+   "famille": "Verbes au présent",
+   "niveau": "débutant",
+   "objectif": "Exprimer la possibilité, la volonté et l’obligation avec un verbe à l’infinitif.",
+   "explication": "Potere (pouvoir), volere (vouloir) et dovere (devoir) sont suivis directement d’un infinitif, sans préposition. Tous trois sont irréguliers au présent. Pour une capacité apprise, comme savoir nager ou cuisiner, on emploie sapere + infinitif. Les pronoms peuvent se placer devant le verbe modal ou se souder à l’infinitif : non te lo posso dire = non posso dirtelo.",
+   "constructions": [
+    {
+     "it": "Io non posso, devo guidare.",
+     "fr": "Moi, je ne peux pas, je dois conduire."
+    },
+    {
+     "it": "Voglio dimagrire.",
+     "fr": "Je veux maigrir."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Au présent.",
+     "formes": [
+      {
+       "it": "potere : posso, puoi, può, possiamo, potete, possono",
+       "fr": "pouvoir"
+      },
+      {
+       "it": "volere : voglio, vuoi, vuole, vogliamo, volete, vogliono",
+       "fr": "vouloir"
+      },
+      {
+       "it": "dovere : devo, devi, deve, dobbiamo, dovete, devono",
+       "fr": "devoir"
+      },
+      {
+       "it": "sapere + infinitif : so nuotare",
+       "fr": "savoir faire quelque chose"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Pas de préposition : devo guidare, jamais devo di guidare.",
+    "Sapere indique une capacité apprise, potere une possibilité : non sa fare un uovo sodo (il ne sait pas le faire).",
+    "Posso… ? sert à demander la permission : Posso pagare col bancomat ?",
+    "Pour une demande polie, on préfère souvent le conditionnel : vorrei, potresti (fiche G30)."
+   ],
+   "exemples": [
+    {
+     "source": "N16-S01",
+     "cible": {
+      "it": "possiamo bere e mangiare qualcosa",
+      "fr": "on peut boire et manger quelque chose"
+     },
+     "commentaire": "Potere + deux infinitifs.",
+     "it": "Se volete, possiamo bere e mangiare qualcosa in quel ristorante!",
+     "fr": "Si vous voulez, on peut boire et manger quelque chose dans ce restaurant !"
+    },
+    {
+     "source": "N16-S05",
+     "cible": {
+      "it": "voglio dimagrire",
+      "fr": "je veux maigrir"
+     },
+     "commentaire": "Volere + infinitif.",
+     "it": "Sì, anch’io faccio solo uno spuntino, voglio dimagrire...",
+     "fr": "Oui, moi aussi je ne prends qu'un en-cas, je veux maigrir..."
+    },
+    {
+     "source": "N16-S09",
+     "cible": {
+      "it": "Io non posso, devo guidare",
+      "fr": "Moi, je ne peux pas, je dois conduire"
+     },
+     "commentaire": "Potere et dovere dans la même phrase ; guidare est sous-entendu après posso.",
+     "it": "Io non posso, devo guidare e tengo alla mia patente!",
+     "fr": "Moi, je ne peux pas, je dois conduire et je tiens à mon permis !"
+    },
+    {
+     "source": "N18-T05",
+     "cible": {
+      "it": "Mio fratello vuole cambiare mestiere",
+      "fr": "Mon frère veut changer de métier"
+     },
+     "commentaire": "Volere : lui vuole.",
+     "it": "Mio fratello vuole cambiare mestiere.",
+     "fr": "Mon frère veut changer de métier."
+    },
+    {
+     "source": "N17-S07",
+     "cible": {
+      "it": "puoi comprare i libri su internet",
+      "fr": "tu peux acheter les livres sur internet"
+     },
+     "commentaire": "Potere : tu puoi.",
+     "it": "Se cerchi di spendere poco, puoi comprare i libri su internet, anche in digitale.",
+     "fr": "Si tu cherches à dépenser peu, tu peux acheter les livres sur internet, même en numérique."
+    },
+    {
+     "source": "N18-S03",
+     "cible": {
+      "it": "devi prendere i mezzi pubblici",
+      "fr": "tu dois prendre les transports en commun"
+     },
+     "commentaire": "Dovere : tu devi.",
+     "it": "Adesso sai, per la prossima volta, che a quest’ora devi prendere i mezzi pubblici!",
+     "fr": "Maintenant, tu le sauras pour la prochaine fois : à cette heure-ci, tu dois prendre les transports en commun !"
+    },
+    {
+     "source": "N39-S12",
+     "cible": {
+      "it": "Posso pagare col bancomat?",
+      "fr": "Je peux payer par carte ?"
+     },
+     "commentaire": "Demander la permission.",
+     "it": "Posso pagare col bancomat? Non ho contanti...",
+     "fr": "Je peux payer par carte ? Je n'ai pas de liquide..."
+    },
+    {
+     "source": "N67-S05",
+     "cible": {
+      "it": "Mio marito non sa fare neanche un uovo sodo",
+      "fr": "Mon mari ne sait même pas faire un œuf dur"
+     },
+     "commentaire": "Sapere + infinitif : une compétence.",
+     "it": "Beata lei! Mio marito non sa fare neanche un uovo sodo!",
+     "fr": "Elle en a de la chance ! Mon mari ne sait même pas faire un œuf dur !"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « je dois conduire » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "devo di guidare",
+      "fr": "forme incorrecte"
+     },
+     {
+      "id": "choix-2",
+      "it": "devo a guidare",
+      "fr": "forme incorrecte"
+     },
+     {
+      "id": "choix-3",
+      "it": "devo guidare",
+      "fr": "je dois conduire"
+     }
+    ],
+    "bonne_reponse": "choix-3",
+    "explication": "Les verbes modaux sont suivis directement de l’infinitif.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « je dois conduire » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "devo di guidare",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-2",
+       "it": "devo a guidare",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-3",
+       "it": "devo guidare",
+       "fr": "je dois conduire"
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Les verbes modaux sont suivis directement de l’infinitif.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "« Mon mari ne sait même pas faire un œuf dur. » Quel verbe convient ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "non sa fare",
+       "fr": "il ne sait pas faire"
+      },
+      {
+       "id": "choix-2",
+       "it": "non può fare",
+       "fr": "il ne peut pas faire"
+      },
+      {
+       "id": "choix-3",
+       "it": "non deve fare",
+       "fr": "il ne doit pas faire"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Il s’agit d’une compétence : sapere + infinitif.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1840",
+     "mot": "potere",
+     "fr": "pouvoir"
+    },
+    {
+     "id": "vocab-2713",
+     "mot": "volere",
+     "fr": "vouloir"
+    },
+    {
+     "id": "vocab-0791",
+     "mot": "dovere",
+     "fr": "devoir"
+    },
+    {
+     "id": "vocab-2177",
+     "mot": "sapere",
+     "fr": "savoir"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Modali, verbi",
+     "url": "https://www.treccani.it/enciclopedia/verbi-modali_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Servili, verbi",
+     "url": "https://www.treccani.it/enciclopedia/verbi-servili_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G13"
+   ],
+   "pour_aller_plus_loin": "Le conditionnel de ces verbes (vorrei, potresti, dovrei) adoucit une demande : voir la fiche G30.",
+   "synthese": {
+    "reperes": [
+     "Potere, volere, dovere + infinitif, sans préposition.",
+     "Sapere + infinitif : une compétence apprise."
+    ],
+    "lignes": [
+     {
+      "usage": "Possibilité",
+      "exemple": {
+       "it": "Possiamo bere qualcosa.",
+       "fr": "On peut boire quelque chose."
+      }
+     },
+     {
+      "usage": "Volonté",
+      "exemple": {
+       "it": "Voglio dimagrire.",
+       "fr": "Je veux maigrir."
+      }
+     },
+     {
+      "usage": "Obligation",
+      "exemple": {
+       "it": "Devo guidare.",
+       "fr": "Je dois conduire."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N16",
+    "N18",
+    "N17",
+    "N39",
+    "N67"
+   ]
+  },
+  {
+   "id": "G18",
+   "ordre": 18,
+   "titre": "Stare + gérondif et stare per : en train de, sur le point de",
+   "famille": "Verbes au présent",
+   "niveau": "intermédiaire",
+   "objectif": "Exprimer une action en cours avec stare + gérondif, et une action imminente avec stare per + infinitif.",
+   "explication": "Stare au présent suivi du gérondif présente une action en train de se dérouler : sto parlando, « je suis en train de parler ». Le gérondif se forme avec -ando pour les verbes en -are et -endo pour ceux en -ere et -ire. Stare per suivi d’un infinitif annonce qu’une action est sur le point de commencer. À l’imparfait, stava + gérondif décrit une action en cours dans le passé. Le présent simple reste souvent possible : on choisit stare + gérondif pour insister sur le déroulement.",
+   "constructions": [
+    {
+     "it": "Che cosa stai facendo?",
+     "fr": "Qu’est-ce que tu es en train de faire ?"
+    },
+    {
+     "it": "Sto per intraprendere il mio anno di Erasmus.",
+     "fr": "Je m’apprête à commencer mon année d’Erasmus."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Le gérondif.",
+     "formes": [
+      {
+       "it": "parlare → parlando",
+       "fr": "-are → -ando"
+      },
+      {
+       "it": "cercare → cercando",
+       "fr": "-are → -ando"
+      },
+      {
+       "it": "attraversare → attraversando",
+       "fr": "-are → -ando"
+      },
+      {
+       "it": "fare → facendo",
+       "fr": "irrégulier, sur l’ancien facere"
+      }
+     ]
+    },
+    {
+     "texte": "Les deux constructions.",
+     "formes": [
+      {
+       "it": "sto parlando",
+       "fr": "je suis en train de parler"
+      },
+      {
+       "it": "stava indagando",
+       "fr": "il enquêtait (action en cours dans le passé)"
+      },
+      {
+       "it": "sto per partire",
+       "fr": "je suis sur le point de partir"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Stare + gérondif est moins fréquent que l’anglais « -ing » : le présent simple suffit souvent.",
+    "Les pronoms se placent devant stare : ci sto andando (j’y vais).",
+    "Fare donne facendo, dire donne dicendo, bere donne bevendo.",
+    "Stare per est suivi de l’infinitif, pas du gérondif : sto per partire."
+   ],
+   "exemples": [
+    {
+     "source": "N51-T01",
+     "cible": {
+      "it": "Io sto parlando con te",
+      "fr": "Je te parle"
+     },
+     "commentaire": "Action en cours ; le français dit simplement « je te parle ».",
+     "it": "Io sto parlando con te, ma tu non mi ascolti mica.",
+     "fr": "Je te parle, mais tu ne m'écoutes pas du tout."
+    },
+    {
+     "source": "N99-S18",
+     "cible": {
+      "it": "Che cosa stai facendo, papà?",
+      "fr": "Qu'est-ce que tu fais, papa ?"
+     },
+     "commentaire": "Facendo, gérondif irrégulier de fare.",
+     "it": "Che cosa stai facendo, papà? Ti serve una mano?",
+     "fr": "Qu'est-ce que tu fais, papa ? Tu as besoin d'un coup de main ?"
+    },
+    {
+     "source": "N41-S04",
+     "cible": {
+      "it": "profilo che stiamo cercando",
+      "fr": "profil que nous recherchons"
+     },
+     "commentaire": "Recherche en cours au moment où l’on parle.",
+     "it": "Beh, diciamo che il suo curriculum vitae corrisponde esattamente al profilo che stiamo cercando.",
+     "fr": "Eh bien, disons que votre CV correspond exactement au profil que nous recherchons."
+    },
+    {
+     "source": "N42-S04",
+     "cible": {
+      "it": "io ci sto andando proprio adesso",
+      "fr": "moi, j'y vais justement maintenant"
+     },
+     "commentaire": "Le pronom ci se place devant stare.",
+     "it": "A dire il vero io ci sto andando proprio adesso.",
+     "fr": "À vrai dire, moi, j'y vais justement maintenant."
+    },
+    {
+     "source": "N80-S05",
+     "cible": {
+      "it": "sta parlando del suo cane?",
+      "fr": "vous parlez de votre chien ?"
+     },
+     "commentaire": "Avec Lei : sta parlando.",
+     "it": "Ma... scusi, sta parlando del suo cane?",
+     "fr": "Mais... excusez-moi, vous parlez de votre chien ?"
+    },
+    {
+     "source": "N95-S01",
+     "cible": {
+      "it": "stava indagando su uno strano furto",
+      "fr": "enquêtait sur un étrange vol"
+     },
+     "commentaire": "Imparfait de stare : action en cours dans le passé.",
+     "it": "Il commissario di polizia Sapientoni stava indagando su uno strano furto avvenuto all’hotel Centrale di Palermo.",
+     "fr": "Le commissaire de police Sapientoni enquêtait sur un étrange vol survenu à l'hôtel Centrale de Palerme."
+    },
+    {
+     "source": "N97-T02",
+     "cible": {
+      "it": "sto per intraprendere il mio anno di Erasmus",
+      "fr": "je m'apprête à commencer mon année d'Erasmus"
+     },
+     "commentaire": "Stare per + infinitif : action imminente.",
+     "it": "Studio all’università di Rotterdam e sto per intraprendere il mio anno di Erasmus all’università di Firenze.",
+     "fr": "J'étudie à l'université de Rotterdam et je m'apprête à commencer mon année d'Erasmus à l'université de Florence."
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « Qu’est-ce que tu es en train de faire ? » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Che cosa sei facendo?",
+      "fr": "forme incorrecte : il faut stare"
+     },
+     {
+      "id": "choix-2",
+      "it": "Che cosa stai facendo?",
+      "fr": "Qu’est-ce que tu es en train de faire ?"
+     },
+     {
+      "id": "choix-3",
+      "it": "Che cosa stai fando?",
+      "fr": "forme incorrecte"
+     }
+    ],
+    "bonne_reponse": "choix-2",
+    "explication": "Stare + gérondif ; le gérondif de fare est facendo.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Qu’est-ce que tu es en train de faire ? » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Che cosa sei facendo?",
+       "fr": "forme incorrecte : il faut stare"
+      },
+      {
+       "id": "choix-2",
+       "it": "Che cosa stai facendo?",
+       "fr": "Qu’est-ce que tu es en train de faire ?"
+      },
+      {
+       "id": "choix-3",
+       "it": "Che cosa stai fando?",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Stare + gérondif ; le gérondif de fare est facendo.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Je suis sur le point de partir » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Sto per partire.",
+       "fr": "Je suis sur le point de partir."
+      },
+      {
+       "id": "choix-2",
+       "it": "Sto partendo per.",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-3",
+       "it": "Sono per partire.",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Stare per + infinitif annonce une action imminente.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-2404",
+     "mot": "stare",
+     "fr": "être, se trouver ; aller (santé) ; rester"
+    },
+    {
+     "id": "vocab-0430",
+     "mot": "cercare",
+     "fr": "chercher"
+    },
+    {
+     "id": "vocab-0888",
+     "mot": "fare",
+     "fr": "faire"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Perifrastiche, strutture",
+     "url": "https://www.treccani.it/enciclopedia/strutture-perifrastiche_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Aspetto",
+     "url": "https://www.treccani.it/enciclopedia/aspetto_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G14"
+   ],
+   "pour_aller_plus_loin": "Le gérondif employé seul (guidando, en conduisant) est traité dans la fiche G43.",
+   "synthese": {
+    "reperes": [
+     "Stare + gérondif (-ando, -endo) : action en cours.",
+     "Stare per + infinitif : action imminente."
+    ],
+    "lignes": [
+     {
+      "usage": "En cours",
+      "exemple": {
+       "it": "Sto parlando con te.",
+       "fr": "Je te parle."
+      }
+     },
+     {
+      "usage": "En cours, passé",
+      "exemple": {
+       "it": "Stava indagando.",
+       "fr": "Il enquêtait."
+      }
+     },
+     {
+      "usage": "Imminent",
+      "exemple": {
+       "it": "Sto per intraprendere un Erasmus.",
+       "fr": "Je m’apprête à commencer un Erasmus."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N51",
+    "N99",
+    "N41",
+    "N42",
+    "N80",
+    "N95",
+    "N97"
+   ]
+  }
+ ],
+ "tableau_prepositions": {
+  "titre": "Les prépositions en un coup d’œil",
+  "description": "Les usages de base à comparer. Une préposition peut avoir plusieurs rôles : regardez aussi le verbe et le contexte.",
+  "lignes": [
+   {
+    "preposition": {
+     "it": "a",
+     "fr": "à"
+    },
+    "formes": "al, allo, all’, alla, ai, agli, alle",
+    "role": "Lieu où l’on va ou se trouve (ville), destinataire, heure",
+    "fiche": "G08",
+    "exemple": {
+     "it": "in fondo al corridoio",
+     "fr": "au fond du couloir",
+     "source": "N4-S06"
+    }
+   },
+   {
+    "preposition": {
+     "it": "di",
+     "fr": "de"
+    },
+    "formes": "del, dello, dell’, della, dei, degli, delle",
+    "role": "Appartenance, matière, contenu ; partitif « du, des »",
+    "fiche": "G08",
+    "exemple": {
+     "it": "del problema del traffico",
+     "fr": "du problème de la circulation",
+     "source": "N18-S07"
+    }
+   },
+   {
+    "preposition": {
+     "it": "da",
+     "fr": "de, chez, par"
+    },
+    "formes": "dal, dallo, dall’, dalla, dai, dagli, dalle",
+    "role": "Provenance, chez quelqu’un, agent d’un passif, depuis",
+    "fiche": "G08",
+    "exemple": {
+     "it": "vengono dalla Spagna",
+     "fr": "elles viennent d'Espagne",
+     "source": "N20-S06"
+    }
+   },
+   {
+    "preposition": {
+     "it": "in",
+     "fr": "dans, en"
+    },
+    "formes": "nel, nello, nell’, nella, nei, negli, nelle",
+    "role": "Lieu (pays, région, intérieur), moyen de transport",
+    "fiche": "G08",
+    "exemple": {
+     "it": "nel Sud",
+     "fr": "dans le Sud",
+     "source": "N10-S07"
+    }
+   },
+   {
+    "preposition": {
+     "it": "su",
+     "fr": "sur"
+    },
+    "formes": "sul, sullo, sull’, sulla, sui, sugli, sulle",
+    "role": "Position sur une surface ; sujet traité",
+    "fiche": "G08",
+    "exemple": {
+     "it": "sulla vita di un uomo",
+     "fr": "sur la vie d'un homme",
+     "source": "N19-S04"
+    }
+   },
+   {
+    "preposition": {
+     "it": "con",
+     "fr": "avec"
+    },
+    "formes": "con il, con la… (col, coi possibles mais rares à l’écrit)",
+    "role": "Accompagnement, moyen, caractéristique",
+    "fiche": "G08",
+    "exemple": {
+     "it": "con gli occhi azzurri e il cappello",
+     "fr": "avec les yeux bleus et le chapeau",
+     "source": "N15-S03"
+    }
+   },
+   {
+    "preposition": {
+     "it": "per",
+     "fr": "pour, par"
+    },
+    "formes": "per il, per la… (non soudé dans l’usage actuel)",
+    "role": "But, destination d’un train, durée",
+    "fiche": "G08",
+    "exemple": {
+     "it": "Grazie per l’informazione",
+     "fr": "Merci pour le renseignement",
+     "source": "N6-S06"
+    }
+   }
+  ],
+  "reperes": [
+   "Sans article, pas de soudure : a Milano, in Italia, di Botticelli.",
+   "La traduction française varie : sul calendario se dit « dans le calendrier »."
+  ],
+  "sources": [
+   {
+    "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+    "titre": "La grammatica italiana — Preposizioni",
+    "url": "https://www.treccani.it/enciclopedia/preposizioni_(La-grammatica-italiana)/",
+    "consulte_le": "2026-12-01"
+   }
+  ]
+ }
+}
