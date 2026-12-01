@@ -1,7 +1,7 @@
 {
- "version": "0.3.0",
+ "version": "0.6.0",
  "date": "2026-12-01",
- "titre": "Grammaire des leçons — 18 fiches",
+ "titre": "Grammaire des leçons — 34 fiches",
  "langue_explications": "fr",
  "audio": {
   "langue": "it-IT",
@@ -2395,8 +2395,8 @@
     },
     {
      "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
-     "titre": "Lingua italiana — È corretto scrivere « coi normanni » ?",
-     "url": "https://www.treccani.it/magazine/lingua_italiana/domande_e_risposte/grammatica/grammatica_220.html",
+     "titre": "Enciclopedia dell’Italiano — Preposizioni",
+     "url": "https://www.treccani.it/enciclopedia/preposizioni_(Enciclopedia-dell'Italiano)/",
      "consulte_le": "2026-12-01"
     }
    ],
@@ -5468,6 +5468,5465 @@
     "N80",
     "N95",
     "N97"
+   ]
+  },
+  {
+   "id": "G19",
+   "ordre": 19,
+   "titre": "Les pronoms compléments : lo, la, li, le ; mi, ti, gli, le",
+   "famille": "Pronoms",
+   "niveau": "débutant",
+   "objectif": "Remplacer un complément direct ou indirect par un pronom et le placer correctement.",
+   "explication": "Comme en français, un pronom évite de répéter un nom. Les pronoms directs remplacent un complément sans préposition : lo, la, li, le (le, la, les). Les pronoms indirects remplacent un complément introduit par a : gli (à lui), le (à elle). À la 1re et à la 2e personne, la forme est la même dans les deux cas : mi, ti, ci, vi. Le pronom se place devant le verbe conjugué, mais il se soude à la fin d’un infinitif : berlo, « le boire ». Pour vouvoyer, on emploie La (direct) et Le (indirect), avec ou sans majuscule.",
+   "constructions": [
+    {
+     "it": "Non li vedo quasi mai.",
+     "fr": "Je ne les vois presque jamais. Pronom direct."
+    },
+    {
+     "it": "Gli ho già spiegato.",
+     "fr": "Je lui ai déjà expliqué. Pronom indirect."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Pronoms directs.",
+     "formes": [
+      {
+       "it": "mi, ti",
+       "fr": "me, te"
+      },
+      {
+       "it": "lo, la",
+       "fr": "le, la"
+      },
+      {
+       "it": "La",
+       "fr": "vous (politesse)"
+      },
+      {
+       "it": "ci, vi",
+       "fr": "nous, vous"
+      },
+      {
+       "it": "li, le",
+       "fr": "les (masculin, féminin)"
+      }
+     ]
+    },
+    {
+     "texte": "Pronoms indirects.",
+     "formes": [
+      {
+       "it": "mi, ti",
+       "fr": "me, te (à moi, à toi)"
+      },
+      {
+       "it": "gli, le",
+       "fr": "lui (à lui, à elle)"
+      },
+      {
+       "it": "Le",
+       "fr": "vous (à vous, politesse)"
+      },
+      {
+       "it": "ci, vi",
+       "fr": "nous, vous"
+      },
+      {
+       "it": "gli",
+       "fr": "leur (oral courant ; loro, placé après le verbe, est plus soutenu)"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Le a deux sens : « les » au féminin (le vedo, je les vois) et « lui, à elle » ou « vous » (Le presento…, je vous présente…).",
+    "Lo et la s’élident devant une voyelle ou un h : l’ho, l’aspetto. Li et le ne s’élident jamais.",
+    "Certains verbes n’ont pas la même construction qu’en français : ringraziare prend un complément direct (La ringrazio, je vous remercie), telefonare un complément indirect (gli telefono, je lui téléphone).",
+    "Avec un infinitif, le pronom se soude au verbe, qui perd son e final : bere → berlo."
+   ],
+   "exemples": [
+    {
+     "source": "N25-S01",
+     "cible": {
+      "it": "Lo studia da molto tempo?",
+      "fr": "Vous l'étudiez depuis longtemps ?"
+     },
+     "commentaire": "Lo reprend l’italiano de la phrase précédente.",
+     "it": "Lei parla molto bene l’italiano! Lo studia da molto tempo?",
+     "fr": "Vous parlez très bien italien ! Vous l'étudiez depuis longtemps ?"
+    },
+    {
+     "source": "N37-S09",
+     "cible": {
+      "it": "non li vedo quasi mai",
+      "fr": "je ne les vois presque jamais"
+     },
+     "commentaire": "Li : les petits-enfants, masculin pluriel.",
+     "it": "Anch’io ho due nipotini, i bambini di mia figlia, ma non li vedo quasi mai perché vivono all’estero.",
+     "fr": "Moi aussi j'ai deux petits-enfants, les enfants de ma fille, mais je ne les vois presque jamais parce qu'ils vivent à l'étranger."
+    },
+    {
+     "source": "N76-S18",
+     "cible": {
+      "it": "la voglio uguale a quella del mio vicino",
+      "fr": "je la veux identique à celle de mon voisin"
+     },
+     "commentaire": "La reprend la macchina.",
+     "it": "Perché la voglio uguale a quella del mio vicino, che mi vuole sempre fare schiattare di invidia, quella serpe!",
+     "fr": "Parce que je la veux identique à celle de mon voisin, qui veut toujours me faire crever de jalousie, ce serpent !"
+    },
+    {
+     "source": "N18-S07",
+     "cible": {
+      "it": "Lo so",
+      "fr": "Je sais"
+     },
+     "commentaire": "Lo so : le français dit simplement « je sais ».",
+     "it": "Lo so, mio fratello è autista e mi parla sempre del problema del traffico in centro.",
+     "fr": "Je sais, mon frère est chauffeur et il me parle toujours du problème de la circulation dans le centre."
+    },
+    {
+     "source": "N36-T02",
+     "cible": {
+      "it": "mi piace berlo solo la mattina",
+      "fr": "je n'aime le boire que le matin"
+     },
+     "commentaire": "Le pronom se soude à l’infinitif : berlo.",
+     "it": "Il caffè, mi piace berlo solo la mattina a colazione.",
+     "fr": "Le café, je n'aime le boire que le matin au petit-déjeuner."
+    },
+    {
+     "source": "N89-S09",
+     "cible": {
+      "it": "Io la ringrazio",
+      "fr": "Je vous remercie"
+     },
+     "commentaire": "Politesse : ringraziare prend un complément direct, donc la.",
+     "it": "Io la ringrazio, ma è un periodo complicato e non posso trattenermi al lavoro diverse ore oltre il mio orario abituale.",
+     "fr": "Je vous remercie, mais c'est une période compliquée et je ne peux pas rester au travail plusieurs heures au-delà de mon horaire habituel."
+    },
+    {
+     "source": "N43-S05",
+     "cible": {
+      "it": "le presento il dottor Paolini, gli ho già spiegato",
+      "fr": "je vous présente M. Paolini, je lui ai déjà expliqué"
+     },
+     "commentaire": "Le : « à vous » (politesse) ; gli : « à lui ».",
+     "it": "Ecco, signora, le presento il dottor Paolini, gli ho già spiegato di cosa ha bisogno.",
+     "fr": "Voilà, madame, je vous présente M. Paolini, je lui ai déjà expliqué ce dont vous avez besoin."
+    },
+    {
+     "source": "N66-S11",
+     "cible": {
+      "it": "Quanto le devo?",
+      "fr": "Combien je vous dois ?"
+     },
+     "commentaire": "Le indirect de politesse.",
+     "it": "Grazie mille, che gentile! Quanto le devo?",
+     "fr": "Merci beaucoup, comme c'est gentil ! Combien je vous dois ?"
+    },
+    {
+     "source": "N51-S04",
+     "cible": {
+      "it": "nessuna gli va bene",
+      "fr": "aucune ne lui convient"
+     },
+     "commentaire": "Gli : « à lui », le beau-père.",
+     "it": "Dillo a me! Mio suocero novantenne vive da anni con la badante, e nessuna gli va bene!",
+     "fr": "À qui le dis-tu ! Mon beau-père, qui a quatre-vingt-dix ans, vit depuis des années avec une aide à domicile, et aucune ne lui convient !"
+    },
+    {
+     "source": "N99-S18",
+     "cible": {
+      "it": "Ti serve una mano?",
+      "fr": "Tu as besoin d'un coup de main ?"
+     },
+     "commentaire": "Littéralement : « une main te sert ? ».",
+     "it": "Che cosa stai facendo, papà? Ti serve una mano?",
+     "fr": "Qu'est-ce que tu fais, papa ? Tu as besoin d'un coup de main ?"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Vos petits-enfants vivent à l’étranger. Comment dire « je ne les vois presque jamais » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Non gli vedo quasi mai.",
+      "fr": "forme incorrecte : gli est indirect"
+     },
+     {
+      "id": "choix-2",
+      "it": "Non li vedo quasi mai.",
+      "fr": "Je ne les vois presque jamais."
+     },
+     {
+      "id": "choix-3",
+      "it": "Non le vedo quasi mai.",
+      "fr": "Je ne les vois presque jamais (au féminin)."
+     }
+    ],
+    "bonne_reponse": "choix-2",
+    "explication": "Vedere prend un complément direct ; nipotini est masculin pluriel : li.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Vos petits-enfants vivent à l’étranger. Comment dire « je ne les vois presque jamais » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Non gli vedo quasi mai.",
+       "fr": "forme incorrecte : gli est indirect"
+      },
+      {
+       "id": "choix-2",
+       "it": "Non li vedo quasi mai.",
+       "fr": "Je ne les vois presque jamais."
+      },
+      {
+       "id": "choix-3",
+       "it": "Non le vedo quasi mai.",
+       "fr": "Je ne les vois presque jamais (au féminin)."
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Vedere prend un complément direct ; nipotini est masculin pluriel : li.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Vous vouvoyez une cliente. Comment dire « je vous présente M. Paolini » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Le presento il dottor Paolini.",
+       "fr": "Je vous présente M. Paolini."
+      },
+      {
+       "id": "choix-2",
+       "it": "Lei presento il dottor Paolini.",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-3",
+       "it": "Gli presento il dottor Paolini.",
+       "fr": "Je lui présente M. Paolini (à un homme)."
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "On présente quelqu’un « à » quelqu’un : complément indirect. Au vouvoiement, c’est Le.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1302",
+     "mot": "lo",
+     "fr": "le, la, les (COD)"
+    },
+    {
+     "id": "vocab-1065",
+     "mot": "gli",
+     "fr": "lui (à lui) ; leur"
+    },
+    {
+     "id": "vocab-2641",
+     "mot": "vedere",
+     "fr": "voir"
+    },
+    {
+     "id": "vocab-2084",
+     "mot": "ringraziare",
+     "fr": "remercier"
+    },
+    {
+     "id": "vocab-1859",
+     "mot": "presentare",
+     "fr": "présenter"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Personali, pronomi",
+     "url": "https://www.treccani.it/enciclopedia/pronomi-personali_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Personali, pronomi",
+     "url": "https://www.treccani.it/enciclopedia/pronomi-personali_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Gli o le ?",
+     "url": "https://www.treccani.it/enciclopedia/gli-o-le_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G02",
+    "G16"
+   ],
+   "pour_aller_plus_loin": "Deux pronoms ensemble (te lo, glielo) : voir la fiche G20.",
+   "synthese": {
+    "reperes": [
+     "Direct : lo, la, li, le ; indirect : gli, le. Mi, ti, ci, vi servent aux deux.",
+     "Devant le verbe conjugué ; soudé à l’infinitif (berlo)."
+    ],
+    "lignes": [
+     {
+      "usage": "Complément direct",
+      "exemple": {
+       "it": "Non li vedo quasi mai.",
+       "fr": "Je ne les vois presque jamais."
+      }
+     },
+     {
+      "usage": "Complément indirect",
+      "exemple": {
+       "it": "Gli ho già spiegato.",
+       "fr": "Je lui ai déjà expliqué."
+      }
+     },
+     {
+      "usage": "Avec un infinitif",
+      "exemple": {
+       "it": "Mi piace berlo la mattina.",
+       "fr": "J’aime le boire le matin."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N25",
+    "N37",
+    "N76",
+    "N18",
+    "N36",
+    "N89",
+    "N43",
+    "N66",
+    "N51",
+    "N99"
+   ]
+  },
+  {
+   "id": "G20",
+   "ordre": 20,
+   "titre": "Les pronoms groupés : te lo, me lo, glielo…",
+   "famille": "Pronoms",
+   "niveau": "intermédiaire",
+   "objectif": "Combiner un pronom indirect et un pronom direct (ou ne) dans le bon ordre et sous la bonne forme.",
+   "explication": "Quand deux pronoms se suivent, le pronom indirect vient en premier et change de voyelle : mi, ti, ci, vi, si deviennent me, te, ce, ve, se devant lo, la, li, le ou ne. Gli et le (à lui, à elle, à vous) deviennent glie- et se soudent au second pronom : glielo, gliela, glieli, gliele, gliene. Le groupe se place devant le verbe conjugué, mais il se soude à la fin d’un infinitif, d’un gérondif ou d’un impératif : dirmelo, dicendoglielo, portacelo.",
+   "constructions": [
+    {
+     "it": "Te lo dico sempre.",
+     "fr": "Je te le dis toujours."
+    },
+    {
+     "it": "Glielo spiego di nuovo?",
+     "fr": "Je vous le réexplique ?"
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Indirect + direct.",
+     "formes": [
+      {
+       "it": "mi + lo → me lo",
+       "fr": "me le"
+      },
+      {
+       "it": "ti + lo → te lo",
+       "fr": "te le"
+      },
+      {
+       "it": "gli / le / Le + lo → glielo",
+       "fr": "le lui ; vous le (politesse)"
+      },
+      {
+       "it": "ci + lo → ce lo",
+       "fr": "nous le"
+      },
+      {
+       "it": "vi + lo → ve lo",
+       "fr": "vous le"
+      },
+      {
+       "it": "ti + ne → te ne",
+       "fr": "t’en"
+      }
+     ]
+    },
+    {
+     "texte": "Soudés au verbe.",
+     "formes": [
+      {
+       "it": "dire → dirmelo",
+       "fr": "me le dire (infinitif)"
+      },
+      {
+       "it": "dicendo → dicendoglielo",
+       "fr": "en le lui disant (gérondif)"
+      },
+      {
+       "it": "porta → portacelo",
+       "fr": "apporte-le-nous (impératif)"
+      },
+      {
+       "it": "da’ → dammela",
+       "fr": "donne-la-moi : consonne doublée après un impératif d’une syllabe"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "L’ordre est inverse du français : te lo dico, « je te le dis » ; mais glielo, « je le lui » (et non « lui le »).",
+    "Glielo ne distingue pas le genre de la personne : à lui, à elle ou à vous (politesse).",
+    "Après da’, di’, fa’, va’ et sta’, la consonne du pronom se double : dammi, dimmelo, fammelo.",
+    "À l’oral, avere est souvent précédé de ci : ce l’ho, « je l’ai ». Lo et la s’élident alors devant ho."
+   ],
+   "exemples": [
+    {
+     "source": "N57-S03",
+     "cible": {
+      "it": "Te lo dico sempre",
+      "fr": "Je te le dis toujours"
+     },
+     "commentaire": "Ti devient te devant lo.",
+     "it": "Te lo dico sempre, ma ogni volta tu aspetti l’ultimo momento per uscire...",
+     "fr": "Je te le dis toujours, mais chaque fois tu attends le dernier moment pour sortir..."
+    },
+    {
+     "source": "N57-S09",
+     "cible": {
+      "it": "Glielo spiego di nuovo?",
+      "fr": "Je vous le réexplique ?"
+     },
+     "commentaire": "Le (à vous) + lo → glielo.",
+     "it": "Glielo spiego di nuovo?",
+     "fr": "Je vous le réexplique ?"
+    },
+    {
+     "source": "N57-T05",
+     "cible": {
+      "it": "se vuole glielo spieghiamo noi",
+      "fr": "si vous voulez, nous vous l'expliquons"
+     },
+     "commentaire": "Même forme glielo au vouvoiement.",
+     "it": "Signora, se vuole glielo spieghiamo noi.",
+     "fr": "Madame, si vous voulez, nous vous l'expliquons."
+    },
+    {
+     "source": "N57-T01",
+     "cible": {
+      "it": "ce lo potresti spiegare tu?",
+      "fr": "tu pourrais nous l'expliquer ?"
+     },
+     "commentaire": "Ci devient ce ; le groupe est placé devant le verbe modal.",
+     "it": "Non abbiamo capito, ce lo potresti spiegare tu?",
+     "fr": "Nous n'avons pas compris, tu pourrais nous l'expliquer ?"
+    },
+    {
+     "source": "N58-S11",
+     "cible": {
+      "it": "non me lo posso permettere",
+      "fr": "je ne peux pas me le permettre"
+     },
+     "commentaire": "On pourrait aussi dire non posso permettermelo.",
+     "it": "Naturalmente mi piacerebbe moltissimo farlo, ma adesso non me lo posso permettere.",
+     "fr": "Bien sûr, j'adorerais le faire, mais en ce moment je ne peux pas me le permettre."
+    },
+    {
+     "source": "N58-S09",
+     "cible": {
+      "it": "continua a dirmelo da anni",
+      "fr": "vous me le répétez depuis des années"
+     },
+     "commentaire": "Groupe soudé à l’infinitif : dirmelo.",
+     "it": "Ero sicura che me l’avrebbe detto; continua a dirmelo da anni, ogni volta che vengo qui in officina.",
+     "fr": "J'étais sûre que vous me le diriez ; vous me le répétez depuis des années, chaque fois que je viens ici au garage."
+    },
+    {
+     "source": "N58-S12",
+     "cible": {
+      "it": "dicendoglielo ogni volta",
+      "fr": "en vous le disant à chaque fois"
+     },
+     "commentaire": "Groupe soudé au gérondif.",
+     "it": "Spero sempre di convincerla, dicendoglielo ogni volta ...",
+     "fr": "J'espère toujours vous convaincre en vous le disant à chaque fois..."
+    },
+    {
+     "source": "N58-T02",
+     "cible": {
+      "it": "Portacelo domattina.",
+      "fr": "Apporte-le-nous demain matin."
+     },
+     "commentaire": "Impératif : porta + ce + lo.",
+     "it": "Portacelo domattina.",
+     "fr": "Apporte-le-nous demain matin."
+    },
+    {
+     "source": "N59-S15",
+     "cible": {
+      "it": "Dammela",
+      "fr": "Donne-le-moi"
+     },
+     "commentaire": "Da’ + me + la : le m se double.",
+     "it": "Dammela, ce la riporto e te ne vado a prendere un’altra.",
+     "fr": "Donne-le-moi, je le rapporte et je vais t'en chercher un autre."
+    },
+    {
+     "source": "N59-S11",
+     "cible": {
+      "it": "te ne regalerò uno",
+      "fr": "je t'en offrirai un"
+     },
+     "commentaire": "Ti + ne → te ne.",
+     "it": "Certo che ti ci vedo! Anzi, alla prima occasione te ne regalerò uno...",
+     "fr": "Bien sûr que je t'y vois ! D'ailleurs, à la première occasion je t'en offrirai un..."
+    },
+    {
+     "source": "N39-S14",
+     "cible": {
+      "it": "Non ce l’ho con me",
+      "fr": "Je ne l'ai pas sur moi"
+     },
+     "commentaire": "Ce l’ho : avere précédé de ci, très courant à l’oral.",
+     "it": "Accidenti! Non ce l’ho con me e non lo so neanche a memoria...",
+     "fr": "Zut ! Je ne l'ai pas sur moi et je ne le connais même pas par cœur..."
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Vous vouvoyez quelqu’un. Comment dire « je vous l’explique » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Le lo spiego.",
+      "fr": "forme incorrecte"
+     },
+     {
+      "id": "choix-2",
+      "it": "Lo le spiego.",
+      "fr": "forme incorrecte"
+     },
+     {
+      "id": "choix-3",
+      "it": "Glielo spiego.",
+      "fr": "Je vous l’explique."
+     }
+    ],
+    "bonne_reponse": "choix-3",
+    "explication": "Le (à vous) suivi de lo se soude en glielo.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Vous vouvoyez quelqu’un. Comment dire « je vous l’explique » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Le lo spiego.",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-2",
+       "it": "Lo le spiego.",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-3",
+       "it": "Glielo spiego.",
+       "fr": "Je vous l’explique."
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Le (à vous) suivi de lo se soude en glielo.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « je te le dis » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Te lo dico.",
+       "fr": "Je te le dis."
+      },
+      {
+       "id": "choix-2",
+       "it": "Ti lo dico.",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-3",
+       "it": "Lo ti dico.",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Le pronom indirect vient en premier et ti devient te.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0735",
+     "mot": "dire",
+     "fr": "dire"
+    },
+    {
+     "id": "vocab-2379",
+     "mot": "spiegare",
+     "fr": "expliquer"
+    },
+    {
+     "id": "vocab-1733",
+     "mot": "permettere",
+     "fr": "permettre ; se permettre"
+    },
+    {
+     "id": "vocab-1821",
+     "mot": "portare",
+     "fr": "porter ; apporter, emmener ; emmener"
+    },
+    {
+     "id": "vocab-0676",
+     "mot": "dare",
+     "fr": "donner ; passer (un film)"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Personali, pronomi",
+     "url": "https://www.treccani.it/enciclopedia/pronomi-personali_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Vocabolario — Gli²",
+     "url": "https://www.treccani.it/vocabolario/gli2/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Clitici",
+     "url": "https://www.treccani.it/enciclopedia/clitici_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G19"
+   ],
+   "pour_aller_plus_loin": "Ne seul (« en ») et ci (« y ») sont présentés dans la fiche G21.",
+   "synthese": {
+    "reperes": [
+     "Indirect d’abord : me, te, ce, ve, se + lo, la, li, le, ne.",
+     "Gli, le, Le + lo → glielo (gliela, glieli, gliele, gliene)."
+    ],
+    "lignes": [
+     {
+      "usage": "Toi",
+      "exemple": {
+       "it": "Te lo dico sempre.",
+       "fr": "Je te le dis toujours."
+      }
+     },
+     {
+      "usage": "Lui, elle, vous (Lei)",
+      "exemple": {
+       "it": "Glielo spiego di nuovo?",
+       "fr": "Je vous le réexplique ?"
+      }
+     },
+     {
+      "usage": "Impératif",
+      "exemple": {
+       "it": "Portacelo domattina.",
+       "fr": "Apporte-le-nous demain matin."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N57",
+    "N58",
+    "N59",
+    "N39"
+   ]
+  },
+  {
+   "id": "G21",
+   "ordre": 21,
+   "titre": "Ci et ne : « y » et « en »",
+   "famille": "Pronoms",
+   "niveau": "intermédiaire",
+   "objectif": "Employer ci pour un lieu ou une chose à laquelle on pense, et ne pour une quantité ou un complément introduit par di.",
+   "explication": "Ci correspond souvent à « y » : il reprend un lieu (ci vado, j’y vais) ou un complément introduit par a (ci penso, j’y pense). Il entre aussi dans des expressions : ci vuole, ci vogliono (il faut, pour une durée ou une chose nécessaire). Ne correspond à « en » : il reprend une quantité (ne compra venti, il en achète vingt) ou un complément introduit par di (ne sei sicuro ?, tu en es sûr ?). Comme les autres pronoms, ci et ne se placent devant le verbe conjugué et se soudent à l’infinitif : andarci, parlarne.",
+   "constructions": [
+    {
+     "it": "Noi ci andiamo spesso.",
+     "fr": "Nous y allons souvent."
+    },
+    {
+     "it": "Ne compra venti.",
+     "fr": "Il en achète vingt."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Ci.",
+     "formes": [
+      {
+       "it": "ci vado",
+       "fr": "j’y vais (lieu)"
+      },
+      {
+       "it": "ci penso",
+       "fr": "j’y pense (pensare a)"
+      },
+      {
+       "it": "ci vuole un’ora, ci vogliono due ore",
+       "fr": "il faut une heure, deux heures"
+      },
+      {
+       "it": "andarci",
+       "fr": "y aller (soudé à l’infinitif)"
+      }
+     ]
+    },
+    {
+     "texte": "Ne.",
+     "formes": [
+      {
+       "it": "ne voglio una",
+       "fr": "j’en veux une (quantité)"
+      },
+      {
+       "it": "ne sei sicuro?",
+       "fr": "tu en es sûr ? (essere sicuro di)"
+      },
+      {
+       "it": "parlarne",
+       "fr": "en parler"
+      },
+      {
+       "it": "ce ne sono",
+       "fr": "il y en a"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Ci vuole s’accorde : ci vuole un’ora, mais ci vogliono cinquanta minuti.",
+    "Avec ne, on garde le nombre après le verbe : ne voglio una nuova, « j’en veux une neuve ».",
+    "Quanti ne abbiamo ? signifie « on est le combien ? » ; la réponse : ne abbiamo sedici.",
+    "Certains verbes intègrent ne de façon figée : intendersene, s’y connaître (me ne intendo, te ne intendi)."
+   ],
+   "exemples": [
+    {
+     "source": "N25-T01",
+     "cible": {
+      "it": "noi ci andiamo spesso",
+      "fr": "nous y allons souvent"
+     },
+     "commentaire": "Ci reprend Bologna.",
+     "it": "I nostri nonni vivono a Bologna da tre anni e noi ci andiamo spesso.",
+     "fr": "Nos grands-parents vivent à Bologne depuis trois ans, et nous y allons souvent."
+    },
+    {
+     "source": "N37-T02",
+     "cible": {
+      "it": "Anch’io voglio andarci",
+      "fr": "Moi aussi je veux y aller"
+     },
+     "commentaire": "Ci soudé à l’infinitif.",
+     "it": "Anch’io voglio andarci, ma ci vogliono tanti soldi.",
+     "fr": "Moi aussi je veux y aller, mais il faut beaucoup d'argent."
+    },
+    {
+     "source": "N63-S06",
+     "cible": {
+      "it": "Adesso che ci penso",
+      "fr": "Maintenant que j'y pense"
+     },
+     "commentaire": "Pensare a qualcosa → ci penso.",
+     "it": "Adesso che ci penso, io ho un abbonamento prioritario e i posti li trovo sempre...",
+     "fr": "Maintenant que j'y pense, moi j'ai un abonnement prioritaire et je trouve toujours des places..."
+    },
+    {
+     "source": "N42-S06",
+     "cible": {
+      "it": "Ci vogliono cinquanta minuti per andarci",
+      "fr": "Il faut cinquante minutes pour y aller"
+     },
+     "commentaire": "Ci vogliono, au pluriel ; puis ci de lieu dans andarci.",
+     "it": "Accidenti! Ci vogliono cinquanta minuti per andarci.",
+     "fr": "Zut ! Il faut cinquante minutes pour y aller."
+    },
+    {
+     "source": "N34-S06",
+     "cible": {
+      "it": "Ne compra venti",
+      "fr": "Il en achète vingt"
+     },
+     "commentaire": "Ne reprend les œufs ; le nombre reste après le verbe.",
+     "it": "\"Ne compra venti, da dividere in parti uguali.\"",
+     "fr": "« Il en achète vingt, à partager en parts égales. »"
+    },
+    {
+     "source": "N76-S02",
+     "cible": {
+      "it": "ne voglio una nuova fiammante",
+      "fr": "j'en veux une flambant neuve"
+     },
+     "commentaire": "Ne de quantité.",
+     "it": "Vorrei cambiare macchina, la mia è troppo vecchia e ne voglio una nuova fiammante!",
+     "fr": "Je voudrais changer de voiture, la mienne est trop vieille et j'en veux une flambant neuve !"
+    },
+    {
+     "source": "N22-S03",
+     "cible": {
+      "it": "Ne sei sicuro?",
+      "fr": "Tu en es sûr ?"
+     },
+     "commentaire": "Essere sicuro di qualcosa → ne.",
+     "it": "È il sedici marzo? Ne sei sicuro?",
+     "fr": "On est le seize mars ? Tu en es sûr ?"
+    },
+    {
+     "source": "N52-S04",
+     "cible": {
+      "it": "a chi vuoi parlarne?",
+      "fr": "à qui veux-tu en parler ?"
+     },
+     "commentaire": "Parlare di qualcosa → parlarne.",
+     "it": "Ma che dici? Se non ne parli a me, che sono tuo amico, a chi vuoi parlarne?",
+     "fr": "Qu’est-ce que tu racontes ? Si tu ne m’en parles pas à moi, ton ami, à qui veux-tu en parler ?"
+    },
+    {
+     "source": "N70-S09",
+     "cible": {
+      "it": "ce ne sono dappertutto",
+      "fr": "il y en a partout"
+     },
+     "commentaire": "Ci sono + ne → ce ne sono.",
+     "it": "Ovunque lei abiti, ci sarà una fermata vicina, ce ne sono dappertutto.",
+     "fr": "Où que vous habitiez, il y aura un arrêt à proximité, il y en a partout."
+    },
+    {
+     "source": "N22-S01",
+     "cible": {
+      "it": "Quanti ne abbiamo?",
+      "fr": "On est le combien ?"
+     },
+     "commentaire": "Expression figée pour demander la date.",
+     "it": "Che ora è? Che giorno è? Quanti ne abbiamo?",
+     "fr": "Quelle heure est-il ? Quel jour on est ? On est le combien ?"
+    },
+    {
+     "source": "N48-T04",
+     "cible": {
+      "it": "Tu te ne intendi",
+      "fr": "Toi, tu t'y connais"
+     },
+     "commentaire": "Intendersene : ne figé, traduit par « y ».",
+     "it": "Tu te ne intendi, io invece parlo da profano.",
+     "fr": "Toi, tu t'y connais ; moi, en revanche, je parle en profane."
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « j’en veux une neuve » (en parlant d’une voiture) ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Ne voglio una nuova.",
+      "fr": "J’en veux une neuve."
+     },
+     {
+      "id": "choix-2",
+      "it": "Ci voglio una nuova.",
+      "fr": "forme incorrecte"
+     },
+     {
+      "id": "choix-3",
+      "it": "La voglio una nuova.",
+      "fr": "forme incorrecte"
+     }
+    ],
+    "bonne_reponse": "choix-1",
+    "explication": "Une quantité prise dans un ensemble se reprend avec ne.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « j’en veux une neuve » (en parlant d’une voiture) ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Ne voglio una nuova.",
+       "fr": "J’en veux une neuve."
+      },
+      {
+       "id": "choix-2",
+       "it": "Ci voglio una nuova.",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-3",
+       "it": "La voglio una nuova.",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Une quantité prise dans un ensemble se reprend avec ne.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « il faut cinquante minutes » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Ci vuole cinquanta minuti.",
+       "fr": "accord incorrect : minuti est pluriel"
+      },
+      {
+       "id": "choix-2",
+       "it": "Ci vogliono cinquanta minuti.",
+       "fr": "Il faut cinquante minutes."
+      },
+      {
+       "id": "choix-3",
+       "it": "Ne vogliono cinquanta minuti.",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Ci vuole s’accorde avec ce qui est nécessaire : cinquanta minuti est pluriel, donc ci vogliono.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0457",
+     "mot": "ci",
+     "fr": "y ; nous ; (c'è / ci sono = il y a)"
+    },
+    {
+     "id": "vocab-1516",
+     "mot": "ne",
+     "fr": "en"
+    },
+    {
+     "id": "vocab-1714",
+     "mot": "pensare",
+     "fr": "penser"
+    },
+    {
+     "id": "vocab-0119",
+     "mot": "andare",
+     "fr": "aller ; partir (andare via) ; aller (convenir)"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Clitici",
+     "url": "https://www.treccani.it/enciclopedia/clitici_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Partitivo",
+     "url": "https://www.treccani.it/enciclopedia/partitivo_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Vocabolario — Ne²",
+     "url": "https://www.treccani.it/vocabolario/ne2/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G11",
+    "G19"
+   ],
+   "pour_aller_plus_loin": "Combinés à un autre pronom, ci et ne prennent la forme ce et se placent après lui : te ne, ce ne (fiche G20).",
+   "synthese": {
+    "reperes": [
+     "Ci : un lieu, ou un complément en a (ci penso). Ne : une quantité, ou un complément en di.",
+     "Ci vuole + singulier, ci vogliono + pluriel : il faut."
+    ],
+    "lignes": [
+     {
+      "usage": "Lieu",
+      "exemple": {
+       "it": "Noi ci andiamo spesso.",
+       "fr": "Nous y allons souvent."
+      }
+     },
+     {
+      "usage": "Quantité",
+      "exemple": {
+       "it": "Ne compra venti.",
+       "fr": "Il en achète vingt."
+      }
+     },
+     {
+      "usage": "Il faut",
+      "exemple": {
+       "it": "Ci vogliono cinquanta minuti.",
+       "fr": "Il faut cinquante minutes."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N25",
+    "N37",
+    "N63",
+    "N42",
+    "N34",
+    "N76",
+    "N22",
+    "N52",
+    "N70",
+    "N48"
+   ]
+  },
+  {
+   "id": "G22",
+   "ordre": 22,
+   "titre": "Le si impersonnel : si mangia, si può",
+   "famille": "Pronoms",
+   "niveau": "intermédiaire",
+   "objectif": "Exprimer une action générale, l’équivalent du français « on », avec si suivi du verbe à la 3e personne.",
+   "explication": "Pour dire « on » au sens général, l’italien emploie si suivi du verbe à la 3e personne : si lavora molto, « on travaille beaucoup ». Quand le verbe a un complément direct au pluriel, le verbe se met souvent au pluriel : si possono prenotare due camere. Avec un verbe pronominal, on ne peut pas dire « si si » : on emploie ci si (ci si veste, on s’habille). Si può et si deve, suivis d’un infinitif, expriment ce qui est possible ou nécessaire en général.",
+   "constructions": [
+    {
+     "it": "In Italia si mangia solo il primo.",
+     "fr": "En Italie, on ne mange que le premier plat."
+    },
+    {
+     "it": "Si possono prenotare due camere?",
+     "fr": "On peut réserver deux chambres ? Verbe au pluriel."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Les cas principaux.",
+     "formes": [
+      {
+       "it": "si lavora",
+       "fr": "on travaille (sans complément)"
+      },
+      {
+       "it": "si vede tutta la città",
+       "fr": "on voit toute la ville (complément singulier)"
+      },
+      {
+       "it": "si possono dividere venti uova",
+       "fr": "on peut partager vingt œufs (complément pluriel)"
+      },
+      {
+       "it": "ci si veste, ci si diverte",
+       "fr": "on s’habille, on s’amuse (verbe pronominal)"
+      },
+      {
+       "it": "si può, si deve + infinitif",
+       "fr": "on peut, il faut"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Si + verbe pronominal donne ci si, jamais « si si » : ci si diverte.",
+    "Si possono prenotare due camere : l’accord au pluriel est la forme recommandée.",
+    "Si à la 3e personne peut aussi être réfléchi : si chiama (il s’appelle). Le contexte permet de trancher.",
+    "Come si fa per… ? demande le moyen de faire quelque chose : come si fa per andare in viale Cavour ?"
+   ],
+   "exemples": [
+    {
+     "source": "N12-S04",
+     "cible": {
+      "it": "si lavora molto",
+      "fr": "on travaille beaucoup"
+     },
+     "commentaire": "Si + 3e personne du singulier.",
+     "it": "Abbastanza; si lavora molto.",
+     "fr": "Assez ; on travaille beaucoup."
+    },
+    {
+     "source": "N12-T02",
+     "cible": {
+      "it": "in Italia si mangia solo il primo",
+      "fr": "en Italie, on ne mange que le premier plat"
+     },
+     "commentaire": "Complément singulier : si mangia.",
+     "it": "Spesso in Italia si mangia solo il primo.",
+     "fr": "Souvent, en Italie, on ne mange que le premier plat."
+    },
+    {
+     "source": "N25-S08",
+     "cible": {
+      "it": "a casa si parla solo in russo",
+      "fr": "à la maison on ne parle que russe"
+     },
+     "commentaire": "Une habitude générale.",
+     "it": "Purtroppo a casa si parla solo in russo, perché mio padre dice che l’italiano è troppo difficile!",
+     "fr": "Malheureusement, à la maison on ne parle que russe, parce que mon père dit que l'italien est trop difficile !"
+    },
+    {
+     "source": "N28-S05",
+     "cible": {
+      "it": "dalle finestre si vede tutta la città",
+      "fr": "des fenêtres, on voit toute la ville"
+     },
+     "commentaire": "Si vede : on voit.",
+     "it": "È bellissimo, dalle finestre si vede tutta la città!",
+     "fr": "Il est magnifique : des fenêtres, on voit toute la ville !"
+    },
+    {
+     "source": "N34-S07",
+     "cible": {
+      "it": "non si possono dividere venti uova",
+      "fr": "on ne peut pas partager vingt œufs"
+     },
+     "commentaire": "Uova est pluriel : si possono.",
+     "it": "Maestra, non si possono dividere venti uova in tre parti uguali,",
+     "fr": "Maîtresse, on ne peut pas partager vingt œufs en trois parts égales :"
+    },
+    {
+     "source": "N34-T05",
+     "cible": {
+      "it": "Si possono prenotare due camere?",
+      "fr": "On peut réserver deux chambres ?"
+     },
+     "commentaire": "Même accord au pluriel.",
+     "it": "Si possono prenotare due camere?",
+     "fr": "On peut réserver deux chambres ?"
+    },
+    {
+     "source": "N35-S10",
+     "cible": {
+      "it": "si può venire sia a piedi che in macchina",
+      "fr": "on peut venir aussi bien à pied qu'en voiture"
+     },
+     "commentaire": "Si può + infinitif : c’est possible.",
+     "it": "A quest’ora si può venire sia a piedi che in macchina, non c’è molto traffico.",
+     "fr": "À cette heure-ci, on peut venir aussi bien à pied qu'en voiture, il n'y a pas beaucoup de circulation."
+    },
+    {
+     "source": "N31-T01",
+     "cible": {
+      "it": "Non ci si veste più così",
+      "fr": "on ne s'habille plus comme ça"
+     },
+     "commentaire": "Vestirsi, pronominal : ci si veste.",
+     "it": "Non ci si veste più così da cent’anni!",
+     "fr": "Ça fait cent ans qu'on ne s'habille plus comme ça !"
+    },
+    {
+     "source": "N45-S13",
+     "cible": {
+      "it": "In Romagna ci si diverte sempre!",
+      "fr": "En Romagne, on s'amuse toujours !"
+     },
+     "commentaire": "Divertirsi : ci si diverte.",
+     "it": "In Romagna ci si diverte sempre! Spiaggia, bagni, cene di pesce e tanta animazione!",
+     "fr": "En Romagne, on s'amuse toujours ! Plage, baignades, dîners de poisson et plein d'animations !"
+    },
+    {
+     "source": "N29-T01",
+     "cible": {
+      "it": "come si fa per andare in viale Cavour",
+      "fr": "comment aller boulevard Cavour"
+     },
+     "commentaire": "Come si fa per… : demander le chemin.",
+     "it": "Scusa, mi puoi dire come si fa per andare in viale Cavour?",
+     "fr": "Excuse-moi, tu peux me dire comment aller boulevard Cavour ?"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « On peut réserver deux chambres ? » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Si possono prenotare due camere?",
+      "fr": "On peut réserver deux chambres ?"
+     },
+     {
+      "id": "choix-2",
+      "it": "Si può prenotare due camere?",
+      "fr": "accord déconseillé : camere est pluriel"
+     },
+     {
+      "id": "choix-3",
+      "it": "Ci possono prenotare due camere?",
+      "fr": "Ils peuvent nous réserver deux chambres ?"
+     }
+    ],
+    "bonne_reponse": "choix-1",
+    "explication": "Le complément due camere est pluriel : le verbe se met au pluriel, si possono.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « On peut réserver deux chambres ? » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Si possono prenotare due camere?",
+       "fr": "On peut réserver deux chambres ?"
+      },
+      {
+       "id": "choix-2",
+       "it": "Si può prenotare due camere?",
+       "fr": "accord déconseillé : camere est pluriel"
+      },
+      {
+       "id": "choix-3",
+       "it": "Ci possono prenotare due camere?",
+       "fr": "Ils peuvent nous réserver deux chambres ?"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Le complément due camere est pluriel : le verbe se met au pluriel, si possono.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « En Romagne, on s’amuse toujours » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "In Romagna si si diverte sempre.",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-2",
+       "it": "In Romagna si diverte sempre.",
+       "fr": "En Romagne, il (ou elle) s’amuse toujours."
+      },
+      {
+       "id": "choix-3",
+       "it": "In Romagna ci si diverte sempre.",
+       "fr": "En Romagne, on s’amuse toujours."
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Divertirsi est pronominal : « on » se dit alors ci si.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-2290",
+     "mot": "si",
+     "fr": "se (réfléchi) ; on (impersonnel)"
+    },
+    {
+     "id": "vocab-1840",
+     "mot": "potere",
+     "fr": "pouvoir"
+    },
+    {
+     "id": "vocab-1353",
+     "mot": "mangiare",
+     "fr": "manger"
+    },
+    {
+     "id": "vocab-1666",
+     "mot": "parlare",
+     "fr": "parler"
+    },
+    {
+     "id": "vocab-2667",
+     "mot": "vestire",
+     "fr": "habiller ; s'habiller (vestirsi)"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Impersonali, verbi",
+     "url": "https://www.treccani.it/enciclopedia/verbi-impersonali_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Impersonali, verbi",
+     "url": "https://www.treccani.it/enciclopedia/verbi-impersonali_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G15"
+   ],
+   "pour_aller_plus_loin": "Au passé composé, le si impersonnel prend essere (ci si è lavati) : voir la fiche G25.",
+   "synthese": {
+    "reperes": [
+     "Si + 3e personne : « on ».",
+     "Complément pluriel : verbe au pluriel ; verbe pronominal : ci si."
+    ],
+    "lignes": [
+     {
+      "usage": "Habitude générale",
+      "exemple": {
+       "it": "Si lavora molto.",
+       "fr": "On travaille beaucoup."
+      }
+     },
+     {
+      "usage": "Complément pluriel",
+      "exemple": {
+       "it": "Si possono prenotare due camere?",
+       "fr": "On peut réserver deux chambres ?"
+      }
+     },
+     {
+      "usage": "Verbe pronominal",
+      "exemple": {
+       "it": "Ci si diverte sempre.",
+       "fr": "On s’amuse toujours."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N12",
+    "N25",
+    "N28",
+    "N34",
+    "N35",
+    "N31",
+    "N45",
+    "N29"
+   ]
+  },
+  {
+   "id": "G23",
+   "ordre": 23,
+   "titre": "Les relatifs : che, cui, il quale",
+   "famille": "Pronoms",
+   "niveau": "intermédiaire",
+   "objectif": "Relier deux phrases avec che, ou avec cui après une préposition.",
+   "explication": "Che est le relatif le plus courant : il correspond à « qui » et à « que » et ne change jamais de forme. Après une préposition, on emploie cui : con cui (avec qui), in cui (où, dans lequel), per cui (pour lequel), a cui (auquel), di cui (dont). Quello che et ciò che signifient « ce que » ou « ce qui ». Il quale, la quale, i quali, le quali s’accordent et peuvent remplacer cui ; ils sont plus soutenus.",
+   "constructions": [
+    {
+     "it": "il ragazzo che abbiamo visto",
+     "fr": "le garçon que nous avons vu"
+    },
+    {
+     "it": "il collega con cui lavoro",
+     "fr": "le collègue avec qui je travaille"
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Che, sans préposition.",
+     "formes": [
+      {
+       "it": "le scarpe che sono in vetrina",
+       "fr": "qui (sujet)"
+      },
+      {
+       "it": "il lavoro che ho qui",
+       "fr": "que (complément direct)"
+      },
+      {
+       "it": "quello che mi serve",
+       "fr": "ce qui, ce que"
+      }
+     ]
+    },
+    {
+     "texte": "Cui, après une préposition.",
+     "formes": [
+      {
+       "it": "con cui",
+       "fr": "avec qui, avec lequel"
+      },
+      {
+       "it": "in cui",
+       "fr": "où, dans lequel"
+      },
+      {
+       "it": "per cui",
+       "fr": "pour lequel"
+      },
+      {
+       "it": "a cui",
+       "fr": "à qui, auquel"
+      },
+      {
+       "it": "di cui",
+       "fr": "dont"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Che ne suit jamais une préposition : con cui, et non « con che ».",
+    "« Dont » se dit di cui : una pianta di cui non ci si deve occupare troppo.",
+    "« Où », après un nom de lieu ou de temps, se dit souvent in cui : la città in cui abitavamo, i mesi in cui…",
+    "Chi, sans antécédent, signifie « celui qui » ou « qui ? » ; ce n’est pas un relatif ordinaire."
+   ],
+   "exemples": [
+    {
+     "source": "N9-S01",
+     "cible": {
+      "it": "le scarpe nere che sono in vetrina",
+      "fr": "les chaussures noires qui sont en vitrine"
+     },
+     "commentaire": "Che sujet : « qui ».",
+     "it": "Vorrei provare le scarpe nere che sono in vetrina.",
+     "fr": "Je voudrais essayer les chaussures noires qui sont en vitrine."
+    },
+    {
+     "source": "N32-T04",
+     "cible": {
+      "it": "Il ragazzo che abbiamo visto stamattina",
+      "fr": "Le garçon que nous avons vu ce matin"
+     },
+     "commentaire": "Che complément direct : « que ».",
+     "it": "Il ragazzo che abbiamo visto stamattina è uno studente del terzo anno.",
+     "fr": "Le garçon que nous avons vu ce matin est un étudiant de troisième année."
+    },
+    {
+     "source": "N26-S12",
+     "cible": {
+      "it": "il lavoro che ho qui",
+      "fr": "le travail que j'ai ici"
+     },
+     "commentaire": "Che complément direct.",
+     "it": "Magari! Con questa crisi non posso lasciare il lavoro che ho qui.",
+     "fr": "Si seulement ! Avec cette crise, je ne peux pas quitter le travail que j'ai ici."
+    },
+    {
+     "source": "N53-S07",
+     "cible": {
+      "it": "proprio quello che mi serve",
+      "fr": "c'est exactement ce qu'il me faut"
+     },
+     "commentaire": "Quello che : « ce que, ce qui ».",
+     "it": "Ecco, proprio quello che mi serve!",
+     "fr": "Voilà, c'est exactement ce qu'il me faut !"
+    },
+    {
+     "source": "N52-T05",
+     "cible": {
+      "it": "Il collega con cui lavoro da anni",
+      "fr": "Le collègue avec qui je travaille depuis des années"
+     },
+     "commentaire": "Préposition + cui.",
+     "it": "Il collega con cui lavoro da anni ha un caratteraccio.",
+     "fr": "Le collègue avec qui je travaille depuis des années a un sale caractère."
+    },
+    {
+     "source": "N52-T02",
+     "cible": {
+      "it": "La cittadina in cui abitavamo",
+      "fr": "La petite ville où nous habitions"
+     },
+     "commentaire": "In cui : « où ».",
+     "it": "La cittadina in cui abitavamo si trovava in riva al mare.",
+     "fr": "La petite ville où nous habitions se trouvait au bord de la mer."
+    },
+    {
+     "source": "N55-T04",
+     "cible": {
+      "it": "una pianta di cui non ci si deve occupare troppo",
+      "fr": "une plante dont on n'a pas besoin de trop s'occuper"
+     },
+     "commentaire": "Di cui : « dont ».",
+     "it": "È una pianta di cui non ci si deve occupare troppo, basta innaffiarla ogni sera.",
+     "fr": "C'est une plante dont on n'a pas besoin de trop s'occuper, il suffit de l'arroser chaque soir."
+    },
+    {
+     "source": "N81-T04",
+     "cible": {
+      "it": "una ricorrenza a cui sono molto più sensibile",
+      "fr": "une fête à laquelle je suis bien plus sensible"
+     },
+     "commentaire": "A cui : « à laquelle ».",
+     "it": "Natale è una ricorrenza a cui sono molto più sensibile.",
+     "fr": "Noël est une fête à laquelle je suis bien plus sensible."
+    },
+    {
+     "source": "N89-S04",
+     "cible": {
+      "it": "motivo per cui l’ho fatta chiamare",
+      "fr": "raison pour laquelle je vous ai fait appeler"
+     },
+     "commentaire": "Per cui : « pour laquelle ».",
+     "it": "Veniamo al motivo per cui l’ho fatta chiamare, Annachiara.",
+     "fr": "Venons-en à la raison pour laquelle je vous ai fait appeler, Annachiara."
+    },
+    {
+     "source": "N96-S04",
+     "cible": {
+      "it": "tra i quali il più importante",
+      "fr": "dont le plus important"
+     },
+     "commentaire": "Il quale s’accorde : i quali, registre soutenu.",
+     "it": "Questi ultimi vi realizzarono grandi lavori, tra i quali il più importante fu la Via Francigena, la strada che collegava Roma alla Francia e che passava per Siena.",
+     "fr": "Ces derniers y réalisèrent de grands travaux, dont le plus important fut la Via Francigena, la route qui reliait Rome à la France et passait par Sienne."
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « le collègue avec qui je travaille » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "il collega con che lavoro",
+      "fr": "forme incorrecte"
+     },
+     {
+      "id": "choix-2",
+      "it": "il collega con chi lavoro",
+      "fr": "forme incorrecte : chi n’a pas d’antécédent"
+     },
+     {
+      "id": "choix-3",
+      "it": "il collega con cui lavoro",
+      "fr": "le collègue avec qui je travaille"
+     }
+    ],
+    "bonne_reponse": "choix-3",
+    "explication": "Après une préposition, le relatif est cui.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « le collègue avec qui je travaille » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "il collega con che lavoro",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-2",
+       "it": "il collega con chi lavoro",
+       "fr": "forme incorrecte : chi n’a pas d’antécédent"
+      },
+      {
+       "id": "choix-3",
+       "it": "il collega con cui lavoro",
+       "fr": "le collègue avec qui je travaille"
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Après une préposition, le relatif est cui.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « le garçon que nous avons vu » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "il ragazzo che abbiamo visto",
+       "fr": "le garçon que nous avons vu"
+      },
+      {
+       "id": "choix-2",
+       "it": "il ragazzo cui abbiamo visto",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-3",
+       "it": "il ragazzo di cui abbiamo visto",
+       "fr": "forme incorrecte dans ce sens"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Sans préposition, le relatif est che, qu’il soit sujet ou complément direct.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0437",
+     "mot": "che",
+     "fr": "que (conjonction) ; qui, que (relatif) ; que, quoi (interrogatif) ; quel, quelle (exclamatif) ; que (comparatif)"
+    },
+    {
+     "id": "vocab-0659",
+     "mot": "cui",
+     "fr": "dont, lequel (relatif après préposition)"
+    },
+    {
+     "id": "vocab-1945",
+     "mot": "quale",
+     "fr": "quel ; lequel"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Relativi, pronomi",
+     "url": "https://www.treccani.it/enciclopedia/pronomi-relativi_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Relativi, pronomi",
+     "url": "https://www.treccani.it/enciclopedia/pronomi-relativi_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G10"
+   ],
+   "pour_aller_plus_loin": "Une relative peut se mettre au subjonctif quand elle décrit ce que l’on souhaite : ne vorrei una che sia confortevole (fiches du subjonctif).",
+   "synthese": {
+    "reperes": [
+     "Che : qui, que ; invariable, jamais après une préposition.",
+     "Préposition + cui : con cui, in cui, di cui…"
+    ],
+    "lignes": [
+     {
+      "usage": "Sujet ou complément direct",
+      "exemple": {
+       "it": "il ragazzo che abbiamo visto",
+       "fr": "le garçon que nous avons vu"
+      }
+     },
+     {
+      "usage": "Après une préposition",
+      "exemple": {
+       "it": "il collega con cui lavoro",
+       "fr": "le collègue avec qui je travaille"
+      }
+     },
+     {
+      "usage": "Dont",
+      "exemple": {
+       "it": "una pianta di cui non ci si deve occupare",
+       "fr": "une plante dont on n’a pas à s’occuper"
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N9",
+    "N32",
+    "N26",
+    "N53",
+    "N52",
+    "N55",
+    "N81",
+    "N89",
+    "N96"
+   ]
+  },
+  {
+   "id": "G24",
+   "ordre": 24,
+   "titre": "Le passé composé avec avere",
+   "famille": "Le passé",
+   "niveau": "débutant",
+   "objectif": "Raconter une action passée et terminée avec avere et le participe passé.",
+   "explication": "Le passato prossimo se forme, comme le passé composé, avec un auxiliaire au présent suivi du participe passé. La plupart des verbes qui ont un complément direct prennent avere : ho mangiato, abbiamo prenotato. Le participe régulier se termine en -ato (-are), -uto (-ere) ou -ito (-ire), mais beaucoup de verbes courants ont un participe irrégulier : fatto, detto, scritto, visto, preso. Avec avere, le participe ne s’accorde pas avec le sujet ; il s’accorde seulement avec un pronom direct placé devant (lo, la, li, le).",
+   "constructions": [
+    {
+     "it": "Ho fatto la spesa.",
+     "fr": "J’ai fait les courses."
+    },
+    {
+     "it": "Li abbiamo comprati nuovi.",
+     "fr": "Nous les avons achetés neufs. Accord avec li."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Participes réguliers.",
+     "formes": [
+      {
+       "it": "prenotare → prenotato",
+       "fr": "-are → -ato"
+      },
+      {
+       "it": "avere → avuto",
+       "fr": "-ere → -uto"
+      },
+      {
+       "it": "capire → capito",
+       "fr": "-ire → -ito"
+      }
+     ]
+    },
+    {
+     "texte": "Participes irréguliers fréquents.",
+     "formes": [
+      {
+       "it": "fare → fatto",
+       "fr": "faire"
+      },
+      {
+       "it": "dire → detto",
+       "fr": "dire"
+      },
+      {
+       "it": "scrivere → scritto",
+       "fr": "écrire"
+      },
+      {
+       "it": "vedere → visto",
+       "fr": "voir"
+      },
+      {
+       "it": "prendere → preso",
+       "fr": "prendre"
+      },
+      {
+       "it": "decidere → deciso",
+       "fr": "décider"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "« Il y a une heure » se dit un’ora fa : fa se place après la durée.",
+    "Già, ancora, mai se placent souvent entre l’auxiliaire et le participe : hai già fatto, non abbiamo ancora deciso.",
+    "Avec lo, la, li, le placés devant, l’accord est obligatoire : li abbiamo comprati, l’hanno ripresa.",
+    "Certains verbes qui prennent avoir en français prennent essere en italien (piacere, essere stato) : voir la fiche G25."
+   ],
+   "exemples": [
+    {
+     "source": "N24-S02",
+     "cible": {
+      "it": "hai già fatto la merenda un’ora fa",
+      "fr": "tu as déjà goûté il y a une heure"
+     },
+     "commentaire": "Fatto, participe irrégulier ; un’ora fa : « il y a une heure ».",
+     "it": "Ma hai già fatto la merenda un’ora fa!",
+     "fr": "Mais tu as déjà goûté il y a une heure !"
+    },
+    {
+     "source": "N29-S13",
+     "cible": {
+      "it": "ho capito benissimo",
+      "fr": "j'ai très bien compris"
+     },
+     "commentaire": "Capire → capito.",
+     "it": "Sì, grazie, ho capito benissimo!",
+     "fr": "Oui, merci, j'ai très bien compris !"
+    },
+    {
+     "source": "N30-T01",
+     "cible": {
+      "it": "Abbiamo prenotato un tavolo",
+      "fr": "Nous avons réservé une table"
+     },
+     "commentaire": "Prenotare → prenotato.",
+     "it": "Abbiamo prenotato un tavolo per stasera in questa trattoria.",
+     "fr": "Nous avons réservé une table pour ce soir dans cette trattoria."
+    },
+    {
+     "source": "N32-S14",
+     "cible": {
+      "it": "ho fatto la spesa, e dopo i compiti ho preparato il pranzo e la cena",
+      "fr": "j'ai fait les courses, et après les devoirs j'ai préparé le déjeuner et le dîner"
+     },
+     "commentaire": "Une suite d’actions terminées.",
+     "it": "ho fatto la spesa, e dopo i compiti ho preparato il pranzo e la cena.",
+     "fr": "j'ai fait les courses, et après les devoirs j'ai préparé le déjeuner et le dîner."
+    },
+    {
+     "source": "N34-S04",
+     "cible": {
+      "it": "io ho mangiato un uovo sodo stamattina",
+      "fr": "moi j'ai mangé un œuf dur ce matin"
+     },
+     "commentaire": "Mangiare → mangiato.",
+     "it": "Maestra, io ho mangiato un uovo sodo stamattina!",
+     "fr": "Maîtresse, moi j'ai mangé un œuf dur ce matin !"
+    },
+    {
+     "source": "N34-S02",
+     "cible": {
+      "it": "quello che ho scritto alla lavagna",
+      "fr": "ce que j'ai écrit au tableau"
+     },
+     "commentaire": "Scrivere → scritto.",
+     "it": "Prendete il quaderno e la penna e copiate quello che ho scritto alla lavagna:",
+     "fr": "Prenez votre cahier et votre stylo et recopiez ce que j'ai écrit au tableau :"
+    },
+    {
+     "source": "N44-S04",
+     "cible": {
+      "it": "Il mio medico mi ha detto",
+      "fr": "Mon médecin m'a dit"
+     },
+     "commentaire": "Dire → detto.",
+     "it": "Il mio medico mi ha detto che devo dimagrire almeno cinque chili...",
+     "fr": "Mon médecin m'a dit que je dois perdre au moins cinq kilos..."
+    },
+    {
+     "source": "N45-S02",
+     "cible": {
+      "it": "Non abbiamo ancora deciso",
+      "fr": "Nous n'avons pas encore décidé"
+     },
+     "commentaire": "Ancora entre l’auxiliaire et le participe.",
+     "it": "Non abbiamo ancora deciso perché non sappiamo in che periodo Pietro avrà le ferie.",
+     "fr": "Nous n'avons pas encore décidé parce que nous ne savons pas à quelle période Pietro aura ses congés."
+    },
+    {
+     "source": "N32-S07",
+     "cible": {
+      "it": "ho dovuto insistere per un quarto d’ora",
+      "fr": "j'ai dû insister un quart d'heure"
+     },
+     "commentaire": "Verbe modal + infinitif.",
+     "it": "Naturalmente ho dovuto insistere per un quarto d’ora per svegliare il piccolo, che si è alzato in ritardo.",
+     "fr": "Bien sûr, j'ai dû insister un quart d'heure pour réveiller le petit, qui s'est levé en retard."
+    },
+    {
+     "source": "N62-S17",
+     "cible": {
+      "it": "Il divano e il materasso li abbiamo comprati nuovi",
+      "fr": "Le canapé et le matelas, nous les avons achetés neufs"
+     },
+     "commentaire": "Li placé devant : comprati s’accorde.",
+     "it": "Il divano e il materasso li abbiamo comprati nuovi anche noi.",
+     "fr": "Le canapé et le matelas, nous les avons achetés neufs nous aussi."
+    },
+    {
+     "source": "N44-S12",
+     "cible": {
+      "it": "l’hanno ripresa",
+      "fr": "l'ont reprise"
+     },
+     "commentaire": "L’ = la (l’attività) : ripresa au féminin.",
+     "it": "Non si preoccupi: molti nostri clienti che avevano abbandonato ogni attività fisica qui da noi l’hanno ripresa.",
+     "fr": "Ne vous inquiétez pas : beaucoup de nos clients qui avaient abandonné toute activité physique l'ont reprise chez nous."
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « J’ai fait les courses » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Ho facciuto la spesa.",
+      "fr": "forme incorrecte"
+     },
+     {
+      "id": "choix-2",
+      "it": "Sono fatto la spesa.",
+      "fr": "forme incorrecte"
+     },
+     {
+      "id": "choix-3",
+      "it": "Ho fatto la spesa.",
+      "fr": "J’ai fait les courses."
+     }
+    ],
+    "bonne_reponse": "choix-3",
+    "explication": "Fare prend avere et son participe est irrégulier : fatto.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « J’ai fait les courses » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Ho facciuto la spesa.",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-2",
+       "it": "Sono fatto la spesa.",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-3",
+       "it": "Ho fatto la spesa.",
+       "fr": "J’ai fait les courses."
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Fare prend avere et son participe est irrégulier : fatto.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Le canapé et le matelas… « nous les avons achetés neufs ».",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Li abbiamo comprato nuovi.",
+       "fr": "accord manquant"
+      },
+      {
+       "id": "choix-2",
+       "it": "Li abbiamo comprati nuovi.",
+       "fr": "Nous les avons achetés neufs."
+      },
+      {
+       "id": "choix-3",
+       "it": "Gli abbiamo comprati nuovi.",
+       "fr": "forme incorrecte : gli est indirect"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Avec un pronom direct placé devant, le participe s’accorde : li… comprati.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0239",
+     "mot": "avere",
+     "fr": "avoir"
+    },
+    {
+     "id": "vocab-0888",
+     "mot": "fare",
+     "fr": "faire"
+    },
+    {
+     "id": "vocab-0735",
+     "mot": "dire",
+     "fr": "dire"
+    },
+    {
+     "id": "vocab-2226",
+     "mot": "scrivere",
+     "fr": "écrire"
+    },
+    {
+     "id": "vocab-1855",
+     "mot": "prenotare",
+     "fr": "réserver"
+    },
+    {
+     "id": "vocab-0683",
+     "mot": "decidere",
+     "fr": "décider"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Passato prossimo",
+     "url": "https://www.treccani.it/enciclopedia/passato-prossimo_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Passato prossimo, indicativo",
+     "url": "https://www.treccani.it/enciclopedia/indicativo-passato-prossimo_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Participio",
+     "url": "https://www.treccani.it/enciclopedia/participio_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G12",
+    "G19"
+   ],
+   "pour_aller_plus_loin": "Les verbes de mouvement, d’état et les pronominaux prennent essere : voir la fiche G25.",
+   "synthese": {
+    "reperes": [
+     "Avere au présent + participe : ho mangiato.",
+     "Pas d’accord avec le sujet ; accord avec lo, la, li, le placés devant."
+    ],
+    "lignes": [
+     {
+      "usage": "Participe régulier",
+      "exemple": {
+       "it": "Abbiamo prenotato un tavolo.",
+       "fr": "Nous avons réservé une table."
+      }
+     },
+     {
+      "usage": "Participe irrégulier",
+      "exemple": {
+       "it": "Ho fatto la spesa.",
+       "fr": "J’ai fait les courses."
+      }
+     },
+     {
+      "usage": "Pronom placé devant",
+      "exemple": {
+       "it": "Li abbiamo comprati nuovi.",
+       "fr": "Nous les avons achetés neufs."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N24",
+    "N29",
+    "N30",
+    "N32",
+    "N34",
+    "N44",
+    "N45",
+    "N62"
+   ]
+  },
+  {
+   "id": "G25",
+   "ordre": 25,
+   "titre": "Le passé composé avec essere et l’accord",
+   "famille": "Le passé",
+   "niveau": "débutant",
+   "objectif": "Choisir essere pour les verbes de mouvement, d’état et les pronominaux, et accorder le participe avec le sujet.",
+   "explication": "Comme en français, essere s’emploie avec beaucoup de verbes de mouvement et de changement d’état (andare, uscire, salire, arrivare) et avec tous les verbes pronominaux. Le participe s’accorde alors avec le sujet : è uscita, siamo usciti, si sono vestite. L’italien prend essere dans plus de cas que le français : essere lui-même (sono stato, « j’ai été »), stare, piacere, sembrare, costare, et des pronominaux comme dimenticarsi (mi sono dimenticata, « j’ai oublié »).",
+   "constructions": [
+    {
+     "it": "È uscito di corsa.",
+     "fr": "Il est sorti en courant."
+    },
+    {
+     "it": "Mi sono svegliata alle sei.",
+     "fr": "Je me suis réveillée à six heures. Accord au féminin."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Essere au présent + participe accordé.",
+     "formes": [
+      {
+       "it": "sono uscito / uscita",
+       "fr": "je suis sorti / sortie"
+      },
+      {
+       "it": "è uscito / uscita",
+       "fr": "il est sorti / elle est sortie"
+      },
+      {
+       "it": "siamo usciti / uscite",
+       "fr": "nous sommes sortis / sorties"
+      },
+      {
+       "it": "sono usciti / uscite",
+       "fr": "ils sont sortis / elles sont sorties"
+      }
+     ]
+    },
+    {
+     "texte": "Essere en italien, avoir en français.",
+     "formes": [
+      {
+       "it": "sono stato",
+       "fr": "j’ai été ; je suis allé"
+      },
+      {
+       "it": "mi è piaciuta",
+       "fr": "ça m’a plu"
+      },
+      {
+       "it": "non c’è stato nessun problema",
+       "fr": "il n’y a eu aucun problème"
+      },
+      {
+       "it": "mi sono dimenticata",
+       "fr": "j’ai oublié"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Essere stato traduit aussi bien « avoir été » que « être allé » : ci sono stato due anni fa, « j’y suis allé il y a deux ans ».",
+    "Piacere prend essere et s’accorde avec ce qui plaît : l’Australia mi è piaciuta.",
+    "Avec un pronominal, le participe s’accorde avec le sujet, même suivi d’un complément : ci siamo lavati i denti (en français : nous nous sommes brossé les dents).",
+    "C’è stato, ci sono stati : « il y a eu » s’accorde aussi."
+   ],
+   "exemples": [
+    {
+     "source": "N32-S05",
+     "cible": {
+      "it": "Mi sono svegliata come al solito alle sei",
+      "fr": "Je me suis réveillée comme d'habitude à six heures"
+     },
+     "commentaire": "Pronominal : essere ; la narratrice est une femme, svegliata.",
+     "it": "Mi sono svegliata come al solito alle sei, mi sono lavata alla svelta e pettinata in fretta,",
+     "fr": "Je me suis réveillée comme d'habitude à six heures, je me suis lavée en vitesse et coiffée à la hâte,"
+    },
+    {
+     "source": "N32-S10",
+     "cible": {
+      "it": "siamo usciti di corsa",
+      "fr": "nous sommes sortis en courant"
+     },
+     "commentaire": "Uscire : essere, accord au pluriel.",
+     "it": "e alle sette e un quarto siamo usciti di corsa, il tutto in mezzo alle grida, ai litigi e alle lamentele dei figli.",
+     "fr": "et à sept heures et quart nous sommes sortis en courant, le tout au milieu des cris, des disputes et des plaintes des enfants."
+    },
+    {
+     "source": "N32-T03",
+     "cible": {
+      "it": "si è fatto un panino ed è uscito di corsa",
+      "fr": "s'est fait un sandwich et il est sorti en courant"
+     },
+     "commentaire": "Deux verbes avec essere.",
+     "it": "Mio fratello si è fatto un panino ed è uscito di corsa.",
+     "fr": "Mon frère s'est fait un sandwich et il est sorti en courant."
+    },
+    {
+     "source": "N32-T02",
+     "cible": {
+      "it": "Si sono vestite in fretta",
+      "fr": "Elles se sont habillées à la hâte"
+     },
+     "commentaire": "Féminin pluriel : vestite.",
+     "it": "Si sono vestite in fretta e in qualche maniera.",
+     "fr": "Elles se sont habillées à la hâte et tant bien que mal."
+    },
+    {
+     "source": "N37-S05",
+     "cible": {
+      "it": "È salita a Verona?",
+      "fr": "Vous êtes montée à Vérone ?"
+     },
+     "commentaire": "Avec Lei, l’accord suit le sexe de la personne : salita.",
+     "it": "È salita a Verona? Io ci sono vissuta per tanti anni, ora sto a Mantova.",
+     "fr": "Vous êtes montée à Vérone ? J'y ai vécu de nombreuses années, maintenant j'habite à Mantoue."
+    },
+    {
+     "source": "N32-T01",
+     "cible": {
+      "it": "non siamo andati a prendere Carlo",
+      "fr": "nous ne sommes pas allés chercher Carlo"
+     },
+     "commentaire": "Andare : essere.",
+     "it": "Purtroppo ci siamo svegliati tardi, ci siamo sbrigati ma non siamo andati a prendere Carlo.",
+     "fr": "Malheureusement, nous nous sommes réveillés tard, nous nous sommes dépêchés mais nous ne sommes pas allés chercher Carlo."
+    },
+    {
+     "source": "N33-T04",
+     "cible": {
+      "it": "Sono stato in casa per due giorni",
+      "fr": "Je suis resté à la maison deux jours"
+     },
+     "commentaire": "Essere stato in casa : « rester à la maison ».",
+     "it": "Sono stato in casa per due giorni perché ho avuto un brutto raffreddore.",
+     "fr": "Je suis resté à la maison deux jours parce que j'ai eu un gros rhume."
+    },
+    {
+     "source": "N37-S12",
+     "cible": {
+      "it": "ci sono stato due anni fa per lavoro; mi è piaciuta moltissimo",
+      "fr": "j'y suis allé il y a deux ans pour le travail ; ça m'a énormément plu"
+     },
+     "commentaire": "Sono stato : « je suis allé » ; piaciuta s’accorde avec l’Australia.",
+     "it": "In Australia, ci sono stato due anni fa per lavoro; mi è piaciuta moltissimo.",
+     "fr": "L'Australie, j'y suis allé il y a deux ans pour le travail ; ça m'a énormément plu."
+    },
+    {
+     "source": "N32-S03",
+     "cible": {
+      "it": "non c’è stato nessun problema",
+      "fr": "il n'y a eu aucun problème"
+     },
+     "commentaire": "Il y a eu : c’è stato.",
+     "it": "Magari! Al lavoro non c’è stato nessun problema!",
+     "fr": "Si seulement ! Au travail, il n'y a eu aucun problème !"
+    },
+    {
+     "source": "N38-S02",
+     "cible": {
+      "it": "mi sono dimenticata di chiederlo",
+      "fr": "j'ai oublié de le demander"
+     },
+     "commentaire": "Dimenticarsi : essere, alors que le français dit « j’ai oublié ».",
+     "it": "Purtroppo il tabellone delle partenze è guasto, e mi sono dimenticata di chiederlo in biglietteria.",
+     "fr": "Malheureusement, le tableau des départs est en panne, et j'ai oublié de le demander au guichet."
+    },
+    {
+     "source": "N32-S09",
+     "cible": {
+      "it": "ci siamo lavati i denti",
+      "fr": "nous nous sommes brossé les dents"
+     },
+     "commentaire": "Accord avec le sujet en italien, pas en français.",
+     "it": "Ci siamo vestiti, ci siamo lavati i denti, io mi sono messa il rossetto in qualche maniera",
+     "fr": "Nous nous sommes habillés, nous nous sommes brossé les dents, je me suis mis du rouge à lèvres tant bien que mal,"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « Elle est sortie » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "È uscita.",
+      "fr": "Elle est sortie."
+     },
+     {
+      "id": "choix-2",
+      "it": "È uscito.",
+      "fr": "Il est sorti."
+     },
+     {
+      "id": "choix-3",
+      "it": "Ha uscita.",
+      "fr": "forme incorrecte"
+     }
+    ],
+    "bonne_reponse": "choix-1",
+    "explication": "Uscire prend essere et le participe s’accorde avec le sujet féminin.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Elle est sortie » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "È uscita.",
+       "fr": "Elle est sortie."
+      },
+      {
+       "id": "choix-2",
+       "it": "È uscito.",
+       "fr": "Il est sorti."
+      },
+      {
+       "id": "choix-3",
+       "it": "Ha uscita.",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Uscire prend essere et le participe s’accorde avec le sujet féminin.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "En parlant de l’Australie : « ça m’a énormément plu ».",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Mi ha piaciuto moltissimo.",
+       "fr": "forme incorrecte : piacere prend essere"
+      },
+      {
+       "id": "choix-2",
+       "it": "Mi è piaciuto moltissimo.",
+       "fr": "accord manquant : Australia est féminin"
+      },
+      {
+       "id": "choix-3",
+       "it": "Mi è piaciuta moltissimo.",
+       "fr": "Ça m’a énormément plu."
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Piacere prend essere et s’accorde avec ce qui plaît : l’Australia, féminin.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0851",
+     "mot": "essere",
+     "fr": "être ; (passif, auxiliaire)"
+    },
+    {
+     "id": "vocab-2616",
+     "mot": "uscire",
+     "fr": "sortir"
+    },
+    {
+     "id": "vocab-0119",
+     "mot": "andare",
+     "fr": "aller ; partir (andare via) ; aller (convenir)"
+    },
+    {
+     "id": "vocab-2455",
+     "mot": "svegliare",
+     "fr": "réveiller ; se réveiller (svegliarsi)"
+    },
+    {
+     "id": "vocab-0731",
+     "mot": "dimenticare",
+     "fr": "oublier"
+    },
+    {
+     "id": "vocab-1758",
+     "mot": "piacere",
+     "fr": "plaire"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Ausiliari, verbi",
+     "url": "https://www.treccani.it/enciclopedia/verbi-ausiliari_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Participio",
+     "url": "https://www.treccani.it/enciclopedia/participio_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G15",
+    "G24"
+   ],
+   "pour_aller_plus_loin": "Le plus-que-parfait se forme de la même façon, avec l’imparfait de l’auxiliaire : voir la fiche G27.",
+   "synthese": {
+    "reperes": [
+     "Mouvement, changement d’état, pronominaux : essere + participe accordé.",
+     "Essere, stare, piacere prennent aussi essere."
+    ],
+    "lignes": [
+     {
+      "usage": "Mouvement",
+      "exemple": {
+       "it": "Siamo usciti di corsa.",
+       "fr": "Nous sommes sortis en courant."
+      }
+     },
+     {
+      "usage": "Pronominal",
+      "exemple": {
+       "it": "Mi sono svegliata alle sei.",
+       "fr": "Je me suis réveillée à six heures."
+      }
+     },
+     {
+      "usage": "Piacere",
+      "exemple": {
+       "it": "Mi è piaciuta moltissimo.",
+       "fr": "Ça m’a énormément plu."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N32",
+    "N37",
+    "N33",
+    "N38"
+   ]
+  },
+  {
+   "id": "G26",
+   "ordre": 26,
+   "titre": "L’imparfait, et le choix avec le passé composé",
+   "famille": "Le passé",
+   "niveau": "intermédiaire",
+   "objectif": "Former l’imparfait et choisir entre imparfait et passé composé dans un récit.",
+   "explication": "L’imparfait (imperfetto) se forme en remplaçant -re par -vo, -vi, -va, -vamo, -vate, -vano : parlavo, prendevo, partivo. Essere est irrégulier (ero, eri, era…), et fare, dire et bere reprennent un radical plus long (facevo, dicevo, bevevo). Comme en français, l’imparfait décrit un décor, un état ou une habitude ; le passé composé raconte un événement terminé. Les deux se combinent : l’imparfait pose le cadre, le passé composé fait avancer le récit. L’imparfait sert aussi à adoucir une demande : volevo chiederti…",
+   "constructions": [
+    {
+     "it": "Una volta andavamo a correre, ma poi abbiamo smesso.",
+     "fr": "Autrefois, nous allions courir, mais ensuite nous avons arrêté."
+    },
+    {
+     "it": "Volevo proprio chiederti una cosa.",
+     "fr": "Je voulais justement te demander quelque chose."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Verbes réguliers.",
+     "formes": [
+      {
+       "it": "giocare : giocavo, giocavi, giocava, giocavamo, giocavate, giocavano",
+       "fr": "jouer"
+      },
+      {
+       "it": "avere : avevo, avevi, aveva, avevamo, avevate, avevano",
+       "fr": "avoir"
+      },
+      {
+       "it": "preferire : preferivo, preferivi, preferiva…",
+       "fr": "préférer (sans -isc-)"
+      }
+     ]
+    },
+    {
+     "texte": "Irréguliers.",
+     "formes": [
+      {
+       "it": "essere : ero, eri, era, eravamo, eravate, erano",
+       "fr": "être"
+      },
+      {
+       "it": "fare : facevo, facevi, faceva…",
+       "fr": "faire"
+      },
+      {
+       "it": "dire : dicevo ; bere : bevevo",
+       "fr": "dire ; boire"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Da giovane, da ragazza, da bambino + imparfait : « quand j’étais jeune… ».",
+    "C’era, c’erano : « il y avait » ; c’è stato : « il y a eu ».",
+    "Le français et l’italien font presque toujours le même choix ; en cas de doute, demandez-vous si l’action est un cadre ou un événement.",
+    "Les verbes en -isc- perdent le -isc- à l’imparfait : capivo, finivo."
+   ],
+   "exemples": [
+    {
+     "source": "N44-S09",
+     "cible": {
+      "it": "Una volta io e mia moglie andavamo a correre tutte le domeniche mattina e ci piaceva anche molto, ma poi abbiamo smesso",
+      "fr": "Autrefois, ma femme et moi allions courir tous les dimanches matin, et ça nous plaisait même beaucoup, mais ensuite nous avons arrêté"
+     },
+     "commentaire": "Habitude à l’imparfait, puis événement au passé composé.",
+     "it": "Una volta io e mia moglie andavamo a correre tutte le domeniche mattina e ci piaceva anche molto, ma poi abbiamo smesso.",
+     "fr": "Autrefois, ma femme et moi allions courir tous les dimanches matin, et ça nous plaisait même beaucoup, mais ensuite nous avons arrêté."
+    },
+    {
+     "source": "N43-T01",
+     "cible": {
+      "it": "Da ragazza avevo molte amiche",
+      "fr": "Quand j'étais jeune fille, j'avais beaucoup d'amies"
+     },
+     "commentaire": "Da ragazza + imparfait.",
+     "it": "Da ragazza avevo molte amiche.",
+     "fr": "Quand j'étais jeune fille, j'avais beaucoup d'amies."
+    },
+    {
+     "source": "N48-T01",
+     "cible": {
+      "it": "Da giovane suonavo l’oboe",
+      "fr": "Quand j'étais jeune, je jouais du hautbois"
+     },
+     "commentaire": "Habitude passée.",
+     "it": "Da giovane suonavo l’oboe nella banda della mia cittadina.",
+     "fr": "Quand j'étais jeune, je jouais du hautbois dans la fanfare de ma petite ville."
+    },
+    {
+     "source": "N49-S02",
+     "cible": {
+      "it": "quando ero piccolo io giocavo sempre a calcio",
+      "fr": "quand j'étais petit, je jouais tout le temps au foot"
+     },
+     "commentaire": "Ero : imparfait irrégulier d’essere.",
+     "it": "Sì, quando ero piccolo io giocavo sempre a calcio, come tutti gli italiani!",
+     "fr": "Oui, quand j'étais petit, je jouais tout le temps au foot, comme tous les Italiens !"
+    },
+    {
+     "source": "N43-S09",
+     "cible": {
+      "it": "ed era molto comodo",
+      "fr": "et c'était très pratique"
+     },
+     "commentaire": "Description : era.",
+     "it": "In Polonia avevo una carta con addebito il mese successivo ed era molto comodo.",
+     "fr": "En Pologne, j'avais une carte à débit différé le mois suivant, et c'était très pratique."
+    },
+    {
+     "source": "N44-T03",
+     "cible": {
+      "it": "Mia sorella viveva a Milano ma non le piaceva perché c’era un brutto clima",
+      "fr": "Ma sœur vivait à Milan, mais elle n'aimait pas ça parce qu'il y avait un climat désagréable"
+     },
+     "commentaire": "État et cadre : c’era, « il y avait ».",
+     "it": "Mia sorella viveva a Milano ma non le piaceva perché c’era un brutto clima.",
+     "fr": "Ma sœur vivait à Milan, mais elle n'aimait pas ça parce qu'il y avait un climat désagréable."
+    },
+    {
+     "source": "N32-S08",
+     "cible": {
+      "it": "Mi sono preparata il caffè mentre i bambini prendevano il loro latte",
+      "fr": "Je me suis fait un café pendant que les enfants prenaient leur lait"
+     },
+     "commentaire": "Action ponctuelle pendant une action en cours.",
+     "it": "Mi sono preparata il caffè mentre i bambini prendevano il loro latte coi cereali, e pane, burro e marmellata.",
+     "fr": "Je me suis fait un café pendant que les enfants prenaient leur lait avec des céréales, et du pain, du beurre et de la confiture."
+    },
+    {
+     "source": "N46-S10",
+     "cible": {
+      "it": "E gli piaceva anche tanto, ma ha preferito lo sport",
+      "fr": "Et ça lui plaisait beaucoup aussi, mais il a préféré le sport"
+     },
+     "commentaire": "Un état, puis une décision.",
+     "it": "E gli piaceva anche tanto, ma ha preferito lo sport, forse perché gli dava più soddisfazioni: vince sempre!",
+     "fr": "Et ça lui plaisait beaucoup aussi, mais il a préféré le sport, peut-être parce que ça lui apportait plus de satisfactions : il gagne toujours !"
+    },
+    {
+     "source": "N59-T05",
+     "cible": {
+      "it": "Faceva bello, era contenta",
+      "fr": "Il faisait beau, elle était contente"
+     },
+     "commentaire": "Faceva : radical fac-.",
+     "it": "Faceva bello, era contenta e le era passato il malumore.",
+     "fr": "Il faisait beau, elle était contente et sa mauvaise humeur était passée."
+    },
+    {
+     "source": "N46-S01",
+     "cible": {
+      "it": "volevo proprio chiederti una cosa",
+      "fr": "je voulais justement te demander quelque chose"
+     },
+     "commentaire": "Imparfait de politesse.",
+     "it": "Ciao, Alessandro, eccoti qua: volevo proprio chiederti una cosa!",
+     "fr": "Salut Alessandro, te voilà : je voulais justement te demander quelque chose !"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « Quand j’étais petit, je jouais tout le temps au foot » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Quando ero piccolo giocavo sempre a calcio.",
+      "fr": "Quand j’étais petit, je jouais tout le temps au foot."
+     },
+     {
+      "id": "choix-2",
+      "it": "Quando sono stato piccolo ho giocato sempre a calcio.",
+      "fr": "forme maladroite : on décrit une habitude"
+     },
+     {
+      "id": "choix-3",
+      "it": "Quando ero piccolo giocherò sempre a calcio.",
+      "fr": "forme incorrecte : futur"
+     }
+    ],
+    "bonne_reponse": "choix-1",
+    "explication": "Une habitude du passé et une époque de la vie s’expriment à l’imparfait.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Quand j’étais petit, je jouais tout le temps au foot » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Quando ero piccolo giocavo sempre a calcio.",
+       "fr": "Quand j’étais petit, je jouais tout le temps au foot."
+      },
+      {
+       "id": "choix-2",
+       "it": "Quando sono stato piccolo ho giocato sempre a calcio.",
+       "fr": "forme maladroite : on décrit une habitude"
+      },
+      {
+       "id": "choix-3",
+       "it": "Quando ero piccolo giocherò sempre a calcio.",
+       "fr": "forme incorrecte : futur"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Une habitude du passé et une époque de la vie s’expriment à l’imparfait.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "« Autrefois nous allions courir, mais ensuite nous avons arrêté. » Quelle forme convient à « nous avons arrêté » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "smettevamo",
+       "fr": "nous arrêtions"
+      },
+      {
+       "id": "choix-2",
+       "it": "abbiamo smesso",
+       "fr": "nous avons arrêté"
+      },
+      {
+       "id": "choix-3",
+       "it": "smettiamo",
+       "fr": "nous arrêtons"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "L’arrêt est un événement ponctuel qui fait avancer le récit : passé composé.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1040",
+     "mot": "giocare",
+     "fr": "jouer"
+    },
+    {
+     "id": "vocab-0851",
+     "mot": "essere",
+     "fr": "être ; (passif, auxiliaire)"
+    },
+    {
+     "id": "vocab-0888",
+     "mot": "fare",
+     "fr": "faire"
+    },
+    {
+     "id": "vocab-2704",
+     "mot": "vivere",
+     "fr": "vivre"
+    },
+    {
+     "id": "vocab-2713",
+     "mot": "volere",
+     "fr": "vouloir"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Imperfetto",
+     "url": "https://www.treccani.it/enciclopedia/imperfetto_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Imperfetto, indicativo",
+     "url": "https://www.treccani.it/enciclopedia/indicativo-imperfetto_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G24",
+    "G25"
+   ],
+   "pour_aller_plus_loin": "Stava + gérondif décrit une action en cours dans le passé : voir la fiche G18.",
+   "synthese": {
+    "reperes": [
+     "Imparfait : cadre, état, habitude ; passé composé : événement.",
+     "-vo, -vi, -va, -vamo, -vate, -vano ; essere : ero, eri, era…"
+    ],
+    "lignes": [
+     {
+      "usage": "Habitude",
+      "exemple": {
+       "it": "Da giovane suonavo l’oboe.",
+       "fr": "Quand j’étais jeune, je jouais du hautbois."
+      }
+     },
+     {
+      "usage": "Description",
+      "exemple": {
+       "it": "Faceva bello, era contenta.",
+       "fr": "Il faisait beau, elle était contente."
+      }
+     },
+     {
+      "usage": "Cadre + événement",
+      "exemple": {
+       "it": "Gli piaceva, ma ha preferito lo sport.",
+       "fr": "Ça lui plaisait, mais il a préféré le sport."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N44",
+    "N43",
+    "N48",
+    "N49",
+    "N32",
+    "N46",
+    "N59"
+   ]
+  },
+  {
+   "id": "G27",
+   "ordre": 27,
+   "titre": "Le plus-que-parfait : avevo fatto, ero andato",
+   "famille": "Le passé",
+   "niveau": "intermédiaire",
+   "objectif": "Exprimer une action antérieure à un autre moment du passé.",
+   "explication": "Le trapassato prossimo correspond au plus-que-parfait français : l’auxiliaire à l’imparfait suivi du participe passé. On garde le même auxiliaire qu’au passé composé (avevo scritto, ero ingrassato, si era dimenticata) et les mêmes règles d’accord. Il sert à remonter plus loin dans le passé, par rapport à un récit déjà au passé. Avere appena + participe correspond à « venir de » : avevi appena detto, « tu venais de dire ».",
+   "constructions": [
+    {
+     "it": "Ve l’avevo detto!",
+     "fr": "Je vous l’avais dit !"
+    },
+    {
+     "it": "Si era dimenticata di mettersi il rossetto.",
+     "fr": "Elle avait oublié de mettre du rouge à lèvres."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Auxiliaire à l’imparfait + participe.",
+     "formes": [
+      {
+       "it": "avevo scritto",
+       "fr": "j’avais écrit"
+      },
+      {
+       "it": "avevano abbandonato",
+       "fr": "ils avaient abandonné"
+      },
+      {
+       "it": "ero ingrassato",
+       "fr": "j’avais grossi (ingrassare prend essere)"
+      },
+      {
+       "it": "si era rotto",
+       "fr": "il s’était cassé"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Le choix de l’auxiliaire suit le passé composé : ingrassare prend essere (ero ingrassato), alors que le français dit « j’avais grossi ».",
+    "Avevo appena + participe : « je venais de… ».",
+    "L’accord avec un pronom direct placé devant reste obligatoire : qualcuno le aveva rubate (les cornici).",
+    "Il existe aussi un trapassato remoto (ebbero stabilito), rare et littéraire."
+   ],
+   "exemples": [
+    {
+     "source": "N44-S10",
+     "cible": {
+      "it": "che aveva organizzato una squadra piuttosto forte",
+      "fr": "qui avait monté une équipe plutôt forte"
+     },
+     "commentaire": "Antérieur au récit à l’imparfait.",
+     "it": "Da giovane giocavo a calcio perché nella mia scuola c’era un professore di educazione fisica molto bravo che aveva organizzato una squadra piuttosto forte,",
+     "fr": "Quand j'étais jeune, je jouais au foot parce que dans mon école il y avait un très bon professeur d'éducation physique qui avait monté une équipe plutôt forte,"
+    },
+    {
+     "source": "N44-S12",
+     "cible": {
+      "it": "che avevano abbandonato ogni attività fisica",
+      "fr": "qui avaient abandonné toute activité physique"
+     },
+     "commentaire": "Avevano + participe.",
+     "it": "Non si preoccupi: molti nostri clienti che avevano abbandonato ogni attività fisica qui da noi l’hanno ripresa.",
+     "fr": "Ne vous inquiétez pas : beaucoup de nos clients qui avaient abandonné toute activité physique l'ont reprise chez nous."
+    },
+    {
+     "source": "N44-T01",
+     "cible": {
+      "it": "Ero ingrassato perché facevo un lavoro sedentario",
+      "fr": "J'avais grossi parce que j'avais un travail sédentaire"
+     },
+     "commentaire": "Ingrassare prend essere.",
+     "it": "Ero ingrassato perché facevo un lavoro sedentario e non mi muovevo mai.",
+     "fr": "J'avais grossi parce que j'avais un travail sédentaire et que je ne bougeais jamais."
+    },
+    {
+     "source": "N45-T01",
+     "cible": {
+      "it": "non avevano ancora deciso dove andare in vacanza",
+      "fr": "ils n'avaient pas encore décidé où partir en vacances"
+     },
+     "commentaire": "Ancora entre l’auxiliaire et le participe.",
+     "it": "Era già giugno e non avevano ancora deciso dove andare in vacanza.",
+     "fr": "On était déjà en juin et ils n'avaient pas encore décidé où partir en vacances."
+    },
+    {
+     "source": "N45-T05",
+     "cible": {
+      "it": "Si era dimenticata di mettersi il rossetto",
+      "fr": "Elle avait oublié de mettre du rouge à lèvres"
+     },
+     "commentaire": "Pronominal : era + participe accordé.",
+     "it": "Si era dimenticata di mettersi il rossetto.",
+     "fr": "Elle avait oublié de mettre du rouge à lèvres."
+    },
+    {
+     "source": "N46-S12",
+     "cible": {
+      "it": "Si era rotto una mano giocando",
+      "fr": "Il s'était cassé la main en jouant"
+     },
+     "commentaire": "Rompere → rotto.",
+     "it": "Si era rotto una mano giocando, e le mani sono preziose quando si suona il piano...",
+     "fr": "Il s'était cassé la main en jouant, et les mains sont précieuses quand on joue du piano..."
+    },
+    {
+     "source": "N47-S08",
+     "cible": {
+      "it": "gli avevo scritto",
+      "fr": "je lui avais écrit"
+     },
+     "commentaire": "Avevo + scritto.",
+     "it": "Oltretutto gli avevo scritto sia al suo indirizzo normale che sulla PEC... boh!",
+     "fr": "En plus, je lui avais écrit à son adresse habituelle et à son adresse de messagerie certifiée… Allez savoir !"
+    },
+    {
+     "source": "N63-S01",
+     "cible": {
+      "it": "ve l’avevo detto!",
+      "fr": "je vous l'avais dit !"
+     },
+     "commentaire": "Pronoms groupés + plus-que-parfait.",
+     "it": "Non bisognava prendere la macchina proprio oggi, ve l’avevo detto!",
+     "fr": "Il ne fallait pas prendre la voiture justement aujourd'hui, je vous l'avais dit !"
+    },
+    {
+     "source": "N56-S08",
+     "cible": {
+      "it": "avevi appena detto",
+      "fr": "tu venais de dire"
+     },
+     "commentaire": "Appena : « venir de ».",
+     "it": "Hai visto? E avevi appena detto che non facevi più questi lavoretti da un sacco di tempo!",
+     "fr": "Tu as vu ? Et tu venais de dire que tu ne faisais plus ce genre de petits travaux depuis une éternité !"
+    },
+    {
+     "source": "N88-S16",
+     "cible": {
+      "it": "qualcuno le aveva rubate",
+      "fr": "quelqu'un les avait volés"
+     },
+     "commentaire": "Le (le cornici, féminin) : rubate.",
+     "it": "E io che credevo che non ci fossero le cornici perché qualcuno le aveva rubate!",
+     "fr": "Et moi qui croyais qu'il n'y avait pas de cadres parce que quelqu'un les avait volés !"
+    },
+    {
+     "source": "N45-T02",
+     "cible": {
+      "it": "non gli era mai piaciuto viaggiare",
+      "fr": "il n'avait jamais aimé voyager"
+     },
+     "commentaire": "Piacere : essere.",
+     "it": "Sua moglie non vedeva l’ora di partire, lui invece non ne aveva voglia perché non gli era mai piaciuto viaggiare.",
+     "fr": "Sa femme avait hâte de partir ; lui, en revanche, n'en avait pas envie parce qu'il n'avait jamais aimé voyager."
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « Je vous l’avais dit ! » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Ve l’ho detto!",
+      "fr": "Je vous l’ai dit !"
+     },
+     {
+      "id": "choix-2",
+      "it": "Ve l’avevo detto!",
+      "fr": "Je vous l’avais dit !"
+     },
+     {
+      "id": "choix-3",
+      "it": "Ve l’ero detto!",
+      "fr": "forme incorrecte"
+     }
+    ],
+    "bonne_reponse": "choix-2",
+    "explication": "Dire prend avere : imparfait de l’auxiliaire, avevo, puis detto.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Je vous l’avais dit ! » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Ve l’ho detto!",
+       "fr": "Je vous l’ai dit !"
+      },
+      {
+       "id": "choix-2",
+       "it": "Ve l’avevo detto!",
+       "fr": "Je vous l’avais dit !"
+      },
+      {
+       "id": "choix-3",
+       "it": "Ve l’ero detto!",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Dire prend avere : imparfait de l’auxiliaire, avevo, puis detto.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Elle avait oublié de mettre du rouge à lèvres » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Si aveva dimenticata di mettersi il rossetto.",
+       "fr": "forme incorrecte : pronominal avec essere"
+      },
+      {
+       "id": "choix-2",
+       "it": "Si era dimenticato di mettersi il rossetto.",
+       "fr": "accord manquant"
+      },
+      {
+       "id": "choix-3",
+       "it": "Si era dimenticata di mettersi il rossetto.",
+       "fr": "Elle avait oublié de mettre du rouge à lèvres."
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Dimenticarsi est pronominal : essere à l’imparfait et accord avec le sujet féminin.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0239",
+     "mot": "avere",
+     "fr": "avoir"
+    },
+    {
+     "id": "vocab-0851",
+     "mot": "essere",
+     "fr": "être ; (passif, auxiliaire)"
+    },
+    {
+     "id": "vocab-0731",
+     "mot": "dimenticare",
+     "fr": "oublier"
+    },
+    {
+     "id": "vocab-2139",
+     "mot": "rompere",
+     "fr": "casser ; tomber en panne ; panne"
+    },
+    {
+     "id": "vocab-2226",
+     "mot": "scrivere",
+     "fr": "écrire"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Trapassato prossimo",
+     "url": "https://www.treccani.it/enciclopedia/trapassato-prossimo_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Trapassato prossimo, indicativo",
+     "url": "https://www.treccani.it/enciclopedia/indicativo-trapassato-prossimo_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G25",
+    "G26"
+   ],
+   "pour_aller_plus_loin": "Dans les récits historiques, le passé simple remplace souvent le passé composé : voir la fiche G28.",
+   "synthese": {
+    "reperes": [
+     "Imparfait de l’auxiliaire + participe : avevo detto, ero andato.",
+     "Même auxiliaire et mêmes accords qu’au passé composé."
+    ],
+    "lignes": [
+     {
+      "usage": "Avec avere",
+      "exemple": {
+       "it": "Ve l’avevo detto!",
+       "fr": "Je vous l’avais dit !"
+      }
+     },
+     {
+      "usage": "Avec essere",
+      "exemple": {
+       "it": "Si era dimenticata.",
+       "fr": "Elle avait oublié."
+      }
+     },
+     {
+      "usage": "Venir de",
+      "exemple": {
+       "it": "Avevi appena detto…",
+       "fr": "Tu venais de dire…"
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N44",
+    "N45",
+    "N46",
+    "N47",
+    "N63",
+    "N56",
+    "N88"
+   ]
+  },
+  {
+   "id": "G28",
+   "ordre": 28,
+   "titre": "Le passé simple (reconnaissance)",
+   "famille": "Le passé",
+   "niveau": "avancé",
+   "objectif": "Reconnaître le passato remoto dans un récit historique ou un conte, et le comprendre.",
+   "explication": "Le passato remoto présente un événement passé et terminé, sans lien avec le présent. Dans les leçons, il apparaît dans les textes historiques (Rome, Sienne, Ötzi), dans un conte et dans un récit policier. À l’oral, la plupart des Italiens emploient plutôt le passé composé, mais le passé simple reste vivant dans certaines régions, notamment dans le Sud. Il suffit souvent de le reconnaître : les formes les plus fréquentes sont fu (il fut), ebbe (il eut), fece (il fit), disse (il dit), venne (il vint), visse (il vécut), nacque (il naquit).",
+   "constructions": [
+    {
+     "it": "La città in cui nacque San Francesco.",
+     "fr": "La ville où naquit saint François."
+    },
+    {
+     "it": "Ci furono molte discussioni.",
+     "fr": "Il y eut beaucoup de discussions."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Verbes réguliers, 3e personne.",
+     "formes": [
+      {
+       "it": "pensare → pensò, pensarono",
+       "fr": "il pensa, ils pensèrent"
+      },
+      {
+       "it": "capire → capì, capirono",
+       "fr": "il comprit, ils comprirent"
+      },
+      {
+       "it": "domandare → domandai",
+       "fr": "je demandai"
+      }
+     ]
+    },
+    {
+     "texte": "Irréguliers fréquents.",
+     "formes": [
+      {
+       "it": "essere → fu, furono",
+       "fr": "il fut, ils furent ; ci fu : il y eut"
+      },
+      {
+       "it": "avere → ebbe, ebbero",
+       "fr": "il eut, ils eurent"
+      },
+      {
+       "it": "fare → fece ; dire → disse",
+       "fr": "il fit ; il dit"
+      },
+      {
+       "it": "nascere → nacque ; vivere → visse",
+       "fr": "il naquit ; il vécut"
+      },
+      {
+       "it": "venire → venne ; volere → volle",
+       "fr": "il vint ; ci volle : il fallut"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Ne confondez pas -ò (passé simple : pensò) et -ò du futur (penserò) : le futur garde -er-.",
+    "Venne + participe forme un passif : venne scoperto, « il fut découvert ».",
+    "Ci volle, ci vollero : « il fallut » (passé simple de ci vuole).",
+    "Dans une conversation, la traduction française passe souvent au passé composé : si sposò ed ebbe… → « il s’est marié et il a eu… »."
+   ],
+   "exemples": [
+    {
+     "source": "N92-S07",
+     "cible": {
+      "it": "la città in cui nacque San Francesco",
+      "fr": "la ville où naquit saint François"
+     },
+     "commentaire": "Nascere → nacque.",
+     "it": "Quattro si trovano a Roma, altre due ad Assisi, in Umbria, la città in cui nacque San Francesco, patrono d’Italia.",
+     "fr": "Quatre se trouvent à Rome, deux autres à Assise, en Ombrie, la ville où naquit saint François, patron de l'Italie."
+    },
+    {
+     "source": "N92-S09",
+     "cible": {
+      "it": "fu costruita nel IV (quarto) secolo",
+      "fr": "elle fut construite au IVe siècle"
+     },
+     "commentaire": "Fu + participe : passif.",
+     "it": "All’origine fu costruita nel IV (quarto) secolo dall’imperatore Costantino sull’area del circo di Nerone,",
+     "fr": "À l'origine, elle fut construite au IVe siècle par l'empereur Constantin sur l'emplacement du cirque de Néron,"
+    },
+    {
+     "source": "N92-T03",
+     "cible": {
+      "it": "Molti italiani andarono a lavorare in America",
+      "fr": "Beaucoup d'Italiens partirent travailler en Amérique"
+     },
+     "commentaire": "Andare → andarono.",
+     "it": "Molti italiani andarono a lavorare in America all’inizio del Novecento.",
+     "fr": "Beaucoup d'Italiens partirent travailler en Amérique au début du XXe siècle."
+    },
+    {
+     "source": "N93-S08",
+     "cible": {
+      "it": "uno dei fratelli gli disse",
+      "fr": "un de ses frères lui dit"
+     },
+     "commentaire": "Dire → disse.",
+     "it": "Tutti lo prendevano in giro e un giorno uno dei fratelli gli disse: “Tu non sei come noi, tu sei diverso!”»",
+     "fr": "Tout le monde se moquait de lui, et un jour un de ses frères lui dit : “Tu n’es pas comme nous, tu es différent !” »"
+    },
+    {
+     "source": "N93-T03",
+     "cible": {
+      "it": "Visse a lungo ma ebbe una vita difficile",
+      "fr": "Il vécut longtemps mais eut une vie difficile"
+     },
+     "commentaire": "Vivere → visse ; avere → ebbe.",
+     "it": "Visse a lungo ma ebbe una vita difficile.",
+     "fr": "Il vécut longtemps mais eut une vie difficile."
+    },
+    {
+     "source": "N94-S01",
+     "cible": {
+      "it": "salì sui ghiacciai della Val Senales e che vi morì",
+      "fr": "monta sur les glaciers du Val Senales et qu'il y mourut"
+     },
+     "commentaire": "Salire → salì ; morire → morì.",
+     "it": "Si suppone che cinquemila anni fa un uomo salì sui ghiacciai della Val Senales e che vi morì.",
+     "fr": "On suppose qu'il y a cinq mille ans, un homme monta sur les glaciers du Val Senales et qu'il y mourut."
+    },
+    {
+     "source": "N94-T01",
+     "cible": {
+      "it": "Ci furono molte discussioni",
+      "fr": "Il y eut beaucoup de discussions"
+     },
+     "commentaire": "Ci furono : « il y eut ».",
+     "it": "Ci furono molte discussioni su quel ritrovamento.",
+     "fr": "Il y eut beaucoup de discussions sur cette découverte."
+    },
+    {
+     "source": "N95-T02",
+     "cible": {
+      "it": "Gli domandai",
+      "fr": "Je lui demandai"
+     },
+     "commentaire": "1re personne : domandai.",
+     "it": "Gli domandai se avesse visto qualcuno uscire fra le dodici e un quarto e le tredici e trenta.",
+     "fr": "Je lui demandai s'il avait vu quelqu'un sortir entre midi et quart et treize heures trente."
+    },
+    {
+     "source": "N95-T05",
+     "cible": {
+      "it": "Ci volle tempo al commissario",
+      "fr": "Il fallut du temps au commissaire"
+     },
+     "commentaire": "Ci volle : « il fallut ».",
+     "it": "Ci volle tempo al commissario per capire che non si trattava di un pericoloso malvivente ma di un semplice scherzo.",
+     "fr": "Il fallut du temps au commissaire pour comprendre qu'il ne s'agissait pas d'un dangereux malfaiteur mais d'une simple blague."
+    },
+    {
+     "source": "N96-T02",
+     "cible": {
+      "it": "Siena venne sconfitta dalla vicina Firenze",
+      "fr": "Sienne fut vaincue par sa voisine Florence"
+     },
+     "commentaire": "Venne + participe : passif.",
+     "it": "Siena venne sconfitta dalla vicina Firenze e incorporata nel suo territorio dalla metà del Cinquecento.",
+     "fr": "Sienne fut vaincue par sa voisine Florence et intégrée à son territoire à partir du milieu du XVIe siècle."
+    },
+    {
+     "source": "N93-S20",
+     "cible": {
+      "it": "si sposò ed ebbe anche tanti cignetti?",
+      "fr": "il s'est marié et il a eu plein de petits cygnes ?"
+     },
+     "commentaire": "Question d’un enfant : la traduction passe au passé composé.",
+     "it": "E si sposò ed ebbe anche tanti cignetti?",
+     "fr": "Et il s'est marié et il a eu plein de petits cygnes ?"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Dans « la città in cui nacque San Francesco », quelle forme dit la même chose au passé composé ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "è nato",
+      "fr": "il est né"
+     },
+     {
+      "id": "choix-2",
+      "it": "nasceva",
+      "fr": "il naissait"
+     },
+     {
+      "id": "choix-3",
+      "it": "nascerà",
+      "fr": "il naîtra"
+     }
+    ],
+    "bonne_reponse": "choix-1",
+    "explication": "Nacque est le passé simple de nascere ; au passé composé : è nato.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Dans « la città in cui nacque San Francesco », quelle forme dit la même chose au passé composé ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "è nato",
+       "fr": "il est né"
+      },
+      {
+       "id": "choix-2",
+       "it": "nasceva",
+       "fr": "il naissait"
+      },
+      {
+       "id": "choix-3",
+       "it": "nascerà",
+       "fr": "il naîtra"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Nacque est le passé simple de nascere ; au passé composé : è nato.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "« Ci furono molte discussioni. » Quelle phrase a le même sens ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Ci saranno molte discussioni.",
+       "fr": "Il y aura beaucoup de discussions."
+      },
+      {
+       "id": "choix-2",
+       "it": "Ci sono state molte discussioni.",
+       "fr": "Il y a eu beaucoup de discussions."
+      },
+      {
+       "id": "choix-3",
+       "it": "Ci sono molte discussioni.",
+       "fr": "Il y a beaucoup de discussions."
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Furono est le passé simple d’essere : ci furono, « il y eut », équivaut à ci sono state.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1505",
+     "mot": "nascere",
+     "fr": "naître"
+    },
+    {
+     "id": "vocab-2704",
+     "mot": "vivere",
+     "fr": "vivre"
+    },
+    {
+     "id": "vocab-1481",
+     "mot": "morire",
+     "fr": "mourir"
+    },
+    {
+     "id": "vocab-0735",
+     "mot": "dire",
+     "fr": "dire"
+    },
+    {
+     "id": "vocab-0851",
+     "mot": "essere",
+     "fr": "être ; (passif, auxiliaire)"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Passato remoto",
+     "url": "https://www.treccani.it/enciclopedia/passato-remoto_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Passato remoto, indicativo",
+     "url": "https://www.treccani.it/enciclopedia/indicativo-passato-remoto_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G24",
+    "G26"
+   ],
+   "pour_aller_plus_loin": "Le passif avec essere ou venire est présenté dans la famille « Niveau avancé ».",
+   "synthese": {
+    "reperes": [
+     "Récit historique, conte, écrit : passato remoto. Conversation : passé composé.",
+     "À reconnaître : fu, ebbe, fece, disse, venne, visse, nacque."
+    ],
+    "lignes": [
+     {
+      "usage": "Histoire",
+      "exemple": {
+       "it": "Fu costruita nel IV secolo.",
+       "fr": "Elle fut construite au IVe siècle."
+      }
+     },
+     {
+      "usage": "Conte",
+      "exemple": {
+       "it": "Visse a lungo.",
+       "fr": "Il vécut longtemps."
+      }
+     },
+     {
+      "usage": "Il y eut, il fallut",
+      "exemple": {
+       "it": "Ci furono molte discussioni.",
+       "fr": "Il y eut beaucoup de discussions."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N92",
+    "N93",
+    "N94",
+    "N95",
+    "N96"
+   ]
+  },
+  {
+   "id": "G29",
+   "ordre": 29,
+   "titre": "Le futur simple et le futur antérieur",
+   "famille": "Futur, conditionnel, subjonctif, impératif",
+   "niveau": "intermédiaire",
+   "objectif": "Parler de l’avenir, faire une supposition et situer une action future avant une autre.",
+   "explication": "Le futur simple se forme sur l’infinitif : -are devient -er- (parlare → parlerò), -ere et -ire gardent leur voyelle (prenderò, partirò), puis viennent les terminaisons -ò, -ai, -à, -emo, -ete, -anno. Plusieurs verbes courants ont une base courte ou irrégulière : sarò, avrò, farò, andrò, potrò, dovrò, vorrò, verrò. Le futur antérieur combine le futur d’essere ou d’avere et le participe : quando saremo arrivati. Les deux futurs servent aussi à faire une supposition : saranno cinque chilometri (ça doit faire cinq kilomètres), si sarà dimenticato (il a dû oublier).",
+   "constructions": [
+    {
+     "it": "Ci alzeremo presto.",
+     "fr": "Nous nous lèverons tôt."
+    },
+    {
+     "it": "Si sarà dimenticato.",
+     "fr": "Il a dû oublier. Supposition."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Futur simple.",
+     "formes": [
+      {
+       "it": "abitare : abiterò, abiterai, abiterà, abiteremo, abiterete, abiteranno",
+       "fr": "-are → -er-"
+      },
+      {
+       "it": "prendere → prenderò ; partire → partirò",
+       "fr": "-ere, -ire"
+      },
+      {
+       "it": "essere → sarò ; avere → avrò ; fare → farò",
+       "fr": "irréguliers"
+      },
+      {
+       "it": "andare → andrò ; venire → verrò ; volere → vorrò",
+       "fr": "base raccourcie"
+      }
+     ]
+    },
+    {
+     "texte": "Futur antérieur.",
+     "formes": [
+      {
+       "it": "saremo arrivati, saremo tornati",
+       "fr": "nous serons arrivés, rentrés"
+      },
+      {
+       "it": "avrai fatto bollire",
+       "fr": "tu auras fait bouillir"
+      },
+      {
+       "it": "si sarà dimenticato",
+       "fr": "il a dû oublier (supposition)"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Après se et quando, l’italien met le futur quand l’action est future : se saremo soddisfatti (français : si nous sommes satisfaits).",
+    "Pour un futur proche et certain, le présent suffit souvent : fra un’oretta ceniamo.",
+    "Les verbes en -care et -gare ajoutent un h : cercherò, pagherò.",
+    "Le futur exprime souvent une supposition : saranno sì e no cinque chilometri, « ça fera tout au plus cinq kilomètres »."
+   ],
+   "exemples": [
+    {
+     "source": "N36-S06",
+     "cible": {
+      "it": "Ci alzeremo presto",
+      "fr": "Nous nous lèverons tôt"
+     },
+     "commentaire": "Alzarsi → ci alzeremo.",
+     "it": "Ci alzeremo presto, anzi prestissimo, e se volete faremo colazione tutti insieme al bar,",
+     "fr": "Nous nous lèverons tôt, et même très tôt, et si vous voulez, nous prendrons le petit-déjeuner tous ensemble au café,"
+    },
+    {
+     "source": "N36-T03",
+     "cible": {
+      "it": "Mi alzerò presto, mi vestirò e uscirò",
+      "fr": "Je me lèverai tôt, je m'habillerai et je sortirai"
+     },
+     "commentaire": "Trois futurs réguliers.",
+     "it": "Mi alzerò presto, mi vestirò e uscirò per fare una gita in montagna.",
+     "fr": "Je me lèverai tôt, je m'habillerai et je sortirai pour faire une excursion en montagne."
+    },
+    {
+     "source": "N36-T05",
+     "cible": {
+      "it": "ci saranno due giorni festivi, così faremo il ponte",
+      "fr": "il y aura deux jours fériés, alors nous ferons le pont"
+     },
+     "commentaire": "Essere → saranno ; fare → faremo.",
+     "it": "La settimana prossima ci saranno due giorni festivi, così faremo il ponte.",
+     "fr": "La semaine prochaine, il y aura deux jours fériés, alors nous ferons le pont."
+    },
+    {
+     "source": "N37-T01",
+     "cible": {
+      "it": "ci abiterò l’anno prossimo",
+      "fr": "j'y habiterai l'année prochaine"
+     },
+     "commentaire": "Abitare → abiterò.",
+     "it": "La Sicilia mi è sempre piaciuta molto e ci abiterò l’anno prossimo.",
+     "fr": "J'ai toujours beaucoup aimé la Sicile et j'y habiterai l'année prochaine."
+    },
+    {
+     "source": "N40-S10",
+     "cible": {
+      "it": "avrò meno da fare in cucina",
+      "fr": "j'aurai moins à faire en cuisine"
+     },
+     "commentaire": "Avere → avrò.",
+     "it": "Meglio così, avrò meno da fare in cucina.",
+     "fr": "Tant mieux, j'aurai moins à faire en cuisine."
+    },
+    {
+     "source": "N36-S13",
+     "cible": {
+      "it": "alle dieci al massimo sarai a letto",
+      "fr": "à dix heures au plus tard tu seras au lit"
+     },
+     "commentaire": "Essere → sarai.",
+     "it": "Ma no, dai, pigrone, alle dieci al massimo sarai a letto!",
+     "fr": "Mais non, voyons, gros paresseux, à dix heures au plus tard tu seras au lit !"
+    },
+    {
+     "source": "N41-S10",
+     "cible": {
+      "it": "se saremo soddisfatti del suo lavoro",
+      "fr": "si nous sommes satisfaits de votre travail"
+     },
+     "commentaire": "Futur après se ; présent en français.",
+     "it": "ma se saremo soddisfatti del suo lavoro la sua situazione evolverà molto in fretta.",
+     "fr": "mais si nous sommes satisfaits de votre travail, votre situation évoluera très vite."
+    },
+    {
+     "source": "N36-S11",
+     "cible": {
+      "it": "Quando saremo arrivati lassù, faremo un bel picnic",
+      "fr": "Une fois arrivés là-haut, nous ferons un bon pique-nique"
+     },
+     "commentaire": "Futur antérieur, puis futur simple.",
+     "it": "Quando saremo arrivati lassù, faremo un bel picnic sull’erba. Fantastico, no?",
+     "fr": "Une fois arrivés là-haut, nous ferons un bon pique-nique sur l'herbe. Génial, non ?"
+    },
+    {
+     "source": "N40-T03",
+     "cible": {
+      "it": "Quando saremo tornati dall’Italia vi diremo",
+      "fr": "Quand nous serons rentrés d'Italie, nous vous dirons"
+     },
+     "commentaire": "Une action future avant une autre.",
+     "it": "Quando saremo tornati dall’Italia vi diremo quali sono le città da visitare.",
+     "fr": "Quand nous serons rentrés d'Italie, nous vous dirons quelles sont les villes à visiter."
+    },
+    {
+     "source": "N36-S10",
+     "cible": {
+      "it": "saranno sì e no cinque chilometri",
+      "fr": "ça fera tout au plus cinq kilomètres"
+     },
+     "commentaire": "Futur de supposition.",
+     "it": "una passeggiatina da nulla, saranno sì e no cinque chilometri.",
+     "fr": "une petite promenade de rien du tout, ça fera tout au plus cinq kilomètres."
+    },
+    {
+     "source": "N47-S04",
+     "cible": {
+      "it": "Si sarà dimenticato",
+      "fr": "Il a dû oublier"
+     },
+     "commentaire": "Futur antérieur de supposition sur le passé.",
+     "it": "Si sarà dimenticato, sai che ha sempre la testa fra le nuvole.",
+     "fr": "Il a dû oublier, tu sais qu'il a toujours la tête dans les nuages."
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « j’y habiterai l’année prochaine » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "ci abiterò l’anno prossimo",
+      "fr": "j’y habiterai l’année prochaine"
+     },
+     {
+      "id": "choix-2",
+      "it": "ci abitarò l’anno prossimo",
+      "fr": "forme incorrecte : -are devient -er-"
+     },
+     {
+      "id": "choix-3",
+      "it": "ci abiterei l’anno prossimo",
+      "fr": "j’y habiterais l’année prochaine"
+     }
+    ],
+    "bonne_reponse": "choix-1",
+    "explication": "Au futur, le a de -are devient e : abiterò.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « j’y habiterai l’année prochaine » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "ci abiterò l’anno prossimo",
+       "fr": "j’y habiterai l’année prochaine"
+      },
+      {
+       "id": "choix-2",
+       "it": "ci abitarò l’anno prossimo",
+       "fr": "forme incorrecte : -are devient -er-"
+      },
+      {
+       "id": "choix-3",
+       "it": "ci abiterei l’anno prossimo",
+       "fr": "j’y habiterais l’année prochaine"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Au futur, le a de -are devient e : abiterò.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Il n’est pas venu à la réunion. Comment dire « il a dû oublier » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Si dimenticherà.",
+       "fr": "Il oubliera."
+      },
+      {
+       "id": "choix-2",
+       "it": "Si sarà dimenticato.",
+       "fr": "Il a dû oublier."
+      },
+      {
+       "id": "choix-3",
+       "it": "Si è dovuto dimenticare.",
+       "fr": "Il a été obligé d’oublier."
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Une supposition sur le passé se dit avec le futur antérieur.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0851",
+     "mot": "essere",
+     "fr": "être ; (passif, auxiliaire)"
+    },
+    {
+     "id": "vocab-0239",
+     "mot": "avere",
+     "fr": "avoir"
+    },
+    {
+     "id": "vocab-0888",
+     "mot": "fare",
+     "fr": "faire"
+    },
+    {
+     "id": "vocab-0097",
+     "mot": "alzare",
+     "fr": "lever ; se lever (alzarsi)"
+    },
+    {
+     "id": "vocab-2531",
+     "mot": "tornare",
+     "fr": "rentrer, revenir"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Futuro",
+     "url": "https://www.treccani.it/enciclopedia/futuro_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Futuro semplice, indicativo",
+     "url": "https://www.treccani.it/enciclopedia/indicativo-futuro-semplice_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Futuro anteriore, indicativo",
+     "url": "https://www.treccani.it/enciclopedia/indicativo-futuro-anteriore_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G13",
+    "G14",
+    "G25"
+   ],
+   "pour_aller_plus_loin": "Le conditionnel se forme sur la même base que le futur : voir la fiche G30.",
+   "synthese": {
+    "reperes": [
+     "-ò, -ai, -à, -emo, -ete, -anno ; -are devient -er-.",
+     "Futur et futur antérieur servent aussi à supposer."
+    ],
+    "lignes": [
+     {
+      "usage": "Projet",
+      "exemple": {
+       "it": "Ci alzeremo presto.",
+       "fr": "Nous nous lèverons tôt."
+      }
+     },
+     {
+      "usage": "Action future antérieure",
+      "exemple": {
+       "it": "Quando saremo arrivati, faremo un picnic.",
+       "fr": "Quand nous serons arrivés, nous ferons un pique-nique."
+      }
+     },
+     {
+      "usage": "Supposition",
+      "exemple": {
+       "it": "Si sarà dimenticato.",
+       "fr": "Il a dû oublier."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N36",
+    "N37",
+    "N40",
+    "N41",
+    "N47"
+   ]
+  },
+  {
+   "id": "G30",
+   "ordre": 30,
+   "titre": "Le conditionnel présent : vorrei, potresti, dovrebbe",
+   "famille": "Futur, conditionnel, subjonctif, impératif",
+   "niveau": "débutant",
+   "objectif": "Demander poliment, conseiller, exprimer un souhait ou une possibilité.",
+   "explication": "Le conditionnel présent se forme sur la même base que le futur, avec les terminaisons -ei, -esti, -ebbe, -emmo, -este, -ebbero : vorrei, potresti, dovrebbe, mi piacerebbe. Il sert d’abord à la politesse (vorrei due biglietti, ci potrebbe indicare… ?) et au conseil (dovrebbe cambiare macchina). Il exprime aussi un souhait (mi piacerebbe), une possibilité (potrebbe essere la batteria) et la conséquence d’une hypothèse (fiche G33).",
+   "constructions": [
+    {
+     "it": "Vorrei due biglietti per Milano.",
+     "fr": "Je voudrais deux billets pour Milan."
+    },
+    {
+     "it": "Lei dovrebbe cambiare macchina.",
+     "fr": "Vous devriez changer de voiture."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Base du futur + -ei, -esti, -ebbe, -emmo, -este, -ebbero.",
+     "formes": [
+      {
+       "it": "volere : vorrei, vorresti, vorrebbe, vorremmo, vorreste, vorrebbero",
+       "fr": "vouloir"
+      },
+      {
+       "it": "potere : potrei, potresti, potrebbe…",
+       "fr": "pouvoir"
+      },
+      {
+       "it": "dovere : dovrei, dovresti, dovrebbe…",
+       "fr": "devoir"
+      },
+      {
+       "it": "piacere : mi piacerebbe",
+       "fr": "j’aimerais"
+      },
+      {
+       "it": "dire : direi",
+       "fr": "je dirais"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Vorremmo (nous voudrions) prend deux m ; vorremo (nous voudrons) n’en a qu’un.",
+    "Vorrei est plus poli que voglio pour demander quelque chose.",
+    "Après se, on n’emploie jamais le conditionnel : voir la fiche G33.",
+    "Le dispiacerebbe… ? (ça vous ennuierait… ?) est une formule de demande très polie."
+   ],
+   "exemples": [
+    {
+     "source": "N5-S01",
+     "cible": {
+      "it": "vorrei due biglietti per Milano",
+      "fr": "je voudrais deux billets pour Milan"
+     },
+     "commentaire": "Demande polie.",
+     "it": "Buongiorno, vorrei due biglietti per Milano, per favore.",
+     "fr": "Bonjour, je voudrais deux billets pour Milan, s'il vous plaît."
+    },
+    {
+     "source": "N30-S03",
+     "cible": {
+      "it": "io vorrei prenotare un tavolo per sabato sera",
+      "fr": "je voudrais réserver une table pour samedi soir"
+     },
+     "commentaire": "Vorrei + infinitif.",
+     "it": "Senta, io vorrei prenotare un tavolo per sabato sera, per otto persone,",
+     "fr": "Écoutez, je voudrais réserver une table pour samedi soir, pour huit personnes,"
+    },
+    {
+     "source": "N50-S01",
+     "cible": {
+      "it": "mi potresti dare il tuo indirizzo",
+      "fr": "tu pourrais me donner ton adresse"
+     },
+     "commentaire": "Potresti : demande à un ami.",
+     "it": "Pronto, ciao Simona, mi potresti dare il tuo indirizzo, così metto il navigatore e arrivo da te senza sbagliare strada?",
+     "fr": "Allô, salut Simona, tu pourrais me donner ton adresse ? Comme ça je mets le GPS et j'arrive chez toi sans me tromper de route."
+    },
+    {
+     "source": "N57-S06",
+     "cible": {
+      "it": "ci potrebbe indicare dov’è il gate dodici",
+      "fr": "pourriez-vous nous indiquer où est la porte douze"
+     },
+     "commentaire": "Potrebbe : vouvoiement.",
+     "it": "Scusi, ci potrebbe indicare dov’è il gate dodici, per favore?",
+     "fr": "Excusez-moi, pourriez-vous nous indiquer où est la porte douze, s'il vous plaît ?"
+    },
+    {
+     "source": "N58-S08",
+     "cible": {
+      "it": "lei dovrebbe cambiare macchina",
+      "fr": "vous devriez changer de voiture"
+     },
+     "commentaire": "Dovrebbe : conseil.",
+     "it": "Secondo me lei dovrebbe cambiare macchina, questa è davvero troppo vecchia.",
+     "fr": "À mon avis, vous devriez changer de voiture, celle-ci est vraiment trop vieille."
+    },
+    {
+     "source": "N55-T05",
+     "cible": {
+      "it": "Mi piacerebbe avere una terrazza",
+      "fr": "J'aimerais avoir une terrasse"
+     },
+     "commentaire": "Souhait.",
+     "it": "Mi piacerebbe avere una terrazza per metterci dei vasi e piantarci dei fiori.",
+     "fr": "J'aimerais avoir une terrasse pour y mettre des pots et y planter des fleurs."
+    },
+    {
+     "source": "N58-S04",
+     "cible": {
+      "it": "Potrebbe essere la batteria",
+      "fr": "Ça pourrait être la batterie"
+     },
+     "commentaire": "Possibilité.",
+     "it": "Potrebbe essere la batteria o il motorino di avviamento. Poi?",
+     "fr": "Ça pourrait être la batterie ou le démarreur. Ensuite ?"
+    },
+    {
+     "source": "N58-S01",
+     "cible": {
+      "it": "le dispiacerebbe darle un’occhiatina?",
+      "fr": "ça vous ennuierait d'y jeter un petit coup d'œil ?"
+     },
+     "commentaire": "Demande très polie.",
+     "it": "La mia macchina ha diversi problemi, le dispiacerebbe darle un’occhiatina?",
+     "fr": "Ma voiture a plusieurs problèmes, ça vous ennuierait d'y jeter un petit coup d'œil ?"
+    },
+    {
+     "source": "N56-S03",
+     "cible": {
+      "it": "Se vuoi, potrei provare ad aggiustarlo io",
+      "fr": "Si tu veux, je pourrais essayer de le réparer"
+     },
+     "commentaire": "Proposition.",
+     "it": "Se vuoi, potrei provare ad aggiustarlo io.",
+     "fr": "Si tu veux, je pourrais essayer de le réparer."
+    },
+    {
+     "source": "N57-S07",
+     "cible": {
+      "it": "Dovremmo esserci già",
+      "fr": "Nous devrions déjà y être"
+     },
+     "commentaire": "Dovremmo : deux m.",
+     "it": "Dovremmo esserci già, ma siamo in ritardo e non vediamo indicazioni.",
+     "fr": "Nous devrions déjà y être, mais nous sommes en retard et nous ne voyons pas de panneaux."
+    },
+    {
+     "source": "N43-S07",
+     "cible": {
+      "it": "Direi un conto classico",
+      "fr": "Je dirais un compte classique"
+     },
+     "commentaire": "Atténuer une réponse.",
+     "it": "Direi un conto classico, per domiciliare il mio stipendio,",
+     "fr": "Je dirais un compte classique, pour y faire verser mon salaire,"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Au guichet, comment demander poliment « Je voudrais deux billets » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Voglio due biglietti.",
+      "fr": "Je veux deux billets."
+     },
+     {
+      "id": "choix-2",
+      "it": "Vorrò due biglietti.",
+      "fr": "Je voudrai deux billets."
+     },
+     {
+      "id": "choix-3",
+      "it": "Vorrei due biglietti.",
+      "fr": "Je voudrais deux billets."
+     }
+    ],
+    "bonne_reponse": "choix-3",
+    "explication": "Le conditionnel vorrei adoucit la demande.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Au guichet, comment demander poliment « Je voudrais deux billets » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Voglio due biglietti.",
+       "fr": "Je veux deux billets."
+      },
+      {
+       "id": "choix-2",
+       "it": "Vorrò due biglietti.",
+       "fr": "Je voudrai deux billets."
+      },
+      {
+       "id": "choix-3",
+       "it": "Vorrei due biglietti.",
+       "fr": "Je voudrais deux billets."
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Le conditionnel vorrei adoucit la demande.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Le garagiste donne un conseil : « Vous devriez changer de voiture. »",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Lei dovrebbe cambiare macchina.",
+       "fr": "Vous devriez changer de voiture."
+      },
+      {
+       "id": "choix-2",
+       "it": "Lei deve cambiare macchina.",
+       "fr": "Vous devez changer de voiture."
+      },
+      {
+       "id": "choix-3",
+       "it": "Lei dovrà cambiare macchina.",
+       "fr": "Vous devrez changer de voiture."
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Le conseil s’exprime avec le conditionnel de dovere.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-2713",
+     "mot": "volere",
+     "fr": "vouloir"
+    },
+    {
+     "id": "vocab-1840",
+     "mot": "potere",
+     "fr": "pouvoir"
+    },
+    {
+     "id": "vocab-0791",
+     "mot": "dovere",
+     "fr": "devoir"
+    },
+    {
+     "id": "vocab-1758",
+     "mot": "piacere",
+     "fr": "plaire"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Condizionale",
+     "url": "https://www.treccani.it/enciclopedia/condizionale_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Condizionale",
+     "url": "https://www.treccani.it/enciclopedia/condizionale_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G17",
+    "G29"
+   ],
+   "pour_aller_plus_loin": "Pour un regret ou une action non réalisée : le conditionnel passé (fiche G31).",
+   "synthese": {
+    "reperes": [
+     "Base du futur + -ei, -esti, -ebbe, -emmo, -este, -ebbero.",
+     "Politesse, conseil, souhait, possibilité."
+    ],
+    "lignes": [
+     {
+      "usage": "Politesse",
+      "exemple": {
+       "it": "Vorrei due biglietti per Milano.",
+       "fr": "Je voudrais deux billets pour Milan."
+      }
+     },
+     {
+      "usage": "Conseil",
+      "exemple": {
+       "it": "Dovrebbe cambiare macchina.",
+       "fr": "Vous devriez changer de voiture."
+      }
+     },
+     {
+      "usage": "Souhait",
+      "exemple": {
+       "it": "Mi piacerebbe avere una terrazza.",
+       "fr": "J’aimerais avoir une terrasse."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N5",
+    "N30",
+    "N50",
+    "N57",
+    "N58",
+    "N55",
+    "N56",
+    "N43"
+   ]
+  },
+  {
+   "id": "G31",
+   "ordre": 31,
+   "titre": "Le conditionnel passé : avrei dovuto, mi sarebbe piaciuto",
+   "famille": "Futur, conditionnel, subjonctif, impératif",
+   "niveau": "intermédiaire",
+   "objectif": "Exprimer un regret ou une action non réalisée, et le futur vu du passé.",
+   "explication": "Le conditionnel passé se forme avec le conditionnel d’avere ou d’essere et le participe passé : avrei dovuto, sarebbe stato meglio. Il exprime ce qui ne s’est pas réalisé (avremmo dovuto partire prima, mi sarebbe piaciuto). Il sert aussi au « futur dans le passé » : après un verbe au passé, l’italien emploie le conditionnel passé là où le français met le conditionnel présent (sapevamo che non l’avrebbe mai cambiato, « nous savions qu’il n’en changerait jamais »). Dans la presse, il présente une information non confirmée.",
+   "constructions": [
+    {
+     "it": "Avremmo dovuto partire prima!",
+     "fr": "Nous aurions dû partir plus tôt !"
+    },
+    {
+     "it": "Pensavamo che sarebbe arrivato in ritardo.",
+     "fr": "Nous pensions qu’il arriverait en retard."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Conditionnel d’avere ou d’essere + participe.",
+     "formes": [
+      {
+       "it": "avrei immaginato, avreste potuto",
+       "fr": "j’aurais imaginé, vous auriez pu"
+      },
+      {
+       "it": "avremmo dovuto",
+       "fr": "nous aurions dû"
+      },
+      {
+       "it": "sarebbe stato meglio",
+       "fr": "il aurait mieux valu"
+      },
+      {
+       "it": "mi sarebbe piaciuto",
+       "fr": "j’aurais aimé"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Futur dans le passé : sapevamo che l’avrebbe cambiato, et non « che lo cambierebbe ».",
+    "Piacere, bastare, convenire prennent essere : sarebbe bastato, ci sarebbe convenuto.",
+    "Dans la presse, sarebbe stato visto signifie « il aurait été vu » (information non vérifiée).",
+    "Après se, on emploie le subjonctif plus-que-parfait, pas le conditionnel : voir la fiche G33."
+   ],
+   "exemples": [
+    {
+     "source": "N57-S02",
+     "cible": {
+      "it": "Avremmo dovuto partire prima da casa!",
+      "fr": "Nous aurions dû partir de la maison plus tôt !"
+     },
+     "commentaire": "Regret.",
+     "it": "Avremmo dovuto partire prima da casa!",
+     "fr": "Nous aurions dû partir de la maison plus tôt !"
+    },
+    {
+     "source": "N57-T03",
+     "cible": {
+      "it": "Avreste potuto dirgli",
+      "fr": "Vous auriez pu lui dire"
+     },
+     "commentaire": "Reproche.",
+     "it": "Avreste potuto dirgli che era molto difficile!",
+     "fr": "Vous auriez pu lui dire que c'était très difficile !"
+    },
+    {
+     "source": "N61-S03",
+     "cible": {
+      "it": "Mi sarebbe piaciuto andarci a studiare",
+      "fr": "J'aurais aimé aller y étudier"
+     },
+     "commentaire": "Piacere : essere.",
+     "it": "Mi sarebbe piaciuto andarci a studiare quando ho fatto l’anno di Erasmus.",
+     "fr": "J'aurais aimé aller y étudier quand j'ai fait mon année Erasmus."
+    },
+    {
+     "source": "N60-T01",
+     "cible": {
+      "it": "sarebbe stato meglio rimandare la nostra gita",
+      "fr": "il aurait mieux valu reporter notre excursion"
+     },
+     "commentaire": "Sarebbe stato meglio : « il aurait mieux valu ».",
+     "it": "Sabato scorso è piovuto tutto il giorno, sarebbe stato meglio rimandare la nostra gita.",
+     "fr": "Samedi dernier, il a plu toute la journée, il aurait mieux valu reporter notre excursion."
+    },
+    {
+     "source": "N62-S09",
+     "cible": {
+      "it": "Forse sarebbe bastato chiedere il permesso al comune",
+      "fr": "Il aurait peut-être suffi de demander l'autorisation à la mairie"
+     },
+     "commentaire": "Bastare : essere.",
+     "it": "Forse sarebbe bastato chiedere il permesso al comune...",
+     "fr": "Il aurait peut-être suffi de demander l'autorisation à la mairie..."
+    },
+    {
+     "source": "N58-T01",
+     "cible": {
+      "it": "sapevamo che non l’avrebbe mai cambiato",
+      "fr": "nous savions qu'il n'en changerait jamais"
+     },
+     "commentaire": "Futur dans le passé : conditionnel passé en italien, présent en français.",
+     "it": "Ci diceva sempre che voleva cambiare lavoro, ma noi sapevamo che non l’avrebbe mai cambiato.",
+     "fr": "Il nous disait toujours qu'il voulait changer de travail, mais nous savions qu'il n'en changerait jamais."
+    },
+    {
+     "source": "N61-T03",
+     "cible": {
+      "it": "Pensavamo che sarebbe arrivato in ritardo",
+      "fr": "Nous pensions qu'il arriverait en retard"
+     },
+     "commentaire": "Même règle.",
+     "it": "Pensavamo che sarebbe arrivato in ritardo e gliel’abbiamo detto.",
+     "fr": "Nous pensions qu'il arriverait en retard et nous le lui avons dit."
+    },
+    {
+     "source": "N58-S09",
+     "cible": {
+      "it": "Ero sicura che me l’avrebbe detto",
+      "fr": "J'étais sûre que vous me le diriez"
+     },
+     "commentaire": "Même règle, avec pronoms groupés.",
+     "it": "Ero sicura che me l’avrebbe detto; continua a dirmelo da anni, ogni volta che vengo qui in officina.",
+     "fr": "J'étais sûre que vous me le diriez ; vous me le répétez depuis des années, chaque fois que je viens ici au garage."
+    },
+    {
+     "source": "N59-S04",
+     "cible": {
+      "it": "non avrei mai immaginato che ci sarebbe stata tanta gente",
+      "fr": "je n'aurais jamais imaginé qu'il y aurait autant de monde"
+     },
+     "commentaire": "Regret, puis futur dans le passé.",
+     "it": "Però non avrei mai immaginato che ci sarebbe stata tanta gente.",
+     "fr": "Quand même, je n'aurais jamais imaginé qu'il y aurait autant de monde."
+    },
+    {
+     "source": "N83-T01",
+     "cible": {
+      "it": "Il Michelutti sarebbe stato visto nei vicoli del paese",
+      "fr": "Michelutti aurait été vu dans les ruelles du village"
+     },
+     "commentaire": "Information non confirmée.",
+     "it": "Il Michelutti sarebbe stato visto nei vicoli del paese la notte scorsa.",
+     "fr": "Michelutti aurait été vu dans les ruelles du village la nuit dernière."
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « Nous pensions qu’il arriverait en retard » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Pensavamo che arriverebbe in ritardo.",
+      "fr": "calque du français, incorrect en italien"
+     },
+     {
+      "id": "choix-2",
+      "it": "Pensavamo che sarebbe arrivato in ritardo.",
+      "fr": "Nous pensions qu’il arriverait en retard."
+     },
+     {
+      "id": "choix-3",
+      "it": "Pensavamo che arriverà in ritardo.",
+      "fr": "forme incorrecte après un passé"
+     }
+    ],
+    "bonne_reponse": "choix-2",
+    "explication": "Le futur vu du passé s’exprime avec le conditionnel passé.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Nous pensions qu’il arriverait en retard » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Pensavamo che arriverebbe in ritardo.",
+       "fr": "calque du français, incorrect en italien"
+      },
+      {
+       "id": "choix-2",
+       "it": "Pensavamo che sarebbe arrivato in ritardo.",
+       "fr": "Nous pensions qu’il arriverait en retard."
+      },
+      {
+       "id": "choix-3",
+       "it": "Pensavamo che arriverà in ritardo.",
+       "fr": "forme incorrecte après un passé"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Le futur vu du passé s’exprime avec le conditionnel passé.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Nous aurions dû partir plus tôt ! » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Dovremmo partire prima!",
+       "fr": "Nous devrions partir plus tôt !"
+      },
+      {
+       "id": "choix-2",
+       "it": "Avremo dovuto partire prima!",
+       "fr": "Nous aurons dû partir plus tôt !"
+      },
+      {
+       "id": "choix-3",
+       "it": "Avremmo dovuto partire prima!",
+       "fr": "Nous aurions dû partir plus tôt !"
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Conditionnel d’avere (avremmo, deux m) + dovuto.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0791",
+     "mot": "dovere",
+     "fr": "devoir"
+    },
+    {
+     "id": "vocab-1758",
+     "mot": "piacere",
+     "fr": "plaire"
+    },
+    {
+     "id": "vocab-1840",
+     "mot": "potere",
+     "fr": "pouvoir"
+    },
+    {
+     "id": "vocab-0851",
+     "mot": "essere",
+     "fr": "être ; (passif, auxiliaire)"
+    },
+    {
+     "id": "vocab-0239",
+     "mot": "avere",
+     "fr": "avoir"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Condizionale",
+     "url": "https://www.treccani.it/enciclopedia/condizionale_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Condizionale",
+     "url": "https://www.treccani.it/enciclopedia/condizionale_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Concordanza dei tempi",
+     "url": "https://www.treccani.it/enciclopedia/concordanza-dei-tempi_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G27",
+    "G30"
+   ],
+   "pour_aller_plus_loin": "L’hypothèse non réalisée dans le passé (se l’avessi saputo…) : voir la fiche G33.",
+   "synthese": {
+    "reperes": [
+     "Avrei / sarei + participe : ce qui ne s’est pas réalisé.",
+     "Futur dans le passé : conditionnel passé (français : conditionnel présent)."
+    ],
+    "lignes": [
+     {
+      "usage": "Regret",
+      "exemple": {
+       "it": "Avremmo dovuto partire prima!",
+       "fr": "Nous aurions dû partir plus tôt !"
+      }
+     },
+     {
+      "usage": "Souhait non réalisé",
+      "exemple": {
+       "it": "Mi sarebbe piaciuto andarci.",
+       "fr": "J’aurais aimé y aller."
+      }
+     },
+     {
+      "usage": "Futur dans le passé",
+      "exemple": {
+       "it": "Pensavamo che sarebbe arrivato in ritardo.",
+       "fr": "Nous pensions qu’il arriverait en retard."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N57",
+    "N61",
+    "N60",
+    "N62",
+    "N58",
+    "N59",
+    "N83"
+   ]
+  },
+  {
+   "id": "G32",
+   "ordre": 32,
+   "titre": "Le subjonctif présent et imparfait",
+   "famille": "Futur, conditionnel, subjonctif, impératif",
+   "niveau": "avancé",
+   "objectif": "Employer le subjonctif après les verbes d’opinion, de volonté et les expressions impersonnelles, en accordant le temps.",
+   "explication": "L’italien emploie le subjonctif plus souvent que le français, notamment après les verbes d’opinion : credo che, penso che (le français met l’indicatif : « je crois que »). On le trouve aussi après la volonté ou la préférence (preferisco che), les expressions impersonnelles (bisogna che, è meglio che, è possibile che), l’attente (non vedo l’ora che) et certaines conjonctions (a meno che, prima che, perché au sens de « pour que »). Si le verbe principal est au présent, on emploie le subjonctif présent ; s’il est au passé ou au conditionnel, le subjonctif imparfait.",
+   "constructions": [
+    {
+     "it": "Bisogna che andiamo a trovarla.",
+     "fr": "Il faut que nous allions la voir."
+    },
+    {
+     "it": "Ho sempre pensato che fosse un posto da vecchi.",
+     "fr": "J’ai toujours pensé que c’était un endroit pour les vieux."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Subjonctif présent.",
+     "formes": [
+      {
+       "it": "parlare : (che) io, tu, lui parli ; noi parliamo ; voi parliate ; loro parlino",
+       "fr": "-are → -i"
+      },
+      {
+       "it": "prendere : prenda ; partire : parta",
+       "fr": "-ere, -ire → -a"
+      },
+      {
+       "it": "essere → sia ; avere → abbia ; sapere → sappia",
+       "fr": "irréguliers"
+      },
+      {
+       "it": "fare → faccia ; andare → vada ; venire → venga ; dire → dica",
+       "fr": "sur la base de io : faccio, vado, vengo, dico"
+      }
+     ]
+    },
+    {
+     "texte": "Subjonctif imparfait.",
+     "formes": [
+      {
+       "it": "invitare : invitassi, invitasse, invitassimo, invitassero",
+       "fr": "-are → -assi"
+      },
+      {
+       "it": "venire : venissi, veniste ; cambiare : cambiasse",
+       "fr": "-ire → -issi"
+      },
+      {
+       "it": "essere : fossi, fosse, fossimo, fossero",
+       "fr": "irrégulier"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Credo che, penso che + subjonctif, alors que le français emploie l’indicatif : credo che me l’abbia detto sua sorella.",
+    "Au présent, les trois personnes du singulier sont identiques : on ajoute souvent le pronom sujet (che io sappia, che lei decida).",
+    "Après un verbe principal au passé ou au conditionnel, le subjonctif passe à l’imparfait : vorrebbe che invitassimo.",
+    "À l’oral, l’indicatif remplace parfois le subjonctif ; à l’écrit, la forme au subjonctif reste la référence."
+   ],
+   "exemples": [
+    {
+     "source": "N64-S03",
+     "cible": {
+      "it": "credo che me l’abbia detto sua sorella",
+      "fr": "je crois que c'est sa sœur qui me l'a dit"
+     },
+     "commentaire": "Credo che + subjonctif passé ; indicatif en français.",
+     "it": "Non ricordo, credo che me l’abbia detto sua sorella qualche giorno fa, o forse l’ho saputo al lavoro da qualche collega.",
+     "fr": "Je ne me souviens pas, je crois que c'est sa sœur qui me l'a dit il y a quelques jours, ou peut-être que je l'ai appris au travail par un collègue."
+    },
+    {
+     "source": "N64-S04",
+     "cible": {
+      "it": "Bisogna che lo dica subito a Carla, a meno che non lo sappia già",
+      "fr": "Il faut que je le dise tout de suite à Carla, à moins qu'elle ne le sache déjà"
+     },
+     "commentaire": "Bisogna che ; a meno che… non.",
+     "it": "Bisogna che lo dica subito a Carla, a meno che non lo sappia già...",
+     "fr": "Il faut que je le dise tout de suite à Carla, à moins qu'elle ne le sache déjà..."
+    },
+    {
+     "source": "N64-S07",
+     "cible": {
+      "it": "io preferisco che decida lei",
+      "fr": "je préfère que ce soit elle qui décide"
+     },
+     "commentaire": "Préférence + subjonctif.",
+     "it": "E poi io preferisco che decida lei a chi e quando annunciare la buona notizia.",
+     "fr": "Et puis je préfère que ce soit elle qui décide à qui et quand annoncer la bonne nouvelle."
+    },
+    {
+     "source": "N64-T01",
+     "cible": {
+      "it": "bisogna che andiamo a trovarla",
+      "fr": "il faut que nous allions la voir"
+     },
+     "commentaire": "Andiamo : même forme qu’au présent de l’indicatif.",
+     "it": "Linda ha appena partorito: bisogna che andiamo a trovarla.",
+     "fr": "Linda vient d'accoucher : il faut que nous allions la voir."
+    },
+    {
+     "source": "N64-T04",
+     "cible": {
+      "it": "è possibile che abbiano dimenticato l’appuntamento",
+      "fr": "il est possible qu'ils aient oublié le rendez-vous"
+     },
+     "commentaire": "È possibile che + subjonctif passé.",
+     "it": "Se non sono ancora arrivati, è possibile che abbiano dimenticato l’appuntamento.",
+     "fr": "S'ils ne sont pas encore arrivés, il est possible qu'ils aient oublié le rendez-vous."
+    },
+    {
+     "source": "N65-S01",
+     "cible": {
+      "it": "Non vedo l’ora che venga ottobre e che cominci l’università",
+      "fr": "J'ai hâte qu'on soit en octobre et que l'université commence"
+     },
+     "commentaire": "Non vedo l’ora che : venga, cominci.",
+     "it": "Non vedo l’ora che venga ottobre e che cominci l’università!",
+     "fr": "J'ai hâte qu'on soit en octobre et que l'université commence !"
+    },
+    {
+     "source": "N71-S02",
+     "cible": {
+      "it": "Ho sempre pensato che fosse un posto da vecchi",
+      "fr": "J'ai toujours pensé que c'était un endroit pour les vieux"
+     },
+     "commentaire": "Verbe principal au passé : subjonctif imparfait.",
+     "it": "Davvero? Io non ci sono mai andata. Ho sempre pensato che fosse un posto da vecchi,",
+     "fr": "Vraiment ? Moi, je n'y suis jamais allée. J'ai toujours pensé que c'était un endroit pour les vieux,"
+    },
+    {
+     "source": "N71-T01",
+     "cible": {
+      "it": "Non sapevamo che Sandra fosse tua sorella",
+      "fr": "Nous ne savions pas que Sandra était ta sœur"
+     },
+     "commentaire": "Non sapere che + subjonctif.",
+     "it": "Non sapevamo che Sandra fosse tua sorella.",
+     "fr": "Nous ne savions pas que Sandra était ta sœur."
+    },
+    {
+     "source": "N71-S13",
+     "cible": {
+      "it": "Mi piacerebbe che la prossima volta veniste anche tu e Massimo",
+      "fr": "J'aimerais que la prochaine fois, Massimo et toi veniez aussi"
+     },
+     "commentaire": "Conditionnel → subjonctif imparfait.",
+     "it": "Mi piacerebbe che la prossima volta veniste anche tu e Massimo.",
+     "fr": "J'aimerais que la prochaine fois, Massimo et toi veniez aussi."
+    },
+    {
+     "source": "N73-S07",
+     "cible": {
+      "it": "vorrebbe che invitassimo anche qualche sua amica",
+      "fr": "voudrait que nous invitions aussi quelques-unes de ses amies"
+     },
+     "commentaire": "Même règle : invitassimo.",
+     "it": "E poi sua sorella vorrebbe che invitassimo anche qualche sua amica, così non si annoia e si diverte anche lei.",
+     "fr": "Et puis sa sœur voudrait que nous invitions aussi quelques-unes de ses amies, comme ça elle ne s'ennuie pas et elle s'amuse elle aussi."
+    },
+    {
+     "source": "N68-S04",
+     "cible": {
+      "it": "Non vedevo l’ora che cambiasse gestione e che riaprisse!",
+      "fr": "J'avais hâte qu'il change de gérance et qu'il rouvre !"
+     },
+     "commentaire": "Passé → cambiasse, riaprisse.",
+     "it": "Non vedevo l’ora che cambiasse gestione e che riaprisse!",
+     "fr": "J'avais hâte qu'il change de gérance et qu'il rouvre !"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « Je crois qu’elle le sait déjà » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Credo che lo sappia già.",
+      "fr": "Je crois qu’elle le sait déjà."
+     },
+     {
+      "id": "choix-2",
+      "it": "Credo che lo sa già.",
+      "fr": "indicatif : fréquent à l’oral, déconseillé à l’écrit"
+     },
+     {
+      "id": "choix-3",
+      "it": "Credo che lo sapesse già.",
+      "fr": "Je crois qu’elle le savait déjà."
+     }
+    ],
+    "bonne_reponse": "choix-1",
+    "explication": "Après credo che, on emploie le subjonctif ; credo est au présent, donc subjonctif présent : sappia.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Je crois qu’elle le sait déjà » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Credo che lo sappia già.",
+       "fr": "Je crois qu’elle le sait déjà."
+      },
+      {
+       "id": "choix-2",
+       "it": "Credo che lo sa già.",
+       "fr": "indicatif : fréquent à l’oral, déconseillé à l’écrit"
+      },
+      {
+       "id": "choix-3",
+       "it": "Credo che lo sapesse già.",
+       "fr": "Je crois qu’elle le savait déjà."
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Après credo che, on emploie le subjonctif ; credo est au présent, donc subjonctif présent : sappia.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "« Sa sœur voudrait que nous invitions aussi quelques amies. » Quelle forme convient ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "vorrebbe che inviteremo",
+       "fr": "forme incorrecte"
+      },
+      {
+       "id": "choix-2",
+       "it": "vorrebbe che invitassimo",
+       "fr": "voudrait que nous invitions"
+      },
+      {
+       "id": "choix-3",
+       "it": "vorrebbe che invitiamo",
+       "fr": "temps déconseillé après un conditionnel"
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Après un conditionnel (vorrebbe), on emploie le subjonctif imparfait : invitassimo.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-0642",
+     "mot": "credere",
+     "fr": "croire"
+    },
+    {
+     "id": "vocab-1714",
+     "mot": "pensare",
+     "fr": "penser"
+    },
+    {
+     "id": "vocab-0304",
+     "mot": "bisognare",
+     "fr": "falloir"
+    },
+    {
+     "id": "vocab-2370",
+     "mot": "sperare",
+     "fr": "espérer"
+    },
+    {
+     "id": "vocab-0851",
+     "mot": "essere",
+     "fr": "être ; (passif, auxiliaire)"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Congiuntivo",
+     "url": "https://www.treccani.it/enciclopedia/congiuntivo_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Presente, congiuntivo",
+     "url": "https://www.treccani.it/enciclopedia/congiuntivo-presente_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Imperfetto, congiuntivo",
+     "url": "https://www.treccani.it/enciclopedia/congiuntivo-imperfetto_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G26",
+    "G30"
+   ],
+   "pour_aller_plus_loin": "Le subjonctif imparfait sert aussi dans l’hypothèse avec se (fiche G33) ; le subjonctif présent fournit l’impératif de politesse (fiche G34).",
+   "synthese": {
+    "reperes": [
+     "Opinion, volonté, nécessité, possibilité, attente + subjonctif.",
+     "Principale au présent → subjonctif présent ; au passé ou au conditionnel → imparfait."
+    ],
+    "lignes": [
+     {
+      "usage": "Nécessité",
+      "exemple": {
+       "it": "Bisogna che andiamo a trovarla.",
+       "fr": "Il faut que nous allions la voir."
+      }
+     },
+     {
+      "usage": "Opinion",
+      "exemple": {
+       "it": "Credo che me l’abbia detto sua sorella.",
+       "fr": "Je crois que c’est sa sœur qui me l’a dit."
+      }
+     },
+     {
+      "usage": "Après un conditionnel",
+      "exemple": {
+       "it": "Vorrebbe che invitassimo qualche amica.",
+       "fr": "Elle voudrait que nous invitions quelques amies."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N64",
+    "N65",
+    "N71",
+    "N73",
+    "N68"
+   ]
+  },
+  {
+   "id": "G33",
+   "ordre": 33,
+   "titre": "L’hypothèse avec se",
+   "famille": "Futur, conditionnel, subjonctif, impératif",
+   "niveau": "avancé",
+   "objectif": "Construire une phrase avec se pour une condition réelle, possible ou non réalisée.",
+   "explication": "Si la condition est réelle, se est suivi de l’indicatif (présent ou futur) : se il treno arriva in ritardo, correremo. Si elle est seulement possible ou contraire à la réalité présente, se est suivi du subjonctif imparfait et la conséquence est au conditionnel présent : se potessi, andrei. Pour une condition non réalisée dans le passé, se est suivi du subjonctif plus-que-parfait (avessi saputo) et la conséquence est au conditionnel passé : ci sarei andata. Là où le français dit « si je pouvais » (imparfait), l’italien dit se potessi (subjonctif).",
+   "constructions": [
+    {
+     "it": "Se potessi andrei via con lui.",
+     "fr": "Si je pouvais, je partirais avec lui."
+    },
+    {
+     "it": "Se l’avessi saputo ci sarei andata.",
+     "fr": "Si je l’avais su, j’y serais allée."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Les trois cas.",
+     "formes": [
+      {
+       "it": "se + indicatif → indicatif",
+       "fr": "réel : se il treno arriva in ritardo, correremo"
+      },
+      {
+       "it": "se + subjonctif imparfait → conditionnel présent",
+       "fr": "possible ou irréel présent : se potessi, andrei"
+      },
+      {
+       "it": "se + subjonctif plus-que-parfait → conditionnel passé",
+       "fr": "irréel passé : se l’avessi saputo, ci sarei andata"
+      },
+      {
+       "it": "se + plus-que-parfait du subj. → conditionnel présent",
+       "fr": "mélange : se avessi lavorato in campagna, sapresti"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Jamais de conditionnel après se : se potessi, et non « se potrei ».",
+    "Le français « si + imparfait » correspond à se + subjonctif imparfait : si je vivais → se vivessi.",
+    "À l’oral familier, on entend parfois l’imparfait de l’indicatif (se lo sapevo, venivo) ; à l’écrit, la forme au subjonctif reste la référence.",
+    "Sapessi… ! seul exprime l’admiration : Sapessi quanto è bella ! (si tu savais comme elle est belle !)."
+   ],
+   "exemples": [
+    {
+     "source": "N38-T02",
+     "cible": {
+      "it": "Se il treno arriva in ritardo, correremo",
+      "fr": "Si le train arrive en retard, nous courrons"
+     },
+     "commentaire": "Condition réelle : indicatif.",
+     "it": "Se il treno arriva in ritardo, correremo nei sottopassaggi da un binario all’altro.",
+     "fr": "Si le train arrive en retard, nous courrons dans les passages souterrains d'un quai à l'autre."
+    },
+    {
+     "source": "N100-T04",
+     "cible": {
+      "it": "Se potessi andrei via con lui",
+      "fr": "Si je pouvais, je partirais avec lui"
+     },
+     "commentaire": "Subjonctif imparfait + conditionnel présent.",
+     "it": "Se potessi andrei via con lui ma non credo che il mio datore di lavoro mi lascerà andare in ferie proprio in quel periodo.",
+     "fr": "Si je pouvais, je partirais avec lui, mais je ne crois pas que mon employeur me laissera partir en congé justement à cette période."
+    },
+    {
+     "source": "N85-S05",
+     "cible": {
+      "it": "Se mangiassi tutto quello che mi fa gola peserei cento chili!",
+      "fr": "Si je mangeais tout ce qui me fait envie, je pèserais cent kilos !"
+     },
+     "commentaire": "Mangiassi → peserei.",
+     "it": "Sai, sono piuttosto goloso e ho tendenza a ingrassare. Se mangiassi tutto quello che mi fa gola peserei cento chili!",
+     "fr": "Tu sais, je suis plutôt gourmand et j'ai tendance à grossir. Si je mangeais tout ce qui me fait envie, je pèserais cent kilos !"
+    },
+    {
+     "source": "N86-S13",
+     "cible": {
+      "it": "se ci vivessi ci starei benissimo",
+      "fr": "si j'y vivais, je m'y plairais beaucoup"
+     },
+     "commentaire": "Vivessi → starei.",
+     "it": "In ogni caso, se ci vivessi ci starei benissimo.",
+     "fr": "En tout cas, si j'y vivais, je m'y plairais beaucoup."
+    },
+    {
+     "source": "N89-S05",
+     "cible": {
+      "it": "Se le proponessi un cambiamento nel suo impiego lei sarebbe d’accordo?",
+      "fr": "Si je vous proposais un changement de poste, seriez-vous d'accord ?"
+     },
+     "commentaire": "Hypothèse polie.",
+     "it": "Se le proponessi un cambiamento nel suo impiego lei sarebbe d’accordo?",
+     "fr": "Si je vous proposais un changement de poste, seriez-vous d'accord ?"
+    },
+    {
+     "source": "N91-S07",
+     "cible": {
+      "it": "Se vivessimo ancora in condominio non avremmo il giardino",
+      "fr": "Si nous vivions encore en immeuble, nous n'aurions pas de jardin"
+     },
+     "commentaire": "Contraire à la réalité présente.",
+     "it": "E si litigava sempre coi vicini... Se vivessimo ancora in condominio non avremmo il giardino e io non avrei la mia stanza per dipingere.",
+     "fr": "Et on se disputait toujours avec les voisins... Si nous vivions encore en immeuble, nous n'aurions pas de jardin et je n'aurais pas ma pièce pour peindre."
+    },
+    {
+     "source": "N86-S08",
+     "cible": {
+      "it": "Se l’avessi saputo ci sarei andata anche l’anno scorso!",
+      "fr": "Si je l'avais su, j'y serais allée aussi l'an dernier !"
+     },
+     "commentaire": "Irréel passé.",
+     "it": "Se l’avessi saputo ci sarei andata anche l’anno scorso!",
+     "fr": "Si je l'avais su, j'y serais allée aussi l'an dernier !"
+    },
+    {
+     "source": "N86-T05",
+     "cible": {
+      "it": "Se avessi saputo che andavate in gita, ci sarei venuto anch’io.",
+      "fr": "Si j'avais su que vous partiez en sortie, je serais venu moi aussi."
+     },
+     "commentaire": "Avessi saputo → sarei venuto.",
+     "it": "Se avessi saputo che andavate in gita, ci sarei venuto anch’io.",
+     "fr": "Si j'avais su que vous partiez en sortie, je serais venu moi aussi."
+    },
+    {
+     "source": "N88-S04",
+     "cible": {
+      "it": "se non avessimo letto il giornale per caso al bar, non l’avremmo saputo",
+      "fr": "si nous n'avions pas lu le journal par hasard au café, nous ne l'aurions pas su"
+     },
+     "commentaire": "Irréel passé à la forme négative.",
+     "it": "Del resto anche questa volta, se non avessimo letto il giornale per caso al bar, non l’avremmo saputo.",
+     "fr": "D'ailleurs, cette fois encore, si nous n'avions pas lu le journal par hasard au café, nous ne l'aurions pas su."
+    },
+    {
+     "source": "N86-S14",
+     "cible": {
+      "it": "se avessi davvero lavorato in campagna sapresti che è durissimo",
+      "fr": "si tu avais vraiment travaillé à la campagne, tu saurais que c'est très dur"
+     },
+     "commentaire": "Condition passée, conséquence présente.",
+     "it": "Invece sei sempre stata cittadina, e se avessi davvero lavorato in campagna sapresti che è durissimo!",
+     "fr": "Mais tu as toujours été citadine, et si tu avais vraiment travaillé à la campagne, tu saurais que c'est très dur !"
+    },
+    {
+     "source": "N61-S02",
+     "cible": {
+      "it": "Sapessi quanto è bella!",
+      "fr": "Si tu savais comme elle est belle !"
+     },
+     "commentaire": "Exclamation sans se.",
+     "it": "Non l’hai mai vista? Sapessi quanto è bella!",
+     "fr": "Tu ne l'as jamais vue ? Si tu savais comme elle est belle !"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Comment dire « Si je pouvais, je partirais avec lui » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Se potrei andrei via con lui.",
+      "fr": "forme incorrecte : pas de conditionnel après se"
+     },
+     {
+      "id": "choix-2",
+      "it": "Se potevo andrei via con lui.",
+      "fr": "calque du français, incorrect en italien standard"
+     },
+     {
+      "id": "choix-3",
+      "it": "Se potessi andrei via con lui.",
+      "fr": "Si je pouvais, je partirais avec lui."
+     }
+    ],
+    "bonne_reponse": "choix-3",
+    "explication": "Hypothèse sur le présent : se + subjonctif imparfait, conséquence au conditionnel présent.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Si je pouvais, je partirais avec lui » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Se potrei andrei via con lui.",
+       "fr": "forme incorrecte : pas de conditionnel après se"
+      },
+      {
+       "id": "choix-2",
+       "it": "Se potevo andrei via con lui.",
+       "fr": "calque du français, incorrect en italien standard"
+      },
+      {
+       "id": "choix-3",
+       "it": "Se potessi andrei via con lui.",
+       "fr": "Si je pouvais, je partirais avec lui."
+      }
+     ],
+     "bonne_reponse": "choix-3",
+     "explication": "Hypothèse sur le présent : se + subjonctif imparfait, conséquence au conditionnel présent.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Comment dire « Si je l’avais su, j’y serais allée » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Se l’avessi saputo ci sarei andata.",
+       "fr": "Si je l’avais su, j’y serais allée."
+      },
+      {
+       "id": "choix-2",
+       "it": "Se l’avrei saputo ci sarei andata.",
+       "fr": "forme incorrecte : pas de conditionnel après se"
+      },
+      {
+       "id": "choix-3",
+       "it": "Se lo sapessi ci andrei.",
+       "fr": "Si je le savais, j’y irais."
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "Irréel passé : se + subjonctif plus-que-parfait, conséquence au conditionnel passé.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-1840",
+     "mot": "potere",
+     "fr": "pouvoir"
+    },
+    {
+     "id": "vocab-2177",
+     "mot": "sapere",
+     "fr": "savoir"
+    },
+    {
+     "id": "vocab-2704",
+     "mot": "vivere",
+     "fr": "vivre"
+    },
+    {
+     "id": "vocab-0851",
+     "mot": "essere",
+     "fr": "être ; (passif, auxiliaire)"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Periodo ipotetico",
+     "url": "https://www.treccani.it/enciclopedia/periodo-ipotetico_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Periodo ipotetico",
+     "url": "https://www.treccani.it/enciclopedia/periodo-ipotetico_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G31",
+    "G32"
+   ],
+   "pour_aller_plus_loin": "Magari + subjonctif imparfait exprime un souhait : magari fosse vero ! (si seulement c’était vrai !).",
+   "synthese": {
+    "reperes": [
+     "Réel : se + indicatif. Possible : se + subj. imparfait → conditionnel.",
+     "Irréel passé : se + subj. plus-que-parfait → conditionnel passé."
+    ],
+    "lignes": [
+     {
+      "usage": "Réel",
+      "exemple": {
+       "it": "Se il treno arriva in ritardo, correremo.",
+       "fr": "Si le train arrive en retard, nous courrons."
+      }
+     },
+     {
+      "usage": "Possible",
+      "exemple": {
+       "it": "Se potessi andrei via con lui.",
+       "fr": "Si je pouvais, je partirais avec lui."
+      }
+     },
+     {
+      "usage": "Irréel passé",
+      "exemple": {
+       "it": "Se l’avessi saputo ci sarei andata.",
+       "fr": "Si je l’avais su, j’y serais allée."
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N38",
+    "N100",
+    "N85",
+    "N86",
+    "N89",
+    "N91",
+    "N88",
+    "N61"
+   ]
+  },
+  {
+   "id": "G34",
+   "ordre": 34,
+   "titre": "L’impératif : tu, Lei, noi, voi",
+   "famille": "Futur, conditionnel, subjonctif, impératif",
+   "niveau": "intermédiaire",
+   "objectif": "Donner un ordre, un conseil ou une indication en tutoyant ou en vouvoyant.",
+   "explication": "À tu, les verbes en -are se terminent en -a (guarda, scusa), ceux en -ere et -ire en -i (prendi, senti, vieni). À noi et à voi, on reprend le présent (andiamo, sbrighiamoci, prendete, copiate). Pour vouvoyer avec Lei, on emploie le subjonctif présent : scusi, senta, guardi, prenda, vada, venga, faccia, sia. La négation à tu se fait avec non + infinitif : non esagerare. Les pronoms se soudent au verbe pour tu, noi et voi (siediti, ascoltami, dimmi), mais se placent devant avec Lei (si accomodi, mi dica).",
+   "constructions": [
+    {
+     "it": "Vieni, siediti qui e ascoltami.",
+     "fr": "Viens, assieds-toi ici et écoute-moi. Tutoiement."
+    },
+    {
+     "it": "Si accomodi, mi dica.",
+     "fr": "Installez-vous, je vous écoute. Vouvoiement."
+    }
+   ],
+   "formation": [
+    {
+     "texte": "Tu et Lei.",
+     "formes": [
+      {
+       "it": "scusa / scusi",
+       "fr": "excuse-moi / excusez-moi"
+      },
+      {
+       "it": "senti / senta",
+       "fr": "écoute / écoutez"
+      },
+      {
+       "it": "prendi / prenda",
+       "fr": "prends / prenez"
+      },
+      {
+       "it": "vieni / venga ; va’ / vada",
+       "fr": "viens / venez ; va / allez"
+      },
+      {
+       "it": "non esagerare / non esageri",
+       "fr": "n’exagère pas / n’exagérez pas"
+      }
+     ]
+    },
+    {
+     "texte": "Noi et voi.",
+     "formes": [
+      {
+       "it": "andiamo, sbrighiamoci",
+       "fr": "allons-y, dépêchons-nous"
+      },
+      {
+       "it": "prendete, copiate",
+       "fr": "prenez, recopiez (plusieurs personnes)"
+      }
+     ]
+    }
+   ],
+   "pieges": [
+    "Scusa / scusi, guarda / guardi : à tu, -are donne -a ; à Lei, -i. Pour -ere et -ire, c’est l’inverse : prendi / prenda.",
+    "Négation à tu : non + infinitif (non fare paura), jamais « non fa’ ».",
+    "Après va’, fa’, da’, di’, sta’, la consonne du pronom se double : dimmi, dammi, fammi.",
+    "Avec Lei, le pronom se place devant : non si preoccupi, mi dica."
+   ],
+   "exemples": [
+    {
+     "source": "N3-S01",
+     "cible": {
+      "it": "Scusa, questo posto è libero?",
+      "fr": "Excuse-moi, cette place est libre ?"
+     },
+     "commentaire": "Tutoiement : scusa.",
+     "it": "Scusa, questo posto è libero?",
+     "fr": "Excuse-moi, cette place est libre ?"
+    },
+    {
+     "source": "N4-S05",
+     "cible": {
+      "it": "Scusi, sono molto stanca",
+      "fr": "Excusez-moi, je suis très fatiguée"
+     },
+     "commentaire": "Vouvoiement : scusi.",
+     "it": "Scusi, sono molto stanca, c’è l’ascensore?",
+     "fr": "Excusez-moi, je suis très fatiguée, il y a un ascenseur ?"
+    },
+    {
+     "source": "N29-S10",
+     "cible": {
+      "it": "Prendi viale Cavour",
+      "fr": "Prends le boulevard Cavour"
+     },
+     "commentaire": "Prendere → prendi (tu).",
+     "it": "Prendi viale Cavour, la via alberata di fronte alla fontana, e continua sempre dritto per un chilometro.",
+     "fr": "Prends le boulevard Cavour, l'avenue bordée d'arbres en face de la fontaine, et continue tout droit pendant un kilomètre."
+    },
+    {
+     "source": "N35-S09",
+     "cible": {
+      "it": "Vada dritto per cinquanta metri",
+      "fr": "Allez tout droit pendant cinquante mètres"
+     },
+     "commentaire": "Andare → vada (Lei).",
+     "it": "Vada dritto per cinquanta metri e la seconda traversa a sinistra è la nostra via.",
+     "fr": "Allez tout droit pendant cinquante mètres, et la deuxième rue à gauche, c'est notre rue."
+    },
+    {
+     "source": "N35-S12",
+     "cible": {
+      "it": "Venga quando vuole, ma faccia attenzione e sia prudente",
+      "fr": "Venez quand vous voulez, mais faites attention et soyez prudent"
+     },
+     "commentaire": "Venga, faccia, sia : formes du subjonctif.",
+     "it": "Venga quando vuole, ma faccia attenzione e sia prudente, mi raccomando!",
+     "fr": "Venez quand vous voulez, mais faites attention et soyez prudent, surtout !"
+    },
+    {
+     "source": "N33-S09",
+     "cible": {
+      "it": "Vieni, siediti qui e ascoltami",
+      "fr": "Viens, assieds-toi ici et écoute-moi"
+     },
+     "commentaire": "Pronoms soudés à tu.",
+     "it": "Ma certo! Vieni, siediti qui e ascoltami.",
+     "fr": "Mais bien sûr ! Viens, assieds-toi ici et écoute-moi."
+    },
+    {
+     "source": "N33-S01",
+     "cible": {
+      "it": "Si accomodi, venga pure avanti. Entri, mi dica.",
+      "fr": "Installez-vous, avancez, je vous en prie. Entrez, je vous écoute."
+     },
+     "commentaire": "Pronoms devant avec Lei.",
+     "it": "Si accomodi, venga pure avanti. Entri, mi dica.",
+     "fr": "Installez-vous, avancez, je vous en prie. Entrez, je vous écoute."
+    },
+    {
+     "source": "N29-S07",
+     "cible": {
+      "it": "non esagerare! Non fare paura alla signorina!",
+      "fr": "n'exagère pas ! Ne fais pas peur à la demoiselle !"
+     },
+     "commentaire": "Négation à tu : non + infinitif.",
+     "it": "Senti, non esagerare! Non fare paura alla signorina!",
+     "fr": "Écoute, n'exagère pas ! Ne fais pas peur à la demoiselle !"
+    },
+    {
+     "source": "N44-S12",
+     "cible": {
+      "it": "Non si preoccupi",
+      "fr": "Ne vous inquiétez pas"
+     },
+     "commentaire": "Négation avec Lei.",
+     "it": "Non si preoccupi: molti nostri clienti che avevano abbandonato ogni attività fisica qui da noi l’hanno ripresa.",
+     "fr": "Ne vous inquiétez pas : beaucoup de nos clients qui avaient abandonné toute activité physique l'ont reprise chez nous."
+    },
+    {
+     "source": "N36-T04",
+     "cible": {
+      "it": "Sbrighiamoci",
+      "fr": "Dépêchons-nous"
+     },
+     "commentaire": "Noi + pronom soudé.",
+     "it": "Sbrighiamoci, se no arriveremo quando il treno sarà partito!",
+     "fr": "Dépêchons-nous, sinon nous arriverons quand le train sera parti !"
+    },
+    {
+     "source": "N34-S02",
+     "cible": {
+      "it": "Prendete il quaderno e la penna e copiate",
+      "fr": "Prenez votre cahier et votre stylo et recopiez"
+     },
+     "commentaire": "Voi : la maîtresse parle à la classe.",
+     "it": "Prendete il quaderno e la penna e copiate quello che ho scritto alla lavagna:",
+     "fr": "Prenez votre cahier et votre stylo et recopiez ce que j'ai écrit au tableau :"
+    },
+    {
+     "source": "N46-S02",
+     "cible": {
+      "it": "Dimmi pure",
+      "fr": "Vas-y"
+     },
+     "commentaire": "Di’ + mi → dimmi.",
+     "it": "Dimmi pure, cosa volevi chiedermi?",
+     "fr": "Vas-y, qu'est-ce que tu voulais me demander ?"
+    }
+   ],
+   "exercice": {
+    "type": "qcm",
+    "consigne": "Vous tutoyez quelqu’un. Comment dire « N’exagère pas ! » ?",
+    "options": [
+     {
+      "id": "choix-1",
+      "it": "Non esagerare!",
+      "fr": "N’exagère pas !"
+     },
+     {
+      "id": "choix-2",
+      "it": "Non esageri!",
+      "fr": "N’exagérez pas ! (Lei)"
+     },
+     {
+      "id": "choix-3",
+      "it": "Non esagera!",
+      "fr": "forme incorrecte"
+     }
+    ],
+    "bonne_reponse": "choix-1",
+    "explication": "À tu, l’impératif négatif se forme avec non + infinitif.",
+    "origine": "exercice créé pour cette fiche",
+    "affichage": {
+     "fr_options": "à révéler avec le corrigé"
+    }
+   },
+   "exercices": [
+    {
+     "type": "qcm",
+     "consigne": "Vous tutoyez quelqu’un. Comment dire « N’exagère pas ! » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Non esagerare!",
+       "fr": "N’exagère pas !"
+      },
+      {
+       "id": "choix-2",
+       "it": "Non esageri!",
+       "fr": "N’exagérez pas ! (Lei)"
+      },
+      {
+       "id": "choix-3",
+       "it": "Non esagera!",
+       "fr": "forme incorrecte"
+      }
+     ],
+     "bonne_reponse": "choix-1",
+     "explication": "À tu, l’impératif négatif se forme avec non + infinitif.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    },
+    {
+     "type": "qcm",
+     "consigne": "Vous vouvoyez un passant. Comment dire « Prenez celle de droite » ?",
+     "options": [
+      {
+       "id": "choix-1",
+       "it": "Prendi quello di destra.",
+       "fr": "Prends celle de droite. (tu)"
+      },
+      {
+       "id": "choix-2",
+       "it": "Prenda quello di destra.",
+       "fr": "Prenez celle de droite."
+      },
+      {
+       "id": "choix-3",
+       "it": "Prende quello di destra.",
+       "fr": "Il prend celle de droite."
+      }
+     ],
+     "bonne_reponse": "choix-2",
+     "explication": "Avec Lei, l’impératif reprend le subjonctif présent : prenda.",
+     "origine": "exercice créé pour cette fiche",
+     "affichage": {
+      "fr_options": "à révéler avec le corrigé"
+     }
+    }
+   ],
+   "vocabulaire": [
+    {
+     "id": "vocab-2232",
+     "mot": "scusare",
+     "fr": "excuser ; s'excuser"
+    },
+    {
+     "id": "vocab-1854",
+     "mot": "prendere",
+     "fr": "prendre"
+    },
+    {
+     "id": "vocab-1094",
+     "mot": "guardare",
+     "fr": "regarder"
+    },
+    {
+     "id": "vocab-2261",
+     "mot": "sentire",
+     "fr": "entendre ; se sentir (sentirsi) ; se sentir"
+    },
+    {
+     "id": "vocab-2650",
+     "mot": "venire",
+     "fr": "venir"
+    }
+   ],
+   "sources": [
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "Enciclopedia dell’Italiano — Imperativo",
+     "url": "https://www.treccani.it/enciclopedia/imperativo_(Enciclopedia-dell'Italiano)/",
+     "consulte_le": "2026-12-01"
+    },
+    {
+     "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+     "titre": "La grammatica italiana — Imperativo",
+     "url": "https://www.treccani.it/enciclopedia/imperativo_(La-grammatica-italiana)/",
+     "consulte_le": "2026-12-01"
+    }
+   ],
+   "prerequis": [
+    "G02",
+    "G20",
+    "G32"
+   ],
+   "pour_aller_plus_loin": "Pronoms groupés soudés à l’impératif (portacelo, dammela) : voir la fiche G20.",
+   "synthese": {
+    "reperes": [
+     "Tu : -a (-are), -i (-ere, -ire) ; Lei : subjonctif présent.",
+     "Négation à tu : non + infinitif ; pronoms soudés sauf avec Lei."
+    ],
+    "lignes": [
+     {
+      "usage": "Tutoiement",
+      "exemple": {
+       "it": "Prendi viale Cavour.",
+       "fr": "Prends le boulevard Cavour."
+      }
+     },
+     {
+      "usage": "Vouvoiement",
+      "exemple": {
+       "it": "Vada dritto per cinquanta metri.",
+       "fr": "Allez tout droit pendant cinquante mètres."
+      }
+     },
+     {
+      "usage": "Négation à tu",
+      "exemple": {
+       "it": "Non esagerare!",
+       "fr": "N’exagère pas !"
+      }
+     }
+    ]
+   },
+   "lecons": [
+    "N3",
+    "N4",
+    "N29",
+    "N35",
+    "N33",
+    "N44",
+    "N36",
+    "N34",
+    "N46"
    ]
   }
  ],
