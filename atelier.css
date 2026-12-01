@@ -16,6 +16,8 @@
 .atelier-settings{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:flex-end;padding-top:20px;border-top:3px solid #a2af9b}
 .atelier-settings label{display:flex;flex-direction:column;gap:5px;font-size:14px;color:var(--muted);min-width:0;max-width:100%}
 .atelier-settings select{color:var(--ink);font-size:16px;max-width:100%}
+.atelier-settings label.atelier-check{flex-direction:row;align-items:center;gap:8px;color:var(--ink);font-size:15px;min-height:44px}
+.atelier-check input{width:auto;margin:0;accent-color:#52664d}
 .atelier-available{margin:16px 0 0;color:var(--muted)}
 .atelier-available.is-error{color:#8a3b2e}
 .atelier-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
@@ -23,6 +25,7 @@
 .atelier button.atelier-primary:hover{background:#435640}
 .atelier-progress{display:flex;align-items:center;gap:14px;font-size:14px;color:var(--muted);margin-bottom:18px}
 .atelier-progress>span:first-child{white-space:nowrap}
+.atelier-context{margin:-8px 0 16px;font-size:14px;color:#3f5a3a;background:#f1f3ed;border-radius:8px;padding:6px 12px;display:inline-block}
 .atelier-bar{flex:1;height:6px;background:#e7e9e0;border-radius:6px;overflow:hidden}
 .atelier-bar>span{display:block;height:100%;background:#7d9573;transition:width .2s}
 .atelier-prompt{font:22px/1.5 Georgia,serif;margin:4px 0 20px}
@@ -55,7 +58,22 @@ mark.atelier-missing{background:#f5e8bb}
 .atelier-review-list li{border-bottom:1px solid var(--line);padding:12px 0}
 .atelier-review-list p{margin:4px 0}
 .atelier-review-list .italian-audio{font-size:var(--italian-size,24px)}
+/* Lot 2 : activité Mots (cartes à retourner). */
+.atelier-card{background:var(--sage);border-radius:16px;padding:22px 24px;margin:0 0 18px;text-align:center}
+.atelier-card .atelier-prompt{margin:4px 0 0}
+.atelier-card-hint{margin:8px 0 0;font-size:14px;color:var(--muted);font-style:italic}
+.atelier-word .atelier-actions{justify-content:center}
+.atelier-example{margin:14px 0;padding-top:10px;border-top:1px solid var(--line)}
+.atelier-example .eyebrow{margin-bottom:4px}
+.atelier-example p{margin:4px 0}
+.atelier-example .fr{font:18px/1.5 Georgia,serif}
+.atelier-register{margin:6px 0}
+.atelier-register .pill{display:inline-block;background:var(--lavender);border-radius:6px;padding:3px 9px;font-size:12px;color:var(--ink)}
+.atelier-caution{background:#fff4df;border-left:3px solid #a97930;padding:8px 12px;font-size:14px;border-radius:0 8px 8px 0}
+.atelier-usage{font-size:15px}
+.atelier-review-list .fr{font:18px/1.5 Georgia,serif;margin:2px 0 4px}
 @media(max-width:700px){
+  .atelier-card{padding:16px}
   .atelier .panel{padding:16px}
   .atelier-activities{grid-template-columns:1fr}
   .atelier-settings{flex-direction:column;align-items:stretch}
