@@ -16351,5 +16351,456 @@
     "consulte_le": "2026-12-01"
    }
   ]
+ },
+ "comparaison_francais": {
+  "titre": "L’italien quand on parle français",
+  "accroche": "Ce qui marche comme en français, les pièges, et ce qui est vraiment nouveau.",
+  "description": "Une vue d’ensemble pour s’appuyer sur le français là où il aide, et se méfier de lui là où il trompe.",
+  "en_bref": [
+   "L’italien et le français descendent tous deux du latin. Leur grammaire a la même charpente : le même ordre des mots, des noms masculins et féminins, des articles, des temps qui se répondent presque un à un.",
+   "Un francophone comprend donc vite comment une phrase italienne est construite. La difficulté est ailleurs : sur quelques points précis, l’intuition française conduit à une forme fausse."
+  ],
+  "groupes": [
+   {
+    "symbole": "✅",
+    "titre": "Pareil",
+    "texte": "on peut s’appuyer sur le français."
+   },
+   {
+    "symbole": "⚠️",
+    "titre": "Proche, mais piégeux",
+    "texte": "ça ressemble, mais la règle diffère."
+   },
+   {
+    "symbole": "🆕",
+    "titre": "Nouveau",
+    "texte": "n’existe pas en français."
+   }
+  ],
+  "pareil": [
+   {
+    "texte": "L’ordre des mots : sujet, verbe, complément.",
+    "fiches": [
+     "G01",
+     "G03"
+    ]
+   },
+   {
+    "texte": "Le genre des noms et l’accord de l’adjectif en genre et en nombre (le genre d’un nom ne correspond pas toujours au français).",
+    "fiches": [
+     "G05"
+    ]
+   },
+   {
+    "texte": "La négation avec « jamais », « plus », « rien », « personne » : *non… mai*, *non… più*, *non… niente*, *non… nessuno*.",
+    "fiches": [
+     "G04"
+    ]
+   },
+   {
+    "texte": "*ci* et *ne*, qui jouent le rôle de « y » et « en ».",
+    "fiches": [
+     "G21"
+    ]
+   },
+   {
+    "texte": "Le partage entre imparfait et passé composé : l’imparfait décrit le cadre, le passé composé fait avancer le récit.",
+    "fiches": [
+     "G26"
+    ]
+   },
+   {
+    "texte": "Le plus-que-parfait et le futur antérieur, y compris pour une supposition (« il aura oublié » : *si sarà dimenticato*).",
+    "fiches": [
+     "G27",
+     "G29"
+    ]
+   },
+   {
+    "texte": "L’accord du participe avec *essere*, comme avec « être ».",
+    "fiches": [
+     "G25"
+    ]
+   },
+   {
+    "texte": "« Faire faire » : *fare* + infinitif, sans préposition.",
+    "fiches": [
+     "G37"
+    ]
+   },
+   {
+    "texte": "Le passif avec *essere* et le recul des temps dans le discours rapporté au passé.",
+    "fiches": [
+     "G36",
+     "G42"
+    ]
+   }
+  ],
+  "pieges_themes": [
+   {
+    "titre": "La phrase",
+    "pieges": [
+     {
+      "fr": "« nous sommes portugais »",
+      "it": "*siamo portoghesi*",
+      "regle": "La terminaison du verbe indique la personne : on n’exprime le pronom sujet que pour insister ou opposer.",
+      "fiche": "G01",
+      "exemple": {
+       "it": "Siamo portoghesi e studiamo",
+       "fr": "Nous sommes portugais et nous étudions",
+       "source": "N8-S04"
+      }
+     },
+     {
+      "fr": "« vous », à une seule personne",
+      "it": "*Lei* + 3e personne",
+      "regle": "On vouvoie une personne avec *Lei* et le verbe à la 3e personne du singulier ; *voi* s’adresse à plusieurs personnes.",
+      "fiche": "G02",
+      "exemple": {
+       "it": "Lei è proprio fortunato",
+       "fr": "Vous avez vraiment de la chance",
+       "source": "N76-S15"
+      }
+     },
+     {
+      "fr": "« est-ce que cette place est libre ? »",
+      "it": "*questo posto è libero?*",
+      "regle": "« Est-ce que » n’a pas d’équivalent : l’intonation, et à l’écrit le point d’interrogation, suffisent.",
+      "fiche": "G03",
+      "exemple": {
+       "it": "questo posto è libero?",
+       "fr": "cette place est libre ?",
+       "source": "N3-S01"
+      }
+     }
+    ]
+   },
+   {
+    "titre": "Le nom, les pronoms, les prépositions",
+    "pieges": [
+     {
+      "fr": "« mon fournisseur », mais « ma sœur »",
+      "it": "*il mio fornitore*, mais *mia sorella*",
+      "regle": "Le possessif est précédé de l’article, sauf devant un nom de parenté au singulier sans adjectif.",
+      "fiche": "G09",
+      "exemple": {
+       "it": "il mio fornitore",
+       "fr": "mon fournisseur",
+       "source": "N20-S09"
+      }
+     },
+     {
+      "fr": "« je n’aime pas trop le cinéma »",
+      "it": "*non mi piace molto il cinema*",
+      "regle": "« Aimer » se dit le plus souvent avec *piacere*, « plaire » : la chose aimée est le sujet, la personne un complément (*mi*, *ti*, *gli*…).",
+      "fiche": "G16",
+      "exemple": {
+       "it": "Non mi piace molto il cinema.",
+       "fr": "Je n'aime pas trop le cinéma.",
+       "source": "N21-S03"
+      }
+     },
+     {
+      "fr": "« on travaille beaucoup »",
+      "it": "*si lavora molto*",
+      "regle": "« On » se dit *si* + verbe à la 3e personne. À ne pas confondre avec *se*, qui signifie « si » (condition).",
+      "fiche": "G22",
+      "exemple": {
+       "it": "si lavora molto",
+       "fr": "on travaille beaucoup",
+       "source": "N12-S04"
+      }
+     },
+     {
+      "fr": "« chez le médecin », « depuis dix ans »",
+      "it": "*dal dottore*, *da dieci anni*",
+      "regle": "*da* couvre plusieurs prépositions françaises : « chez », « depuis » (*abito a Milano da dieci anni*, N10-S02) et « par » au passif.",
+      "fiche": "prepositions",
+      "exemple": {
+       "it": "ho portato mio figlio dal dottore",
+       "fr": "j'ai emmené mon fils chez le médecin",
+       "source": "N32-S13"
+      }
+     }
+    ]
+   },
+   {
+    "titre": "Les temps",
+    "pieges": [
+     {
+      "fr": "« ça m’a plu », « j’ai été »",
+      "it": "*mi è piaciuta*, *sono stato*",
+      "regle": "*essere* sert d’auxiliaire à plus de verbes qu’en français : *piacere*, *costare*, *sembrare*, *essere* lui-même (*sono stato* : « j’ai été », souvent « je suis allé ») et tous les verbes pronominaux.",
+      "fiche": "G25",
+      "exemple": {
+       "it": "ci sono stato due anni fa per lavoro; mi è piaciuta moltissimo",
+       "fr": "j'y suis allé il y a deux ans pour le travail ; ça m'a énormément plu",
+       "source": "N37-S12"
+      }
+     },
+     {
+      "fr": "« je viens d’avoir »",
+      "it": "*ho appena avuto*",
+      "regle": "« Venir de » se dit avec *appena* (« à peine ») et le passé composé ; à l’imparfait, *avevo appena…* : « je venais de… ».",
+      "fiche": "G27",
+      "exemple": {
+       "it": "ho appena avuto una promozione",
+       "fr": "je viens d'avoir une promotion",
+       "source": "N52-S07"
+      }
+     },
+     {
+      "fr": "« j’étais sûre que vous me le diriez »",
+      "it": "*ero sicura che me l’avrebbe detto*",
+      "regle": "Pour un fait à venir vu du passé, l’italien emploie le conditionnel passé, là où le français emploie le conditionnel présent.",
+      "fiche": "G31",
+      "exemple": {
+       "it": "Ero sicura che me l’avrebbe detto",
+       "fr": "J'étais sûre que vous me le diriez",
+       "source": "N58-S09"
+      }
+     }
+    ]
+   },
+   {
+    "titre": "Les modes",
+    "pieges": [
+     {
+      "fr": "« je crois que c’est sa sœur qui me l’a dit »",
+      "it": "*credo che me l’abbia detto sua sorella*",
+      "regle": "Après les verbes d’opinion (*credo che*, *penso che*), la norme demande le subjonctif là où le français met l’indicatif. À l’oral, l’indicatif progresse : on l’entend aussi dans les leçons (*penso che è…*, N65-S17).",
+      "fiche": "G32",
+      "exemple": {
+       "it": "credo che me l’abbia detto sua sorella",
+       "fr": "je crois que c'est sa sœur qui me l'a dit",
+       "source": "N64-S03"
+      }
+     },
+     {
+      "fr": "« si j’étais née à la campagne, j’aurais pu… »",
+      "it": "*se fossi nata in campagna, avrei potuto…*",
+      "regle": "Pour une hypothèse irréelle, *se* est suivi du subjonctif (imparfait ou plus-que-parfait) là où le français met l’imparfait ou le plus-que-parfait de l’indicatif ; le conditionnel reste dans l’autre partie de la phrase.",
+      "fiche": "G33",
+      "exemple": {
+       "it": "se fossi nata in campagna avrei potuto",
+       "fr": "si j'étais née à la campagne, j'aurais pu",
+       "source": "N86-S12"
+      }
+     },
+     {
+      "fr": "« n’exagère pas ! »",
+      "it": "*non esagerare!*",
+      "regle": "À *tu*, la défense se forme avec *non* + infinitif.",
+      "fiche": "G34",
+      "exemple": {
+       "it": "non esagerare!",
+       "fr": "n'exagère pas !",
+       "source": "N29-S07"
+      }
+     }
+    ]
+   },
+   {
+    "titre": "Comparer, dire ce qu’il faut",
+    "pieges": [
+     {
+      "fr": "« plus souvent que moi »",
+      "it": "*più spesso di me*",
+      "regle": "Le « que » du comparatif se dit *di* devant un nom ou un pronom, et *che* entre deux adjectifs, deux verbes ou devant une préposition.",
+      "fiche": "G35",
+      "exemple": {
+       "it": "più spesso di me",
+       "fr": "plus souvent que moi",
+       "source": "N25-S04"
+      }
+     },
+     {
+      "fr": "« il faut beaucoup d’argent »",
+      "it": "*ci vogliono tanti soldi*",
+      "regle": "Devant un nom, « il faut » se dit *ci vuole* ou *ci vogliono*, accordé avec ce qui est nécessaire.",
+      "fiche": "G37",
+      "exemple": {
+       "it": "ci vogliono tanti soldi",
+       "fr": "il faut beaucoup d'argent",
+       "source": "N37-S11"
+      }
+     }
+    ]
+   }
+  ],
+  "avertissement": "Les exemples viennent des leçons. Ces explications n’ont pas été relues par un linguiste.",
+  "sources": [
+   {
+    "organisme": "Accademia della Crusca",
+    "titre": "Uso del congiuntivo",
+    "url": "https://accademiadellacrusca.it/it/consulenza/uso-del-congiuntivo/104",
+    "consulte_le": "2026-12-01"
+   },
+   {
+    "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+    "titre": "La grammatica italiana — Da [preposizione]",
+    "url": "https://www.treccani.it/enciclopedia/da-preposizione_(La-grammatica-italiana)/",
+    "consulte_le": "2026-12-01"
+   },
+   {
+    "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+    "titre": "Enciclopedia dell’Italiano — Accento grafico",
+    "url": "https://www.treccani.it/enciclopedia/accento-grafico_(Enciclopedia-dell'Italiano)/",
+    "consulte_le": "2026-12-01"
+   },
+   {
+    "organisme": "Istituto della Enciclopedia Italiana (Treccani)",
+    "titre": "Enciclopedia dell’Italiano — Doppie, lettere",
+    "url": "https://www.treccani.it/enciclopedia/lettere-doppie_(Enciclopedia-dell'Italiano)/",
+    "consulte_le": "2026-12-01"
+   }
+  ],
+  "nouveau": [
+   {
+    "texte": "L’article change selon le son qui suit : *il*, *lo*, *l’* au singulier, *i*, *gli* au pluriel (*lo* devant s + consonne, z, gn, ps…).",
+    "fiches": [
+     "G06",
+     "G07"
+    ],
+    "exemple": {
+     "it": "ha preferito lo sport",
+     "fr": "il a préféré le sport",
+     "source": "N46-S10"
+    }
+   },
+   {
+    "texte": "*a*, *di*, *da*, *in*, *su* se soudent toujours à l’article défini : *nel*, *sul*, *dal*, *degli*… Le français ne le fait qu’avec « à » et « de » (« au », « aux », « du », « des »).",
+    "fiches": [
+     "G08",
+     "prepositions"
+    ],
+    "exemple": {
+     "it": "nel Sud",
+     "fr": "dans le Sud",
+     "source": "N10-S07"
+    }
+   },
+   {
+    "texte": "Les pronoms se soudent à la fin de l’infinitif, du gérondif et de l’impératif, et peuvent s’enchaîner en un seul mot : *dirmelo*, *fammelo*, *dicendoglielo*.",
+    "fiches": [
+     "G19",
+     "G20"
+    ],
+    "exemple": {
+     "it": "dicendoglielo",
+     "fr": "en vous le disant",
+     "source": "N58-S12"
+    }
+   },
+   {
+    "texte": "*stare* + gérondif pour une action en cours ; le français dit « être en train de », ou simplement le présent.",
+    "fiches": [
+     "G18"
+    ],
+    "exemple": {
+     "it": "sta parlando del suo cane?",
+     "fr": "vous parlez de votre chien ?",
+     "source": "N80-S05"
+    }
+   },
+   {
+    "texte": "Au passif, *venire* peut remplacer *essere* aux temps simples pour insister sur l’action ; *andare* + participe exprime une obligation.",
+    "fiches": [
+     "G36"
+    ],
+    "exemple": {
+     "it": "il resto va differenziato",
+     "fr": "le reste doit être trié",
+     "source": "N74-S08"
+    }
+   },
+   {
+    "texte": "Pour vouvoyer avec *Lei*, l’impératif emprunte ses formes au subjonctif : *scusi*, *senta*, *guardi*, *faccia*.",
+    "fiches": [
+     "G34"
+    ],
+    "exemple": {
+     "it": "Senta",
+     "fr": "Écoutez",
+     "source": "N30-S03"
+    }
+   },
+   {
+    "texte": "Le suffixe *-issimo* marque le degré le plus haut (« très ») ; il s’ajoute aussi aux adverbes : *benissimo*, *moltissimo*.",
+    "fiches": [
+     "G35"
+    ],
+    "exemple": {
+     "it": "mi vanno benissimo",
+     "fr": "ça me va très bien",
+     "source": "N16-S07"
+    }
+   }
+  ],
+  "prononciation": {
+   "intro": "Ce n’est pas de la grammaire, mais c’est souvent ce qui gêne le plus un francophone au début.",
+   "points": [
+    "Toutes les lettres se prononcent, y compris les voyelles finales, et il n’y a pas de voyelles nasales : *in* se dit comme dans « inné », pas comme dans « vin ».",
+    "Le *u* se prononce « ou » : *uno* se dit « ouno ».",
+    "*c* et *g* sont doux devant *e* et *i* (*ciao*, *gelato* : « tch », « dj ») et durs devant *a*, *o*, *u* ; le *h* rend le son dur devant *e* et *i* : *che*, *ghiaccio*.",
+    "*sc* devant *e* ou *i* se prononce comme « ch » en français (*scendere*) ; *gn* comme dans « montagne » ; *gli* ressemble au « ill » de « paille ».",
+    "Les consonnes doubles se prononcent plus longues, et cela change le sens : *pena* (« peine ») et *penna* (« stylo »), *fato* (« destin ») et *fatto* (« fait »).",
+    "L’accent tonique tombe souvent sur l’avant-dernière syllabe, mais pas toujours (*telefono*, *parlano*). L’accent écrit n’apparaît en principe que sur la dernière voyelle (*città*, *perché*, *caffè*) et sur quelques monosyllabes (*più*, *già*, *è*).",
+    "Le *h* ne se prononce jamais : dans *ho*, *hai*, *ha*, *hanno*, il distingue seulement ces formes de *o*, *ai*, *a*, *anno*."
+   ],
+   "guide": {
+    "chapitre": 31,
+    "titre": "Lire et prononcer l’italien"
+   }
+  },
+  "commencer": {
+   "intro": "Les fiches suivent à peu près l’ordre des leçons. Cet ordre de lecture est une suggestion : il place d’abord ce qui sert le plus, et ce qui trompe le plus un francophone.",
+   "etapes": [
+    {
+     "titre": "1. Se débrouiller",
+     "texte": "Se présenter, vouvoyer, poser une question, nier ; le nom, l’article et le présent ; « aimer » avec *piacere*.",
+     "fiches": [
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G13",
+      "G14",
+      "G16"
+     ]
+    },
+    {
+     "titre": "2. Raconter et demander",
+     "texte": "Les prépositions contractées, les possessifs et les pronoms ; le passé composé et l’imparfait ; le futur, le conditionnel de politesse et l’impératif.",
+     "fiches": [
+      "G08",
+      "G09",
+      "G19",
+      "G24",
+      "G25",
+      "G26",
+      "G29",
+      "G30",
+      "G34"
+     ]
+    },
+    {
+     "titre": "3. Nuancer",
+     "texte": "Les pronoms groupés, *ci* et *ne*, le *si* impersonnel ; le subjonctif et l’hypothèse ; le conditionnel passé, la comparaison et le passif.",
+     "fiches": [
+      "G20",
+      "G21",
+      "G22",
+      "G32",
+      "G33",
+      "G31",
+      "G35",
+      "G36"
+     ]
+    }
+   ]
+  }
  }
 }
