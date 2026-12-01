@@ -3,6 +3,14 @@ const LessonView = (() => {
   let selectedRows = [];
   let dictionaryReturn = null;
   let wordIndex = new Map(), indexedCount = -1;
+  // Exercices (lignes T01 et suivantes) : français masqué par défaut, révélé ligne par ligne avec l’œil.
+  const revealedFr = new Set();
+  const eyeIcon = off => `<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/>${off ? '<path d="M4 4l16 16"/>' : ''}</svg>`;
+  const isExercise = line => /^T\d+$/.test(line) && line !== 'T00';
+  function eyeButton(id, shown) {
+    const label = shown ? 'Masquer la traduction française' : 'Afficher la traduction française';
+    return `<button class="fav fr-toggle" data-fr-toggle="${esc(id)}" aria-pressed="${shown}" aria-label="${label}" title="${label}">${eyeIcon(!shown)}</button>`;
+  }
 
   function selection() {
     const { id, detail } = route();
@@ -36,7 +44,9 @@ const LessonView = (() => {
   }
 
   function analysis(row) {
-    if (row.line === 'S00') return '';
+    // Pas d’analyse sur le titre ni sur les exercices (lignes T), à la demande de CilMac.
+    const line = row.line || row.id.split('-').at(-1);
+    if (line === 'S00' || line.startsWith('T')) return '';
     const words = wordsFor(row);
     return `<details class="sentence-analysis"><summary>Décortiquer cette phrase</summary>
       <div class="analysis-content">
@@ -49,9 +59,10 @@ const LessonView = (() => {
 
   function phrase(row, display) {
     const line = row.line || row.id.split('-').at(-1);
+    const exercise = isExercise(line), shown = revealedFr.has(row.id);
     return `<article class="card lesson-card" id="${esc(row.lesson)}-${esc(line)}">
-      <div class="card-head"><span class="number">${esc(row.lesson)} · ${esc(line)}</span><div class="card-actions">${favoriteButton(row.id)}</div></div>
-      <div class="language-block"><p class="italian">${italian(row.it)}</p>${french(row.fr)}</div>
+      <div class="card-head"><span class="number">${esc(row.lesson)} · ${esc(line)}</span><div class="card-actions">${exercise ? eyeButton(row.id, shown) : ''}${favoriteButton(row.id)}</div></div>
+      <div class="language-block"><p class="italian">${italian(row.it)}</p>${exercise ? `<p class="fr" lang="fr" data-fr-of="${esc(row.id)}"${shown ? '' : ' hidden'}>${esc(row.fr)}</p>` : french(row.fr)}</div>
       ${display === 'normal' ? analysis(row) : ''}
       </article>`;
   }
@@ -107,6 +118,17 @@ const LessonView = (() => {
         window.scrollTo(0,dictionaryReturn.scroll);
       }));
     }
+  });
+
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-fr-toggle]');
+    if (!b) return;
+    const id = b.dataset.frToggle, shown = !revealedFr.has(id);
+    shown ? revealedFr.add(id) : revealedFr.delete(id);
+    b.outerHTML = eyeButton(id, shown);
+    document.querySelectorAll('[data-fr-toggle]').forEach(x => { if (x.dataset.frToggle === id) x.focus(); });
+    const fr = [...document.querySelectorAll('[data-fr-of]')].find(x => x.dataset.frOf === id);
+    if (fr) fr.hidden = !shown;
   });
 
   document.addEventListener('change', e => {

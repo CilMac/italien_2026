@@ -1,5 +1,5 @@
 {
- "version": "0.9.0",
+ "version": "0.11.0",
  "date": "2026-12-01",
  "titre": "Grammaire des leçons — 45 fiches",
  "langue_explications": "fr",
@@ -24,7 +24,28 @@
    "famille": "Premières phrases",
    "niveau": "débutant",
    "objectif": "Se présenter, présenter quelqu’un et décrire une personne ou une chose avec le verbe essere.",
-   "explication": "Essere correspond au verbe « être ». Sa terminaison suffit à indiquer la personne : on omet donc souvent le pronom sujet. On l’exprime quand on veut insister ou opposer deux personnes, comme dans « Io sono Luciano ». Avec un adjectif, celui-ci s’accorde avec le sujet en genre et en nombre. Pour nier, non se place devant le verbe.",
+   "explication": [
+    {
+     "titre": "Le verbe « être »",
+     "points": [
+      "*essere* correspond au verbe « être ».",
+      "La terminaison suffit à indiquer la personne : on omet donc souvent le pronom sujet.",
+      "On exprime le pronom pour insister ou opposer deux personnes : *Io sono Luciano*."
+     ]
+    },
+    {
+     "titre": "Avec un adjectif",
+     "points": [
+      "L’adjectif s’accorde avec le sujet, en genre et en nombre."
+     ]
+    },
+    {
+     "titre": "À la forme négative",
+     "points": [
+      "*non* se place devant le verbe."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Io sono Luciano.",
@@ -309,7 +330,33 @@
    "famille": "Premières phrases",
    "niveau": "débutant",
    "objectif": "Choisir entre le tutoiement et le vouvoiement, et conjuguer le verbe en conséquence.",
-   "explication": "On tutoie avec tu, comme en français. Pour vouvoyer une seule personne, l’italien emploie Lei, avec le verbe à la troisième personne du singulier : « Lei è » signifie donc « vous êtes ». Voi s’adresse à plusieurs personnes, que l’on tutoie ou que l’on vouvoie. Dare del tu, dare del lei veulent dire « tutoyer », « vouvoyer ».",
+   "explication": [
+    {
+     "titre": "Tutoyer",
+     "points": [
+      "On tutoie avec *tu*, comme en français."
+     ]
+    },
+    {
+     "titre": "Vouvoyer une personne : Lei",
+     "points": [
+      "L’italien emploie *Lei*, avec le verbe à la 3e personne du singulier.",
+      "*Lei è* signifie donc « vous êtes »."
+     ]
+    },
+    {
+     "titre": "S’adresser à plusieurs personnes : voi",
+     "points": [
+      "*voi* s’emploie pour plusieurs personnes, qu’on les tutoie ou qu’on les vouvoie."
+     ]
+    },
+    {
+     "titre": "Expressions",
+     "points": [
+      "*dare del tu* : tutoyer ; *dare del lei* : vouvoyer."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "E tu?",
@@ -607,7 +654,29 @@
    "famille": "Premières phrases",
    "niveau": "débutant",
    "objectif": "Poser une question fermée par l’intonation, puis une question ouverte avec chi, che cosa, dove, come, quando, perché, quanto ou quale.",
-   "explication": "Pour une question fermée, l’italien garde l’ordre de la phrase affirmative : seule l’intonation, à l’oral, et le point d’interrogation, à l’écrit, changent. Le sujet peut aussi passer après le verbe. Pour une question ouverte, le mot interrogatif vient en tête et le sujet, s’il est exprimé, suit généralement le verbe. Il n’existe pas d’équivalent de « est-ce que ».",
+   "explication": [
+    {
+     "titre": "Question fermée (réponse oui ou non)",
+     "points": [
+      "L’ordre de la phrase affirmative ne change pas.",
+      "Seules l’intonation, à l’oral, et le point d’interrogation, à l’écrit, marquent la question.",
+      "Le sujet peut aussi passer après le verbe."
+     ]
+    },
+    {
+     "titre": "Question ouverte",
+     "points": [
+      "Le mot interrogatif vient en tête.",
+      "Le sujet, s’il est exprimé, suit généralement le verbe."
+     ]
+    },
+    {
+     "titre": "Pas de « est-ce que »",
+     "points": [
+      "L’italien n’a pas d’équivalent de « est-ce que »."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Hai fame?",
@@ -929,7 +998,27 @@
    "famille": "Premières phrases",
    "niveau": "débutant",
    "objectif": "Nier une phrase avec non, puis renforcer ou préciser la négation avec mai, più, niente, nessuno ou mica.",
-   "explication": "Non se place juste avant le verbe, ou avant les pronoms qui le précèdent. Il n’y a pas de second mot obligatoire comme « pas » en français. Pour dire « jamais », « plus », « rien » ou « personne », on garde non devant le verbe et on ajoute mai, più, niente ou nessuno après : c’est la double négation. Si nessuno ou niente vient avant le verbe, non disparaît.",
+   "explication": [
+    {
+     "titre": "La négation simple",
+     "points": [
+      "*non* se place juste avant le verbe, ou avant les pronoms qui le précèdent.",
+      "Il n’y a pas de second mot obligatoire comme « pas »."
+     ]
+    },
+    {
+     "titre": "Jamais, plus, rien, personne : la double négation",
+     "points": [
+      "On garde *non* devant le verbe et on ajoute *mai*, *più*, *niente* ou *nessuno* après."
+     ]
+    },
+    {
+     "titre": "Quand la négation vient en tête",
+     "points": [
+      "Si *nessuno* ou *niente* vient avant le verbe, *non* disparaît."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Io stamattina non ho fame.",
@@ -1235,7 +1324,30 @@
    "famille": "Noms, articles et déterminants",
    "niveau": "débutant",
    "objectif": "Reconnaître le genre d’un nom et former le pluriel des noms et des adjectifs.",
-   "explication": "Chaque nom est masculin ou féminin, et le genre ne correspond pas toujours au français. La terminaison change au pluriel : -o devient -i, -a devient -e, -e devient -i. L’adjectif s’accorde avec le nom et suit les mêmes règles. Certains noms ne changent pas au pluriel : ceux qui finissent par une voyelle accentuée, les mots abrégés et la plupart des mots étrangers.",
+   "explication": [
+    {
+     "titre": "Le genre",
+     "points": [
+      "Chaque nom est masculin ou féminin.",
+      "Le genre ne correspond pas toujours au français."
+     ]
+    },
+    {
+     "titre": "Le pluriel",
+     "points": [
+      "*-o* devient *-i* ; *-a* devient *-e* ; *-e* devient *-i*.",
+      "L’adjectif s’accorde avec le nom et suit les mêmes règles."
+     ]
+    },
+    {
+     "titre": "Noms invariables",
+     "points": [
+      "Ceux qui finissent par une voyelle accentuée.",
+      "Les mots abrégés.",
+      "La plupart des mots étrangers."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Gli spagnoli sono molto simpatici.",
@@ -1543,7 +1655,30 @@
    "famille": "Noms, articles et déterminants",
    "niveau": "débutant",
    "objectif": "Choisir la forme de l’article défini selon le genre, le nombre et la première lettre du mot qui suit.",
-   "explication": "L’article défini change selon le genre et le nombre, mais aussi selon le son qui commence le mot suivant. Au masculin, on emploie il et i devant la plupart des consonnes, lo et gli devant s + consonne, z, gn, ps, x ou y, et l’ et gli devant une voyelle. Au féminin, la devient l’ devant une voyelle ; le pluriel est toujours le. C’est le mot qui suit immédiatement l’article qui compte, nom ou adjectif.",
+   "explication": [
+    {
+     "titre": "Ce qui décide de la forme",
+     "points": [
+      "Le genre et le nombre, mais aussi le son qui commence le mot suivant.",
+      "C’est le mot qui suit immédiatement l’article qui compte, nom ou adjectif."
+     ]
+    },
+    {
+     "titre": "Au masculin",
+     "points": [
+      "*il*, *i* : devant la plupart des consonnes.",
+      "*lo*, *gli* : devant s + consonne, z, gn, ps, x ou y.",
+      "*l’*, *gli* : devant une voyelle."
+     ]
+    },
+    {
+     "titre": "Au féminin",
+     "points": [
+      "*la*, qui devient *l’* devant une voyelle.",
+      "Le pluriel est toujours *le*."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "lo stivale e il sandalo",
@@ -1845,7 +1980,27 @@
    "famille": "Noms, articles et déterminants",
    "niveau": "débutant",
    "objectif": "Choisir entre un, uno, una et un’, et exprimer « des » au pluriel.",
-   "explication": "Au masculin, on emploie un devant la plupart des mots, y compris devant une voyelle, et uno devant s + consonne, z, gn, ps, x ou y, comme pour lo. Au féminin, una devient un’ devant une voyelle. L’article indéfini n’a pas de pluriel : pour dire « des », on utilise di + article défini (dei, degli, delle), ou rien du tout.",
+   "explication": [
+    {
+     "titre": "Au masculin",
+     "points": [
+      "*un* devant la plupart des mots, y compris devant une voyelle.",
+      "*uno* devant s + consonne, z, gn, ps, x ou y, comme pour *lo*."
+     ]
+    },
+    {
+     "titre": "Au féminin",
+     "points": [
+      "*una*, qui devient *un’* devant une voyelle."
+     ]
+    },
+    {
+     "titre": "Pas de pluriel",
+     "points": [
+      "Pour dire « des », on utilise *di* + article défini (*dei*, *degli*, *delle*), ou rien du tout."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Un caffè e una brioche",
@@ -2127,7 +2282,28 @@
    "famille": "Noms, articles et déterminants",
    "niveau": "débutant",
    "objectif": "Souder les prépositions a, di, da, in, su à l’article défini.",
-   "explication": "Devant un article défini, les prépositions a, di, da, in et su se soudent à lui en un seul mot, comme « au » ou « du » en français, mais de façon beaucoup plus systématique. In devient ne- et di devient de- : in + il donne nel, di + il donne del. La forme obtenue suit les règles de l’article : al, allo, all’, alla, ai, agli, alle. Con et per se combinent rarement : on écrit plutôt con il, per la.",
+   "explication": [
+    {
+     "titre": "Le principe",
+     "points": [
+      "Devant un article défini, *a*, *di*, *da*, *in* et *su* se soudent à lui en un seul mot.",
+      "C’est comme « au » ou « du » en français, mais beaucoup plus systématique."
+     ]
+    },
+    {
+     "titre": "La formation",
+     "points": [
+      "*in* devient *ne-* et *di* devient *de-* : *in* + *il* → *nel*, *di* + *il* → *del*.",
+      "La forme obtenue suit les règles de l’article : *al*, *allo*, *all’*, *alla*, *ai*, *agli*, *alle*."
+     ]
+    },
+    {
+     "titre": "Con et per",
+     "points": [
+      "Ils se combinent rarement : on écrit plutôt *con il*, *per la*."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "al secondo piano",
@@ -2451,7 +2627,28 @@
    "famille": "Noms, articles et déterminants",
    "niveau": "débutant",
    "objectif": "Employer les possessifs avec l’article, et savoir quand l’article disparaît.",
-   "explication": "En italien, le possessif est en général précédé de l’article : il mio vicino, la mia macchina. Il s’accorde avec la chose possédée, pas avec le possesseur. Exception importante : devant un nom de parenté au singulier, sans adjectif ni suffixe, on omet l’article : mia moglie, mio fratello. Loro est invariable et garde toujours l’article. Suo correspond à « son, sa » mais aussi à « votre » quand on vouvoie avec Lei.",
+   "explication": [
+    {
+     "titre": "Avec l’article",
+     "points": [
+      "Le possessif est en général précédé de l’article : *il mio vicino*, *la mia macchina*.",
+      "Il s’accorde avec la chose possédée, pas avec le possesseur."
+     ]
+    },
+    {
+     "titre": "Exception : la famille",
+     "points": [
+      "Devant un nom de parenté au singulier, sans adjectif ni suffixe, on omet l’article : *mia moglie*, *mio fratello*."
+     ]
+    },
+    {
+     "titre": "Loro et suo",
+     "points": [
+      "*loro* est invariable et garde toujours l’article.",
+      "*suo* signifie « son, sa », mais aussi « votre » quand on vouvoie avec *Lei*."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Porto anche i miei vicini.",
@@ -2781,7 +2978,28 @@
    "famille": "Noms, articles et déterminants",
    "niveau": "débutant",
    "objectif": "Désigner ce qui est proche avec questo et ce qui est éloigné avec quello, en choisissant la bonne forme.",
-   "explication": "Questo désigne ce qui est proche de la personne qui parle, quello ce qui est éloigné, dans l’espace ou dans le temps. Questo se comporte comme un adjectif ordinaire : questo, questa, questi, queste ; il peut s’élider devant une voyelle (quest’ora). Devant un nom, quello change de forme comme l’article défini : quel, quello, quell’, quella, quei, quegli, quelle. Employé seul, comme pronom, il garde ses formes pleines : quello, quella, quelli, quelle.",
+   "explication": [
+    {
+     "titre": "Proche ou éloigné",
+     "points": [
+      "*questo* désigne ce qui est proche de la personne qui parle ; *quello*, ce qui est éloigné, dans l’espace ou dans le temps."
+     ]
+    },
+    {
+     "titre": "Questo",
+     "points": [
+      "Il se comporte comme un adjectif ordinaire : *questo*, *questa*, *questi*, *queste*.",
+      "Il peut s’élider devant une voyelle : *quest’ora*."
+     ]
+    },
+    {
+     "titre": "Quello",
+     "points": [
+      "Devant un nom, il change de forme comme l’article défini : *quel*, *quello*, *quell’*, *quella*, *quei*, *quegli*, *quelle*.",
+      "Seul, comme pronom, il garde ses formes pleines : *quello*, *quella*, *quelli*, *quelle*."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "questo posto",
@@ -3100,7 +3318,27 @@
    "famille": "Noms, articles et déterminants",
    "niveau": "débutant",
    "objectif": "Signaler la présence de quelque chose ou de quelqu’un avec c’è et ci sono.",
-   "explication": "« Il y a » se dit c’è devant un singulier et ci sono devant un pluriel : le verbe essere s’accorde avec ce qui suit. On l’emploie pour dire qu’une chose existe ou se trouve quelque part. Pour situer une chose déjà connue, on emploie essere seul : l’ascenseur dont on parle « è in fondo al corridoio ». Au passé, c’è devient c’era et ci sono devient c’erano.",
+   "explication": [
+    {
+     "titre": "C’è ou ci sono",
+     "points": [
+      "*c’è* devant un singulier, *ci sono* devant un pluriel : *essere* s’accorde avec ce qui suit.",
+      "On l’emploie pour dire qu’une chose existe ou se trouve quelque part."
+     ]
+    },
+    {
+     "titre": "Pour une chose déjà connue",
+     "points": [
+      "On emploie *essere* seul : l’ascenseur dont on parle *è in fondo al corridoio*."
+     ]
+    },
+    {
+     "titre": "Au passé",
+     "points": [
+      "*c’è* devient *c’era* ; *ci sono* devient *c’erano*."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "C’è l’ascensore?",
@@ -3369,7 +3607,22 @@
    "famille": "Verbes au présent",
    "niveau": "débutant",
    "objectif": "Conjuguer avere et employer les expressions courantes : avere fame, ragione, bisogno, X anni…",
-   "explication": "Avere correspond à « avoir ». Le h de ho, hai, ha, hanno ne se prononce pas : il sert seulement à distinguer ces formes d’autres mots (o, ai, a, anno). Comme en français, on « a » faim, raison, besoin de quelque chose, ou tel âge. En revanche, la météo se dit avec fare : fa caldo, « il fait chaud ».",
+   "explication": [
+    {
+     "titre": "Le verbe « avoir »",
+     "points": [
+      "*avere* correspond à « avoir ».",
+      "Le h de *ho*, *hai*, *ha*, *hanno* ne se prononce pas : il les distingue d’autres mots (*o*, *ai*, *a*, *anno*)."
+     ]
+    },
+    {
+     "titre": "Les expressions",
+     "points": [
+      "Comme en français, on « a » faim, raison, besoin de quelque chose, ou tel âge.",
+      "En revanche, la météo se dit avec *fare* : *fa caldo*, « il fait chaud »."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Ho fame.",
@@ -3672,7 +3925,29 @@
    "famille": "Verbes au présent",
    "niveau": "débutant",
    "objectif": "Conjuguer au présent les verbes réguliers des trois groupes, y compris ceux en -isc-.",
-   "explication": "On retire la terminaison de l’infinitif (-are, -ere, -ire) et on ajoute celle de la personne. Les terminaisons de io, tu et noi sont les mêmes partout : -o, -i, -iamo. Les trois groupes diffèrent surtout à la 3e personne et à voi. Beaucoup de verbes en -ire, comme capire ou preferire, ajoutent -isc- au singulier et à la 3e personne du pluriel. Le présent sert aussi pour un futur proche et pour une action qui dure encore (abito qui da dieci anni).",
+   "explication": [
+    {
+     "titre": "La formation",
+     "points": [
+      "On retire la terminaison de l’infinitif (*-are*, *-ere*, *-ire*) et on ajoute celle de la personne.",
+      "Les terminaisons de *io*, *tu* et *noi* sont les mêmes partout : *-o*, *-i*, *-iamo*.",
+      "Les trois groupes diffèrent surtout à la 3e personne et à *voi*."
+     ]
+    },
+    {
+     "titre": "Les verbes en -isc-",
+     "points": [
+      "Beaucoup de verbes en *-ire*, comme *capire* ou *preferire*, ajoutent *-isc-* au singulier et à la 3e personne du pluriel."
+     ]
+    },
+    {
+     "titre": "Les emplois",
+     "points": [
+      "Le présent sert aussi pour un futur proche.",
+      "Et pour une action qui dure encore : *abito qui da dieci anni*."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Anche tu parli un po’ italiano.",
@@ -3992,7 +4267,29 @@
    "famille": "Verbes au présent",
    "niveau": "débutant",
    "objectif": "Reconnaître et conjuguer au présent les verbes irréguliers les plus courants.",
-   "explication": "Les verbes les plus utilisés sont souvent irréguliers au présent. Il faut les apprendre par cœur, mais ils suivent des tendances : io et loro se ressemblent (vado, vanno ; vengo, vengono), noi et voi restent proches de l’infinitif (andiamo, andate). Plusieurs ont aussi des emplois propres : stare indique l’état ou la santé, fare sert pour la météo et les métiers, andare a + infinitif dit où l’on va faire quelque chose.",
+   "explication": [
+    {
+     "titre": "À apprendre par cœur",
+     "points": [
+      "Les verbes les plus utilisés sont souvent irréguliers au présent."
+     ]
+    },
+    {
+     "titre": "Quelques tendances",
+     "points": [
+      "*io* et *loro* se ressemblent : *vado*, *vanno* ; *vengo*, *vengono*.",
+      "*noi* et *voi* restent proches de l’infinitif : *andiamo*, *andate*."
+     ]
+    },
+    {
+     "titre": "Des emplois propres",
+     "points": [
+      "*stare* indique l’état ou la santé.",
+      "*fare* sert pour la météo et les métiers.",
+      "*andare a* + infinitif dit où l’on va faire quelque chose."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Vado in pizzeria.",
@@ -4330,7 +4627,27 @@
    "famille": "Verbes au présent",
    "niveau": "débutant",
    "objectif": "Conjuguer un verbe pronominal et placer correctement le pronom.",
-   "explication": "Un verbe pronominal s’emploie avec un pronom de la même personne que le sujet : mi, ti, si, ci, vi, si. À l’infinitif, le pronom se soude à la fin du verbe, qui perd son e : chiamarsi, vestirsi. Au présent, le pronom se place devant le verbe conjugué. Beaucoup de verbes sont pronominaux dans les deux langues (chiamarsi, s’appeler), mais pas toujours.",
+   "explication": [
+    {
+     "titre": "Le pronom",
+     "points": [
+      "Le verbe s’emploie avec un pronom de la même personne que le sujet : *mi*, *ti*, *si*, *ci*, *vi*, *si*."
+     ]
+    },
+    {
+     "titre": "Sa place",
+     "points": [
+      "À l’infinitif, il se soude à la fin du verbe, qui perd son e : *chiamarsi*, *vestirsi*.",
+      "Au présent, il se place devant le verbe conjugué."
+     ]
+    },
+    {
+     "titre": "Par rapport au français",
+     "points": [
+      "Beaucoup de verbes sont pronominaux dans les deux langues (*chiamarsi*, s’appeler), mais pas toujours."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Mi chiamo Paolo.",
@@ -4612,7 +4929,27 @@
    "famille": "Verbes au présent",
    "niveau": "débutant",
    "objectif": "Dire ce que l’on aime avec piacere, en accordant le verbe avec ce qui plaît.",
-   "explication": "Pour dire « j’aime », l’italien emploie surtout piacere, « plaire ». La chose qui plaît est le sujet ; la personne est un complément : mi piace Roma, littéralement « Rome me plaît ». Le verbe s’accorde donc avec la chose : piace pour un singulier ou un infinitif, piacciono pour un pluriel. Les pronoms sont ceux du complément indirect : mi, ti, gli, le, Le, ci, vi, gli.",
+   "explication": [
+    {
+     "titre": "« J’aime » se dit « ça me plaît »",
+     "points": [
+      "L’italien emploie surtout *piacere*, « plaire ».",
+      "La chose qui plaît est le sujet, la personne est un complément : *mi piace Roma*, littéralement « Rome me plaît »."
+     ]
+    },
+    {
+     "titre": "L’accord",
+     "points": [
+      "Le verbe s’accorde avec la chose : *piace* pour un singulier ou un infinitif, *piacciono* pour un pluriel."
+     ]
+    },
+    {
+     "titre": "Les pronoms",
+     "points": [
+      "Ce sont ceux du complément indirect : *mi*, *ti*, *gli*, *le*, *Le*, *ci*, *vi*, *gli*."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Mi piace Roma.",
@@ -4895,7 +5232,27 @@
    "famille": "Verbes au présent",
    "niveau": "débutant",
    "objectif": "Exprimer la possibilité, la volonté et l’obligation avec un verbe à l’infinitif.",
-   "explication": "Potere (pouvoir), volere (vouloir) et dovere (devoir) sont suivis directement d’un infinitif, sans préposition. Tous trois sont irréguliers au présent. Pour une capacité apprise, comme savoir nager ou cuisiner, on emploie sapere + infinitif. Les pronoms peuvent se placer devant le verbe modal ou se souder à l’infinitif : non te lo posso dire = non posso dirtelo.",
+   "explication": [
+    {
+     "titre": "Pouvoir, vouloir, devoir",
+     "points": [
+      "*potere*, *volere* et *dovere* sont suivis directement d’un infinitif, sans préposition.",
+      "Tous trois sont irréguliers au présent."
+     ]
+    },
+    {
+     "titre": "Savoir faire",
+     "points": [
+      "Pour une capacité apprise, comme savoir nager ou cuisiner, on emploie *sapere* + infinitif."
+     ]
+    },
+    {
+     "titre": "La place des pronoms",
+     "points": [
+      "Devant le verbe modal, ou soudés à l’infinitif : *non te lo posso dire* = *non posso dirtelo*."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Io non posso, devo guidare.",
@@ -5184,7 +5541,28 @@
    "famille": "Verbes au présent",
    "niveau": "intermédiaire",
    "objectif": "Exprimer une action en cours avec stare + gérondif, et une action imminente avec stare per + infinitif.",
-   "explication": "Stare au présent suivi du gérondif présente une action en train de se dérouler : sto parlando, « je suis en train de parler ». Le gérondif se forme avec -ando pour les verbes en -are et -endo pour ceux en -ere et -ire. Stare per suivi d’un infinitif annonce qu’une action est sur le point de commencer. À l’imparfait, stava + gérondif décrit une action en cours dans le passé. Le présent simple reste souvent possible : on choisit stare + gérondif pour insister sur le déroulement.",
+   "explication": [
+    {
+     "titre": "Stare + gérondif : en train de",
+     "points": [
+      "Une action en train de se dérouler : *sto parlando*, « je suis en train de parler ».",
+      "À l’imparfait, *stava* + gérondif décrit une action en cours dans le passé.",
+      "Le présent simple reste souvent possible : *stare* + gérondif insiste sur le déroulement."
+     ]
+    },
+    {
+     "titre": "Former le gérondif",
+     "points": [
+      "*-ando* pour les verbes en *-are* ; *-endo* pour ceux en *-ere* et *-ire*."
+     ]
+    },
+    {
+     "titre": "Stare per : sur le point de",
+     "points": [
+      "*stare per* + infinitif annonce qu’une action va commencer."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Che cosa stai facendo?",
@@ -5477,7 +5855,35 @@
    "famille": "Pronoms",
    "niveau": "débutant",
    "objectif": "Remplacer un complément direct ou indirect par un pronom et le placer correctement.",
-   "explication": "Comme en français, un pronom évite de répéter un nom. Les pronoms directs remplacent un complément sans préposition : lo, la, li, le (le, la, les). Les pronoms indirects remplacent un complément introduit par a : gli (à lui), le (à elle). À la 1re et à la 2e personne, la forme est la même dans les deux cas : mi, ti, ci, vi. Le pronom se place devant le verbe conjugué, mais il se soude à la fin d’un infinitif : berlo, « le boire ». Pour vouvoyer, on emploie La (direct) et Le (indirect), avec ou sans majuscule.",
+   "explication": [
+    {
+     "titre": "Pronoms directs (sans préposition)",
+     "points": [
+      "Comme en français, un pronom évite de répéter un nom.",
+      "*lo*, *la*, *li*, *le* : le, la, les."
+     ]
+    },
+    {
+     "titre": "Pronoms indirects (complément avec a)",
+     "points": [
+      "*gli* : à lui ; *le* : à elle.",
+      "À la 1re et à la 2e personne, une seule forme pour les deux cas : *mi*, *ti*, *ci*, *vi*."
+     ]
+    },
+    {
+     "titre": "La place",
+     "points": [
+      "Devant le verbe conjugué.",
+      "Soudé à la fin d’un infinitif : *berlo*, « le boire »."
+     ]
+    },
+    {
+     "titre": "Pour vouvoyer",
+     "points": [
+      "*La* (direct) et *Le* (indirect), avec ou sans majuscule."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Non li vedo quasi mai.",
@@ -5832,7 +6238,28 @@
    "famille": "Pronoms",
    "niveau": "intermédiaire",
    "objectif": "Combiner un pronom indirect et un pronom direct (ou ne) dans le bon ordre et sous la bonne forme.",
-   "explication": "Quand deux pronoms se suivent, le pronom indirect vient en premier et change de voyelle : mi, ti, ci, vi, si deviennent me, te, ce, ve, se devant lo, la, li, le ou ne. Gli et le (à lui, à elle, à vous) deviennent glie- et se soudent au second pronom : glielo, gliela, glieli, gliele, gliene. Le groupe se place devant le verbe conjugué, mais il se soude à la fin d’un infinitif, d’un gérondif ou d’un impératif : dirmelo, dicendoglielo, portacelo.",
+   "explication": [
+    {
+     "titre": "L’ordre et la forme",
+     "points": [
+      "Le pronom indirect vient en premier et change de voyelle devant *lo*, *la*, *li*, *le* ou *ne*.",
+      "*mi*, *ti*, *ci*, *vi*, *si* deviennent *me*, *te*, *ce*, *ve*, *se*."
+     ]
+    },
+    {
+     "titre": "Gli et le → glie-",
+     "points": [
+      "*gli* et *le* (à lui, à elle, à vous) deviennent *glie-* et se soudent au second pronom : *glielo*, *gliela*, *glieli*, *gliele*, *gliene*."
+     ]
+    },
+    {
+     "titre": "La place",
+     "points": [
+      "Devant le verbe conjugué.",
+      "Soudé à la fin d’un infinitif, d’un gérondif ou d’un impératif : *dirmelo*, *dicendoglielo*, *portacelo*."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Te lo dico sempre.",
@@ -6190,7 +6617,29 @@
    "famille": "Pronoms",
    "niveau": "intermédiaire",
    "objectif": "Employer ci pour un lieu ou une chose à laquelle on pense, et ne pour une quantité ou un complément introduit par di.",
-   "explication": "Ci correspond souvent à « y » : il reprend un lieu (ci vado, j’y vais) ou un complément introduit par a (ci penso, j’y pense). Il entre aussi dans des expressions : ci vuole, ci vogliono (il faut, pour une durée ou une chose nécessaire). Ne correspond à « en » : il reprend une quantité (ne compra venti, il en achète vingt) ou un complément introduit par di (ne sei sicuro ?, tu en es sûr ?). Comme les autres pronoms, ci et ne se placent devant le verbe conjugué et se soudent à l’infinitif : andarci, parlarne.",
+   "explication": [
+    {
+     "titre": "Ci : « y »",
+     "points": [
+      "Il reprend un lieu : *ci vado*, « j’y vais ».",
+      "Ou un complément introduit par *a* : *ci penso*, « j’y pense ».",
+      "Il entre aussi dans des expressions : *ci vuole*, *ci vogliono* (il faut, pour une durée ou une chose nécessaire)."
+     ]
+    },
+    {
+     "titre": "Ne : « en »",
+     "points": [
+      "Il reprend une quantité : *ne compra venti*, « il en achète vingt ».",
+      "Ou un complément introduit par *di* : *ne sei sicuro?*, « tu en es sûr ? »."
+     ]
+    },
+    {
+     "titre": "La place",
+     "points": [
+      "Devant le verbe conjugué ; soudés à l’infinitif : *andarci*, *parlarne*."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Noi ci andiamo spesso.",
@@ -6542,7 +6991,32 @@
    "famille": "Pronoms",
    "niveau": "intermédiaire",
    "objectif": "Exprimer une action générale, l’équivalent du français « on », avec si suivi du verbe à la 3e personne.",
-   "explication": "Pour dire « on » au sens général, l’italien emploie si suivi du verbe à la 3e personne : si lavora molto, « on travaille beaucoup ». Quand le verbe a un complément direct au pluriel, le verbe se met souvent au pluriel : si possono prenotare due camere. Avec un verbe pronominal, on ne peut pas dire « si si » : on emploie ci si (ci si veste, on s’habille). Si può et si deve, suivis d’un infinitif, expriment ce qui est possible ou nécessaire en général.",
+   "explication": [
+    {
+     "titre": "« On » au sens général",
+     "points": [
+      "*si* + verbe à la 3e personne : *si lavora molto*, « on travaille beaucoup »."
+     ]
+    },
+    {
+     "titre": "Avec un complément au pluriel",
+     "points": [
+      "Le verbe se met souvent au pluriel : *si possono prenotare due camere*."
+     ]
+    },
+    {
+     "titre": "Avec un verbe pronominal",
+     "points": [
+      "On ne dit pas « si si » mais *ci si* : *ci si veste*, « on s’habille »."
+     ]
+    },
+    {
+     "titre": "Possible ou nécessaire",
+     "points": [
+      "*si può*, *si deve* + infinitif : ce qu’on peut ou doit faire en général."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "In Italia si mangia solo il primo.",
@@ -6863,7 +7337,32 @@
    "famille": "Pronoms",
    "niveau": "intermédiaire",
    "objectif": "Relier deux phrases avec che, ou avec cui après une préposition.",
-   "explication": "Che est le relatif le plus courant : il correspond à « qui » et à « que » et ne change jamais de forme. Après une préposition, on emploie cui : con cui (avec qui), in cui (où, dans lequel), per cui (pour lequel), a cui (auquel), di cui (dont). Quello che et ciò che signifient « ce que » ou « ce qui ». Il quale, la quale, i quali, le quali s’accordent et peuvent remplacer cui ; ils sont plus soutenus.",
+   "explication": [
+    {
+     "titre": "Che : qui, que",
+     "points": [
+      "Le relatif le plus courant ; il ne change jamais de forme."
+     ]
+    },
+    {
+     "titre": "Cui, après une préposition",
+     "points": [
+      "*con cui* (avec qui), *in cui* (où, dans lequel), *per cui* (pour lequel), *a cui* (auquel), *di cui* (dont)."
+     ]
+    },
+    {
+     "titre": "Ce que, ce qui",
+     "points": [
+      "*quello che*, *ciò che*."
+     ]
+    },
+    {
+     "titre": "Il quale",
+     "points": [
+      "*il quale*, *la quale*, *i quali*, *le quali* s’accordent et peuvent remplacer *cui* ; ils sont plus soutenus."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "il ragazzo che abbiamo visto",
@@ -7192,7 +7691,29 @@
    "famille": "Le passé",
    "niveau": "débutant",
    "objectif": "Raconter une action passée et terminée avec avere et le participe passé.",
-   "explication": "Le passato prossimo se forme, comme le passé composé, avec un auxiliaire au présent suivi du participe passé. La plupart des verbes qui ont un complément direct prennent avere : ho mangiato, abbiamo prenotato. Le participe régulier se termine en -ato (-are), -uto (-ere) ou -ito (-ire), mais beaucoup de verbes courants ont un participe irrégulier : fatto, detto, scritto, visto, preso. Avec avere, le participe ne s’accorde pas avec le sujet ; il s’accorde seulement avec un pronom direct placé devant (lo, la, li, le).",
+   "explication": [
+    {
+     "titre": "La formation",
+     "points": [
+      "Le *passato prossimo* se forme comme le passé composé : auxiliaire au présent + participe passé.",
+      "La plupart des verbes qui ont un complément direct prennent *avere* : *ho mangiato*, *abbiamo prenotato*."
+     ]
+    },
+    {
+     "titre": "Le participe",
+     "points": [
+      "Régulier : *-ato* (-are), *-uto* (-ere), *-ito* (-ire).",
+      "Beaucoup de verbes courants sont irréguliers : *fatto*, *detto*, *scritto*, *visto*, *preso*."
+     ]
+    },
+    {
+     "titre": "L’accord",
+     "points": [
+      "Avec *avere*, le participe ne s’accorde pas avec le sujet.",
+      "Il s’accorde seulement avec un pronom direct placé devant (*lo*, *la*, *li*, *le*)."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Ho fatto la spesa.",
@@ -7556,7 +8077,29 @@
    "famille": "Le passé",
    "niveau": "débutant",
    "objectif": "Choisir essere pour les verbes de mouvement, d’état et les pronominaux, et accorder le participe avec le sujet.",
-   "explication": "Comme en français, essere s’emploie avec beaucoup de verbes de mouvement et de changement d’état (andare, uscire, salire, arrivare) et avec tous les verbes pronominaux. Le participe s’accorde alors avec le sujet : è uscita, siamo usciti, si sono vestite. L’italien prend essere dans plus de cas que le français : essere lui-même (sono stato, « j’ai été »), stare, piacere, sembrare, costare, et des pronominaux comme dimenticarsi (mi sono dimenticata, « j’ai oublié »).",
+   "explication": [
+    {
+     "titre": "Quels verbes ?",
+     "points": [
+      "Comme en français : beaucoup de verbes de mouvement et de changement d’état (*andare*, *uscire*, *salire*, *arrivare*).",
+      "Tous les verbes pronominaux."
+     ]
+    },
+    {
+     "titre": "L’accord",
+     "points": [
+      "Le participe s’accorde avec le sujet : *è uscita*, *siamo usciti*, *si sono vestite*."
+     ]
+    },
+    {
+     "titre": "Plus souvent qu’en français",
+     "points": [
+      "*essere* lui-même : *sono stato*, « j’ai été ».",
+      "*stare*, *piacere*, *sembrare*, *costare*.",
+      "Des pronominaux comme *dimenticarsi* : *mi sono dimenticata*, « j’ai oublié »."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "È uscito di corsa.",
@@ -7906,7 +8449,30 @@
    "famille": "Le passé",
    "niveau": "intermédiaire",
    "objectif": "Former l’imparfait et choisir entre imparfait et passé composé dans un récit.",
-   "explication": "L’imparfait (imperfetto) se forme en remplaçant -re par -vo, -vi, -va, -vamo, -vate, -vano : parlavo, prendevo, partivo. Essere est irrégulier (ero, eri, era…), et fare, dire et bere reprennent un radical plus long (facevo, dicevo, bevevo). Comme en français, l’imparfait décrit un décor, un état ou une habitude ; le passé composé raconte un événement terminé. Les deux se combinent : l’imparfait pose le cadre, le passé composé fait avancer le récit. L’imparfait sert aussi à adoucir une demande : volevo chiederti…",
+   "explication": [
+    {
+     "titre": "Former l’imparfait (imperfetto)",
+     "points": [
+      "On remplace *-re* par *-vo*, *-vi*, *-va*, *-vamo*, *-vate*, *-vano* : *parlavo*, *prendevo*, *partivo*.",
+      "*essere* est irrégulier : *ero*, *eri*, *era*…",
+      "*fare*, *dire*, *bere* reprennent un radical plus long : *facevo*, *dicevo*, *bevevo*."
+     ]
+    },
+    {
+     "titre": "Imparfait ou passé composé ?",
+     "points": [
+      "L’imparfait décrit un décor, un état ou une habitude.",
+      "Le passé composé raconte un événement terminé.",
+      "Les deux se combinent : l’imparfait pose le cadre, le passé composé fait avancer le récit."
+     ]
+    },
+    {
+     "titre": "Adoucir une demande",
+     "points": [
+      "*volevo chiederti…*, « je voulais te demander… »."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Una volta andavamo a correre, ma poi abbiamo smesso.",
@@ -8236,7 +8802,27 @@
    "famille": "Le passé",
    "niveau": "intermédiaire",
    "objectif": "Exprimer une action antérieure à un autre moment du passé.",
-   "explication": "Le trapassato prossimo correspond au plus-que-parfait français : l’auxiliaire à l’imparfait suivi du participe passé. On garde le même auxiliaire qu’au passé composé (avevo scritto, ero ingrassato, si era dimenticata) et les mêmes règles d’accord. Il sert à remonter plus loin dans le passé, par rapport à un récit déjà au passé. Avere appena + participe correspond à « venir de » : avevi appena detto, « tu venais de dire ».",
+   "explication": [
+    {
+     "titre": "La formation",
+     "points": [
+      "Le *trapassato prossimo* correspond au plus-que-parfait français : auxiliaire à l’imparfait + participe passé.",
+      "Même auxiliaire qu’au passé composé : *avevo scritto*, *ero ingrassato*, *si era dimenticata* ; mêmes règles d’accord."
+     ]
+    },
+    {
+     "titre": "L’emploi",
+     "points": [
+      "Remonter plus loin dans le passé, par rapport à un récit déjà au passé."
+     ]
+    },
+    {
+     "titre": "Venir de",
+     "points": [
+      "*avere appena* + participe : *avevi appena detto*, « tu venais de dire »."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Ve l’avevo detto!",
@@ -8563,7 +9149,28 @@
    "famille": "Le passé",
    "niveau": "avancé",
    "objectif": "Reconnaître le passato remoto dans un récit historique ou un conte, et le comprendre.",
-   "explication": "Le passato remoto présente un événement passé et terminé, sans lien avec le présent. Dans les leçons, il apparaît dans les textes historiques (Rome, Sienne, Ötzi), dans un conte et dans un récit policier. À l’oral, la plupart des Italiens emploient plutôt le passé composé, mais le passé simple reste vivant dans certaines régions, notamment dans le Sud. Il suffit souvent de le reconnaître : les formes les plus fréquentes sont fu (il fut), ebbe (il eut), fece (il fit), disse (il dit), venne (il vint), visse (il vécut), nacque (il naquit).",
+   "explication": [
+    {
+     "titre": "À quoi il sert",
+     "points": [
+      "Le *passato remoto* présente un événement passé et terminé, sans lien avec le présent.",
+      "Dans les leçons : textes historiques (Rome, Sienne, Ötzi), un conte, un récit policier."
+     ]
+    },
+    {
+     "titre": "À l’oral",
+     "points": [
+      "La plupart des Italiens emploient plutôt le passé composé.",
+      "Le passé simple reste vivant dans certaines régions, notamment dans le Sud."
+     ]
+    },
+    {
+     "titre": "Le reconnaître suffit souvent",
+     "points": [
+      "Les formes les plus fréquentes : *fu* (il fut), *ebbe* (il eut), *fece* (il fit), *disse* (il dit), *venne* (il vint), *visse* (il vécut), *nacque* (il naquit)."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "La città in cui nacque San Francesco.",
@@ -8909,7 +9516,29 @@
    "famille": "Futur, conditionnel, subjonctif, impératif",
    "niveau": "intermédiaire",
    "objectif": "Parler de l’avenir, faire une supposition et situer une action future avant une autre.",
-   "explication": "Le futur simple se forme sur l’infinitif : -are devient -er- (parlare → parlerò), -ere et -ire gardent leur voyelle (prenderò, partirò), puis viennent les terminaisons -ò, -ai, -à, -emo, -ete, -anno. Plusieurs verbes courants ont une base courte ou irrégulière : sarò, avrò, farò, andrò, potrò, dovrò, vorrò, verrò. Le futur antérieur combine le futur d’essere ou d’avere et le participe : quando saremo arrivati. Les deux futurs servent aussi à faire une supposition : saranno cinque chilometri (ça doit faire cinq kilomètres), si sarà dimenticato (il a dû oublier).",
+   "explication": [
+    {
+     "titre": "Le futur simple",
+     "points": [
+      "Il se forme sur l’infinitif : *-are* devient *-er-* (*parlare* → *parlerò*) ; *-ere* et *-ire* gardent leur voyelle (*prenderò*, *partirò*).",
+      "Terminaisons : *-ò*, *-ai*, *-à*, *-emo*, *-ete*, *-anno*.",
+      "Bases courtes ou irrégulières : *sarò*, *avrò*, *farò*, *andrò*, *potrò*, *dovrò*, *vorrò*, *verrò*."
+     ]
+    },
+    {
+     "titre": "Le futur antérieur",
+     "points": [
+      "Futur d’*essere* ou d’*avere* + participe : *quando saremo arrivati*."
+     ]
+    },
+    {
+     "titre": "La supposition (les deux futurs)",
+     "points": [
+      "*saranno cinque chilometri* : « ça doit faire cinq kilomètres ».",
+      "*si sarà dimenticato* : « il a dû oublier »."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Ci alzeremo presto.",
@@ -9258,7 +9887,24 @@
    "famille": "Futur, conditionnel, subjonctif, impératif",
    "niveau": "débutant",
    "objectif": "Demander poliment, conseiller, exprimer un souhait ou une possibilité.",
-   "explication": "Le conditionnel présent se forme sur la même base que le futur, avec les terminaisons -ei, -esti, -ebbe, -emmo, -este, -ebbero : vorrei, potresti, dovrebbe, mi piacerebbe. Il sert d’abord à la politesse (vorrei due biglietti, ci potrebbe indicare… ?) et au conseil (dovrebbe cambiare macchina). Il exprime aussi un souhait (mi piacerebbe), une possibilité (potrebbe essere la batteria) et la conséquence d’une hypothèse (fiche G33).",
+   "explication": [
+    {
+     "titre": "La formation",
+     "points": [
+      "Même base que le futur, avec *-ei*, *-esti*, *-ebbe*, *-emmo*, *-este*, *-ebbero* : *vorrei*, *potresti*, *dovrebbe*, *mi piacerebbe*."
+     ]
+    },
+    {
+     "titre": "Les emplois",
+     "points": [
+      "La politesse : *vorrei due biglietti*, *ci potrebbe indicare…?*",
+      "Le conseil : *dovrebbe cambiare macchina*.",
+      "Le souhait : *mi piacerebbe*.",
+      "La possibilité : *potrebbe essere la batteria*.",
+      "La conséquence d’une hypothèse (fiche G33)."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Vorrei due biglietti per Milano.",
@@ -9585,7 +10231,33 @@
    "famille": "Futur, conditionnel, subjonctif, impératif",
    "niveau": "intermédiaire",
    "objectif": "Exprimer un regret ou une action non réalisée, et le futur vu du passé.",
-   "explication": "Le conditionnel passé se forme avec le conditionnel d’avere ou d’essere et le participe passé : avrei dovuto, sarebbe stato meglio. Il exprime ce qui ne s’est pas réalisé (avremmo dovuto partire prima, mi sarebbe piaciuto). Il sert aussi au « futur dans le passé » : après un verbe au passé, l’italien emploie le conditionnel passé là où le français met le conditionnel présent (sapevamo che non l’avrebbe mai cambiato, « nous savions qu’il n’en changerait jamais »). Dans la presse, il présente une information non confirmée.",
+   "explication": [
+    {
+     "titre": "La formation",
+     "points": [
+      "Conditionnel d’*avere* ou d’*essere* + participe passé : *avrei dovuto*, *sarebbe stato meglio*."
+     ]
+    },
+    {
+     "titre": "Ce qui ne s’est pas réalisé",
+     "points": [
+      "*avremmo dovuto partire prima*, *mi sarebbe piaciuto*."
+     ]
+    },
+    {
+     "titre": "Le futur dans le passé",
+     "points": [
+      "Après un verbe au passé, l’italien met le conditionnel passé là où le français met le conditionnel présent.",
+      "*sapevamo che non l’avrebbe mai cambiato* : « nous savions qu’il n’en changerait jamais »."
+     ]
+    },
+    {
+     "titre": "Dans la presse",
+     "points": [
+      "Il présente une information non confirmée."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Avremmo dovuto partire prima!",
@@ -9908,7 +10580,30 @@
    "famille": "Futur, conditionnel, subjonctif, impératif",
    "niveau": "avancé",
    "objectif": "Employer le subjonctif après les verbes d’opinion, de volonté et les expressions impersonnelles, en accordant le temps.",
-   "explication": "L’italien emploie le subjonctif plus souvent que le français, notamment après les verbes d’opinion : credo che, penso che (le français met l’indicatif : « je crois que »). On le trouve aussi après la volonté ou la préférence (preferisco che), les expressions impersonnelles (bisogna che, è meglio che, è possibile che), l’attente (non vedo l’ora che) et certaines conjonctions (a meno che, prima che, perché au sens de « pour que »). Si le verbe principal est au présent, on emploie le subjonctif présent ; s’il est au passé ou au conditionnel, le subjonctif imparfait.",
+   "explication": [
+    {
+     "titre": "Plus fréquent qu’en français",
+     "points": [
+      "Après les verbes d’opinion : *credo che*, *penso che* (le français met l’indicatif : « je crois que »)."
+     ]
+    },
+    {
+     "titre": "Autres déclencheurs",
+     "points": [
+      "La volonté ou la préférence : *preferisco che*.",
+      "Les expressions impersonnelles : *bisogna che*, *è meglio che*, *è possibile che*.",
+      "L’attente : *non vedo l’ora che*.",
+      "Certaines conjonctions : *a meno che*, *prima che*, *perché* au sens de « pour que »."
+     ]
+    },
+    {
+     "titre": "Quel temps ?",
+     "points": [
+      "Verbe principal au présent : subjonctif présent.",
+      "Au passé ou au conditionnel : subjonctif imparfait (voir aussi G38)."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Bisogna che andiamo a trovarla.",
@@ -10256,7 +10951,32 @@
    "famille": "Futur, conditionnel, subjonctif, impératif",
    "niveau": "avancé",
    "objectif": "Construire une phrase avec se pour une condition réelle, possible ou non réalisée.",
-   "explication": "Si la condition est réelle, se est suivi de l’indicatif (présent ou futur) : se il treno arriva in ritardo, correremo. Si elle est seulement possible ou contraire à la réalité présente, se est suivi du subjonctif imparfait et la conséquence est au conditionnel présent : se potessi, andrei. Pour une condition non réalisée dans le passé, se est suivi du subjonctif plus-que-parfait (avessi saputo) et la conséquence est au conditionnel passé : ci sarei andata. Là où le français dit « si je pouvais » (imparfait), l’italien dit se potessi (subjonctif).",
+   "explication": [
+    {
+     "titre": "Condition réelle",
+     "points": [
+      "*se* + indicatif (présent ou futur) : *se il treno arriva in ritardo, correremo*."
+     ]
+    },
+    {
+     "titre": "Condition possible ou contraire à la réalité présente",
+     "points": [
+      "*se* + subjonctif imparfait, conséquence au conditionnel présent : *se potessi, andrei*."
+     ]
+    },
+    {
+     "titre": "Condition non réalisée (passé)",
+     "points": [
+      "*se* + subjonctif plus-que-parfait (*avessi saputo*), conséquence au conditionnel passé : *ci sarei andata*."
+     ]
+    },
+    {
+     "titre": "Par rapport au français",
+     "points": [
+      "« Si je pouvais » (imparfait) se dit *se potessi* (subjonctif)."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Se potessi andrei via con lui.",
@@ -10579,7 +11299,35 @@
    "famille": "Futur, conditionnel, subjonctif, impératif",
    "niveau": "intermédiaire",
    "objectif": "Donner un ordre, un conseil ou une indication en tutoyant ou en vouvoyant.",
-   "explication": "À tu, les verbes en -are se terminent en -a (guarda, scusa), ceux en -ere et -ire en -i (prendi, senti, vieni). À noi et à voi, on reprend le présent (andiamo, sbrighiamoci, prendete, copiate). Pour vouvoyer avec Lei, on emploie le subjonctif présent : scusi, senta, guardi, prenda, vada, venga, faccia, sia. La négation à tu se fait avec non + infinitif : non esagerare. Les pronoms se soudent au verbe pour tu, noi et voi (siediti, ascoltami, dimmi), mais se placent devant avec Lei (si accomodi, mi dica).",
+   "explication": [
+    {
+     "titre": "À tu",
+     "points": [
+      "Verbes en *-are* : *-a* (*guarda*, *scusa*).",
+      "Verbes en *-ere* et *-ire* : *-i* (*prendi*, *senti*, *vieni*).",
+      "Négation : *non* + infinitif : *non esagerare*."
+     ]
+    },
+    {
+     "titre": "À noi et à voi",
+     "points": [
+      "On reprend le présent : *andiamo*, *sbrighiamoci*, *prendete*, *copiate*."
+     ]
+    },
+    {
+     "titre": "Pour vouvoyer avec Lei",
+     "points": [
+      "On emploie le subjonctif présent : *scusi*, *senta*, *guardi*, *prenda*, *vada*, *venga*, *faccia*, *sia*."
+     ]
+    },
+    {
+     "titre": "Les pronoms",
+     "points": [
+      "Soudés au verbe pour *tu*, *noi* et *voi* : *siediti*, *ascoltami*, *dimmi*.",
+      "Placés devant avec *Lei* : *si accomodi*, *mi dica*."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Vieni, siediti qui e ascoltami.",
@@ -10936,7 +11684,37 @@
    "famille": "Constructions",
    "niveau": "débutant",
    "objectif": "Comparer deux personnes ou deux choses, désigner le plus ou le moins d’un ensemble, et dire « très ».",
-   "explication": "Pour comparer, l’italien met più (plus) ou meno (moins) devant l’adjectif ou l’adverbe, puis di devant le second terme quand c’est un nom ou un pronom : è più grande del mio, lo parla meglio di me. On emploie che quand on compare deux adjectifs, deux verbes ou deux compléments introduits par une préposition : meno faticoso in treno che in macchina. L’égalité se dit tanto… quanto ou così… come. Le superlatif relatif reprend l’article : la stanza più grande della casa, « la plus grande pièce de la maison » ; le complément se construit avec di (del mondo, della città). Le superlatif absolu (« très ») se forme en remplaçant la voyelle finale par -issimo : bello → bellissimo, bene → benissimo. Quelques formes sont irrégulières : migliore et peggiore (adjectifs), meglio et peggio (adverbes), ottimo et pessimo.",
+   "explication": [
+    {
+     "titre": "Comparer : plus, moins, aussi",
+     "points": [
+      "*più* (plus) ou *meno* (moins) se placent devant l’adjectif ou l’adverbe.",
+      "Devant un nom ou un pronom, le second terme est introduit par *di* : *è più grande del mio*, *lo parla meglio di me*.",
+      "Entre deux adjectifs, deux verbes, ou devant une préposition, on emploie *che* : *meno faticoso in treno che in macchina*.",
+      "L’égalité se dit *tanto… quanto* ou *così… come*."
+     ]
+    },
+    {
+     "titre": "Le plus, le moins : superlatif relatif",
+     "points": [
+      "Article + *più* + adjectif : *la stanza più grande della casa*, « la plus grande pièce de la maison ».",
+      "Le complément se construit avec *di* : *del mondo*, *della città*."
+     ]
+    },
+    {
+     "titre": "Très : superlatif absolu",
+     "points": [
+      "La voyelle finale devient *-issimo* : *bello* → *bellissimo*, *bene* → *benissimo*."
+     ]
+    },
+    {
+     "titre": "Formes irrégulières",
+     "points": [
+      "Adjectifs : *migliore*, *peggiore* ; *ottimo*, *pessimo*.",
+      "Adverbes : *meglio*, *peggio*."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Il loro appartamento è più grande del mio.",
@@ -11305,7 +12083,35 @@
    "famille": "Constructions",
    "niveau": "intermédiaire",
    "objectif": "Mettre en avant ce qui subit l’action, dire par qui elle est faite et exprimer une obligation avec andare.",
-   "explication": "Le passif se forme avec essere et le participe passé, accordé avec le sujet : la riunione è stata aggiornata. Aux temps simples, on emploie souvent venire à la place d’essere : i pasti vengono preparati, « les repas sont préparés ». Venire insiste sur l’action et évite l’ambiguïté : la finestra è aperta peut décrire un état, la finestra viene aperta décrit seulement l’action. Venire ne s’emploie pas aux temps composés : on dit è stata fondata, pas « è venuta fondata ». L’agent est introduit par da, contracté avec l’article : dai figli, dall’imperatore. Andare suivi du participe exprime une obligation : il resto va differenziato, « le reste doit être trié ». Le français traduit souvent le passif italien par « on » : vengono rappresentate opere liriche, « on donne des opéras ».",
+   "explication": [
+    {
+     "titre": "Former le passif",
+     "points": [
+      "*essere* + participe passé, accordé avec le sujet : *la riunione è stata aggiornata*.",
+      "« Par » se dit *da*, contracté avec l’article : *dai figli*, *dall’imperatore*."
+     ]
+    },
+    {
+     "titre": "Venire à la place d’essere",
+     "points": [
+      "Aux temps simples, on emploie souvent *venire* : *i pasti vengono preparati*, « les repas sont préparés ».",
+      "*venire* insiste sur l’action et évite l’ambiguïté : *la finestra è aperta* peut décrire un état ; *la finestra viene aperta* décrit seulement l’action.",
+      "Jamais aux temps composés : *è stata fondata*, et non « *è venuta fondata* »."
+     ]
+    },
+    {
+     "titre": "Andare + participe : l’obligation",
+     "points": [
+      "*il resto va differenziato* : « le reste doit être trié »."
+     ]
+    },
+    {
+     "titre": "En français",
+     "points": [
+      "Le passif italien se traduit souvent par « on » : *vengono rappresentate opere liriche*, « on donne des opéras »."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "I pasti vengono preparati da un ottimo cuoco.",
@@ -11670,7 +12476,29 @@
    "famille": "Constructions",
    "niveau": "intermédiaire",
    "objectif": "Faire faire une action par quelqu’un, et dire ce qu’il faut ou le temps qu’il faut.",
-   "explication": "Fare suivi d’un infinitif correspond au français « faire + infinitif » : fai cuocere, « tu fais cuire » ; la fece costruire, « il la fit construire ». Les pronoms se placent devant fare, ou s’y soudent quand fare est à l’infinitif ou à l’impératif : non farti beccare. Farsi + infinitif signifie « se faire… » : farmi pestare i piedi. Pour dire « il faut » devant un nom, l’italien emploie volerci, qui s’accorde avec ce qui est nécessaire : ci vuole più di una giornata, ci vogliono tanti soldi. Pour le temps que met une personne ou un moyen de transport, on emploie metterci, conjugué avec la personne : ci metto un’ora, ci mette meno tempo.",
+   "explication": [
+    {
+     "titre": "Fare + infinitif : faire faire",
+     "points": [
+      "Comme en français, sans préposition : *fai cuocere*, « tu fais cuire » ; *la fece costruire*, « il la fit construire ».",
+      "Les pronoms se placent devant *fare*, ou s’y soudent à l’infinitif et à l’impératif : *non farti beccare*.",
+      "*farsi* + infinitif signifie « se faire… » : *farmi pestare i piedi*."
+     ]
+    },
+    {
+     "titre": "Ci vuole, ci vogliono : il faut",
+     "points": [
+      "Devant un nom, « il faut » se dit avec *volerci*.",
+      "Le verbe s’accorde avec ce qui est nécessaire : *ci vuole più di una giornata*, *ci vogliono tanti soldi*."
+     ]
+    },
+    {
+     "titre": "Ci metto : le temps qu’on met",
+     "points": [
+      "*metterci* se conjugue avec la personne ou le moyen de transport : *ci metto un’ora*, *ci mette meno tempo*."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Fai cuocere per una decina di minuti.",
@@ -12059,7 +12887,35 @@
    "famille": "Niveau avancé",
    "niveau": "avancé",
    "objectif": "Choisir le bon temps du subjonctif selon le temps du verbe principal, pour une action simultanée, antérieure ou postérieure.",
-   "explication": "La fiche G32 présente les formes du subjonctif présent et imparfait. Ici, on apprend à choisir le temps. Si le verbe principal est au présent, on emploie le subjonctif présent pour une action simultanée et le subjonctif passé (abbia fatto, sia andato) pour une action antérieure : sono felicissima che abbia riaperto. Si le verbe principal est au passé ou au conditionnel, on emploie le subjonctif imparfait pour une action simultanée (pensavo che volessero parlarmi), le subjonctif plus-que-parfait (avessi fatto, fossi andato) pour une action antérieure (pensavo che l’avessi già fatto) et le conditionnel passé pour une action postérieure (temevo che sarebbe rimasto chiuso). Là où le français dit « je croyais qu’il habitait » (indicatif), l’italien dit credevo che abitasse (subjonctif).",
+   "explication": [
+    {
+     "titre": "Le principe",
+     "points": [
+      "La fiche G32 présente les formes du subjonctif présent et imparfait ; ici, on apprend à choisir le temps."
+     ]
+    },
+    {
+     "titre": "Verbe principal au présent",
+     "points": [
+      "Action simultanée : subjonctif présent.",
+      "Action antérieure : subjonctif passé (*abbia fatto*, *sia andato*) : *sono felicissima che abbia riaperto*."
+     ]
+    },
+    {
+     "titre": "Verbe principal au passé ou au conditionnel",
+     "points": [
+      "Action simultanée : subjonctif imparfait : *pensavo che volessero parlarmi*.",
+      "Action antérieure : subjonctif plus-que-parfait (*avessi fatto*, *fossi andato*) : *pensavo che l’avessi già fatto*.",
+      "Action postérieure : conditionnel passé : *temevo che sarebbe rimasto chiuso*."
+     ]
+    },
+    {
+     "titre": "Par rapport au français",
+     "points": [
+      "« Je croyais qu’il habitait » (indicatif) se dit *credevo che abitasse* (subjonctif)."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Pensavo che volessero parlarmi.",
@@ -12431,7 +13287,37 @@
    "famille": "Niveau avancé",
    "niveau": "avancé",
    "objectif": "Dire « comme si », exprimer un souhait ou un regret avec magari, et reconnaître les autres tournures de l’irréel.",
-   "explication": "La fiche G33 présente l’hypothèse avec se. D’autres tournures expriment aussi l’irréel avec le subjonctif imparfait ou plus-que-parfait. Come se, « comme si », est toujours suivi de ces deux temps : come se fosse un delitto, come se non capisse. Magari suivi du subjonctif exprime un souhait (« si seulement ») : magari fosse vero ! Avec le plus-que-parfait, il exprime un regret : magari ti avessi incontrato prima ! Employé seul, Magari ! répond « si seulement ! » ou « avec plaisir ! » ; suivi de l’indicatif, magari signifie « peut-être ». Le subjonctif imparfait peut aussi exprimer seul un souhait (fossero tutte così !), et se + subjonctif en question avance une hypothèse (e se fossero state le gazze ?). Enfin, l’hypothèse peut mêler les temps : lo saprei se me l’avessi detto.",
+   "explication": [
+    {
+     "titre": "Au-delà de se",
+     "points": [
+      "La fiche G33 présente l’hypothèse avec *se*. D’autres tournures expriment aussi l’irréel avec le subjonctif imparfait ou plus-que-parfait."
+     ]
+    },
+    {
+     "titre": "Come se : comme si",
+     "points": [
+      "Toujours suivi de ces deux temps : *come se fosse un delitto*, *come se non capisse*."
+     ]
+    },
+    {
+     "titre": "Magari",
+     "points": [
+      "+ subjonctif imparfait : un souhait, « si seulement » : *magari fosse vero !*",
+      "+ subjonctif plus-que-parfait : un regret : *magari ti avessi incontrato prima !*",
+      "Seul, *Magari !* répond « si seulement ! » ou « avec plaisir ! ».",
+      "+ indicatif, *magari* signifie « peut-être »."
+     ]
+    },
+    {
+     "titre": "Autres tournures",
+     "points": [
+      "Le subjonctif imparfait seul exprime un souhait : *fossero tutte così !*",
+      "*se* + subjonctif en question avance une hypothèse : *e se fossero state le gazze ?*",
+      "L’hypothèse peut mêler les temps : *lo saprei se me l’avessi detto*."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Come se fosse un delitto amare gli animali!",
@@ -12814,7 +13700,29 @@
    "famille": "Niveau avancé",
    "niveau": "avancé",
    "objectif": "Reconnaître les conjonctions qui imposent le subjonctif et les employer pour la concession, le but, la condition et l’antériorité.",
-   "explication": "Certaines conjonctions sont toujours suivies du subjonctif. Pour la concession (« bien que ») : benché, sebbene, nonostante. Pour le but (« pour que ») : affinché, perché, in modo che. Pour la condition : a meno che (« à moins que »), purché, a patto che, basta che (« pourvu que »). Pour le temps : prima che (« avant que »). Les mots en -unque (chiunque, qualunque, ovunque : « qui que », « quel que », « où que ») demandent aussi le subjonctif. Le temps du subjonctif suit la concordance de la fiche G38 : nonostante non mi piaccia, mais nonostante non ci fosse l’ascensore.",
+   "explication": [
+    {
+     "titre": "Toujours suivies du subjonctif",
+     "points": [
+      "La concession, « bien que » : *benché*, *sebbene*, *nonostante*.",
+      "Le but, « pour que » : *affinché*, *perché*, *in modo che*.",
+      "La condition : *a meno che* (« à moins que »), *purché*, *a patto che*, *basta che* (« pourvu que »).",
+      "Le temps : *prima che* (« avant que »)."
+     ]
+    },
+    {
+     "titre": "Les mots en -unque",
+     "points": [
+      "*chiunque*, *qualunque*, *ovunque* (« qui que », « quel que », « où que ») demandent aussi le subjonctif."
+     ]
+    },
+    {
+     "titre": "Quel temps ?",
+     "points": [
+      "Il suit la concordance de la fiche G38 : *nonostante non mi piaccia*, mais *nonostante non ci fosse l’ascensore*."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Nonostante sia molto distratto, non ha mai avuto incidenti.",
@@ -13208,7 +14116,36 @@
    "famille": "Niveau avancé",
    "niveau": "avancé",
    "objectif": "Employer il quale après une préposition, il cui pour « dont le », il che pour « ce qui », et les relatifs sans antécédent chi et ciò che.",
-   "explication": "La fiche G23 présente che, cui et il quale. Cette fiche va plus loin. Après une préposition, il quale se contracte avec elle : alla fine della quale (« à la fin de laquelle »), a partire dalla quale, tra i quali. Il quale est plus soutenu que cui et lève une ambiguïté, car il marque le genre et le nombre. Placé entre l’article et le nom, cui signifie « dont le » : la signora il cui cane abbaia, « la dame dont le chien aboie » ; l’article s’accorde avec le nom qui suit. Il che reprend toute une proposition : « ce qui ». Sans antécédent, chi signifie « celui qui », « ceux qui » et se construit au singulier ; ciò che et quello che signifient « ce que » ou « ce qui » ; ciò di cui signifie « ce dont ».",
+   "explication": [
+    {
+     "titre": "Au-delà de la fiche G23",
+     "points": [
+      "La fiche G23 présente *che*, *cui* et *il quale* ; celle-ci va plus loin."
+     ]
+    },
+    {
+     "titre": "Il quale après une préposition",
+     "points": [
+      "Il se contracte avec elle : *alla fine della quale* (« à la fin de laquelle »), *a partire dalla quale*, *tra i quali*.",
+      "Plus soutenu que *cui*, il lève une ambiguïté, car il marque le genre et le nombre."
+     ]
+    },
+    {
+     "titre": "Il cui : dont le",
+     "points": [
+      "Placé entre l’article et le nom : *la signora il cui cane abbaia*, « la dame dont le chien aboie ».",
+      "L’article s’accorde avec le nom qui suit."
+     ]
+    },
+    {
+     "titre": "Il che, chi, ciò che",
+     "points": [
+      "*il che* reprend toute une proposition : « ce qui ».",
+      "Sans antécédent, *chi* signifie « celui qui », « ceux qui » et se construit au singulier.",
+      "*ciò che* et *quello che* : « ce que » ou « ce qui » ; *ciò di cui* : « ce dont »."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Alla fine della quale ci hanno offerto delle tisane.",
@@ -13576,7 +14513,36 @@
    "famille": "Niveau avancé",
    "niveau": "avancé",
    "objectif": "Rapporter les paroles, les questions et les demandes de quelqu’un en adaptant les temps et les repères.",
-   "explication": "Quand le verbe introducteur est au présent (dice che), les temps ne changent pas : il giornale dice che ci sarà maltempo. Quand il est au passé (ha detto, disse, aveva detto), les temps reculent comme en français : le présent devient imparfait (non c’era fretta), le passé composé devient plus-que-parfait, et le futur devient conditionnel passé, là où le français emploie le conditionnel présent : disse che ci sarebbe andato, « il dit qu’il irait ». Un ordre rapporté se dit avec di + infinitif : gli ha chiesto di svolgere… Une question rapportée commence par se ou un mot interrogatif ; à l’écrit soigné, elle prend souvent le subjonctif : ha chiesto se la finestra fosse chiusa. Les repères changent aussi : domani → il giorno dopo, oggi → quel giorno, qui → lì.",
+   "explication": [
+    {
+     "titre": "Verbe introducteur au présent",
+     "points": [
+      "Les temps ne changent pas (*dice che*) : *il giornale dice che ci sarà maltempo*."
+     ]
+    },
+    {
+     "titre": "Verbe introducteur au passé",
+     "points": [
+      "Avec *ha detto*, *disse*, *aveva detto*, les temps reculent comme en français.",
+      "Le présent devient imparfait : *non c’era fretta*.",
+      "Le passé composé devient plus-que-parfait.",
+      "Le futur devient conditionnel passé, là où le français met le conditionnel présent : *disse che ci sarebbe andato*, « il dit qu’il irait »."
+     ]
+    },
+    {
+     "titre": "Ordres et questions rapportés",
+     "points": [
+      "Un ordre : *di* + infinitif : *gli ha chiesto di svolgere…*",
+      "Une question commence par *se* ou un mot interrogatif ; à l’écrit soigné, elle prend souvent le subjonctif : *ha chiesto se la finestra fosse chiusa*."
+     ]
+    },
+    {
+     "titre": "Les repères changent",
+     "points": [
+      "*domani* → *il giorno dopo* ; *oggi* → *quel giorno* ; *qui* → *lì*."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Il giornale dice che ci sarà maltempo.",
@@ -13953,7 +14919,26 @@
    "famille": "Niveau avancé",
    "niveau": "avancé",
    "objectif": "Employer le gérondif seul pour dire « en faisant » ou « comme… », et l’infinitif passé pour une action déjà accomplie.",
-   "explication": "Employé seul, sans stare (fiche G18), le gérondif correspond souvent au français « en + participe présent » : giocando a pallacanestro, « en jouant au basket ». Il exprime la manière, le moment, la cause (sapendo quanto è impegnato, « sachant combien vous êtes pris ») ou la conséquence (uccidendo…, « tuant… »). Son sujet est normalement celui du verbe principal. Les pronoms se soudent à la fin : parlandone, venendoci. L’infinitif passé se forme avec avere ou essere à l’infinitif et le participe : aver(e) scritto, essere venuto. Il s’emploie après dopo (« après avoir »), après des verbes comme ringraziare di, rimpiangere di, et après devo pour une supposition : devo avere sbagliato, « j’ai dû me tromper ».",
+   "explication": [
+    {
+     "titre": "Le gérondif seul",
+     "points": [
+      "Sans *stare* (fiche G18), il correspond souvent à « en + participe présent » : *giocando a pallacanestro*, « en jouant au basket ».",
+      "Il exprime la manière, le moment, la cause (*sapendo quanto è impegnato*, « sachant combien vous êtes pris ») ou la conséquence (*uccidendo…*, « tuant… »).",
+      "Son sujet est normalement celui du verbe principal.",
+      "Les pronoms se soudent à la fin : *parlandone*, *venendoci*."
+     ]
+    },
+    {
+     "titre": "L’infinitif passé",
+     "points": [
+      "*avere* ou *essere* à l’infinitif + participe : *aver(e) scritto*, *essere venuto*.",
+      "Après *dopo* (« après avoir »).",
+      "Après des verbes comme *ringraziare di*, *rimpiangere di*.",
+      "Après *devo* pour une supposition : *devo avere sbagliato*, « j’ai dû me tromper »."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Giocando a pallacanestro è caduta.",
@@ -14342,7 +15327,36 @@
    "famille": "Niveau avancé",
    "niveau": "intermédiaire",
    "objectif": "Parler de personnes ou de choses indéterminées : quelqu’un, quelque chose, chacun, quelques, plusieurs, n’importe quel.",
-   "explication": "Qualcuno (quelqu’un) et qualcosa (quelque chose) sont des pronoms ; devant un adjectif, qualcosa prend di (qualcosa di marcio) et devant un infinitif da (qualcosa da bere). Ognuno et ciascuno signifient « chacun » ; ogni (« chaque ») est invariable et toujours suivi d’un nom singulier. « Quelques » se dit qualche + singulier (qualche chiletto) ou alcuni, alcune + pluriel (alcune domande). Diversi, parecchi, certi signifient « plusieurs », « pas mal de », « certains ». Qualsiasi et qualunque, invariables, signifient « n’importe quel » ; placés après le nom, ils prennent une nuance péjorative : un tecnico qualsiasi. Nessuno (« personne », « aucun ») se construit avec non quand il suit le verbe, sans non quand il le précède (fiche G04).",
+   "explication": [
+    {
+     "titre": "Quelqu’un, quelque chose, chacun",
+     "points": [
+      "*qualcuno* (quelqu’un) et *qualcosa* (quelque chose) sont des pronoms.",
+      "*qualcosa* prend *di* devant un adjectif (*qualcosa di marcio*) et *da* devant un infinitif (*qualcosa da bere*).",
+      "*ognuno* et *ciascuno* : « chacun » ; *ogni* (« chaque ») est invariable, toujours suivi d’un nom singulier."
+     ]
+    },
+    {
+     "titre": "Quelques, plusieurs",
+     "points": [
+      "*qualche* + singulier (*qualche chiletto*) ou *alcuni*, *alcune* + pluriel (*alcune domande*).",
+      "*diversi*, *parecchi*, *certi* : « plusieurs », « pas mal de », « certains »."
+     ]
+    },
+    {
+     "titre": "N’importe quel",
+     "points": [
+      "*qualsiasi* et *qualunque*, invariables.",
+      "Placés après le nom, nuance péjorative : *un tecnico qualsiasi*."
+     ]
+    },
+    {
+     "titre": "Nessuno",
+     "points": [
+      "« Personne », « aucun » : avec *non* quand il suit le verbe, sans *non* quand il le précède (fiche G04)."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "C’è qualcosa di marcio in cucina.",
@@ -14760,7 +15774,37 @@
    "famille": "Niveau avancé",
    "niveau": "intermédiaire",
    "objectif": "Relier ses idées : cause, conséquence, opposition, ajout, reformulation et conclusion.",
-   "explication": "Les connecteurs organisent le discours. Pour la cause : siccome (« comme », en tête de phrase), visto che, dato che (« puisque », « vu que »). Pour la conséquence : quindi, dunque (« donc »). Pour l’opposition : invece (« en revanche », « au contraire », « mais en fait »), eppure (« pourtant »). Pour confirmer : infatti (« en effet », parfois « d’ailleurs »). Pour ajouter : oltretutto, oltre tutto (« en plus »), anzi (« et même », ou « au contraire »). Pour nuancer ou revenir à l’essentiel : comunque (« de toute façon », « en tout cas »). Pour reformuler ou conclure : cioè (« c’est-à-dire »), insomma (« bref »). Nel frattempo signifie « pendant ce temps ».",
+   "explication": [
+    {
+     "titre": "À quoi ils servent",
+     "points": [
+      "Les connecteurs organisent le discours."
+     ]
+    },
+    {
+     "titre": "Cause et conséquence",
+     "points": [
+      "Cause : *siccome* (« comme », en tête de phrase), *visto che*, *dato che* (« puisque », « vu que »).",
+      "Conséquence : *quindi*, *dunque* (« donc »)."
+     ]
+    },
+    {
+     "titre": "Opposer, confirmer, ajouter",
+     "points": [
+      "Opposition : *invece* (« en revanche », « au contraire », « mais en fait »), *eppure* (« pourtant »).",
+      "Confirmation : *infatti* (« en effet », parfois « d’ailleurs »).",
+      "Ajout : *oltretutto*, *oltre tutto* (« en plus »), *anzi* (« et même », ou « au contraire »)."
+     ]
+    },
+    {
+     "titre": "Nuancer, reformuler, conclure",
+     "points": [
+      "*comunque* : « de toute façon », « en tout cas », pour nuancer ou revenir à l’essentiel.",
+      "*cioè* : « c’est-à-dire » ; *insomma* : « bref ».",
+      "*nel frattempo* : « pendant ce temps »."
+     ]
+    }
+   ],
    "constructions": [
     {
      "it": "Siccome non c’è nessuno, lo faccio io.",

@@ -33,9 +33,13 @@ const GrammarView=(()=>{
     return intro('La grammaire',`${sheets.length} ${sheets.length===1?'fiche regroupée':'fiches regroupées'} par rubrique : une synthèse, des exemples et des exercices pour pratiquer.`,'OBSERVER · COMPRENDRE · PRATIQUER')+`<div class="grammar-families">${groups}</div>`;
   }
 
+  // Explication : texte simple (ancien format) ou rubriques {titre, points}. *mot* marque l'italien (en italique).
+  function inlineIt(t){return esc(t).replace(/\*([^*]+)\*/g,'<i lang="it">$1</i>');}
+  function explanationText(f){return Array.isArray(f.explication)?f.explication.map(r=>[r.titre,...r.points].join(' ')).join(' ').replace(/\*/g,''):f.explication;}
+  function explanation(f){const body=Array.isArray(f.explication)?f.explication.map(r=>`<h3>${inlineIt(r.titre)}</h3><ul>${r.points.map(t=>`<li>${inlineIt(t)}</li>`).join('')}</ul>`).join(''):`<p>${esc(f.explication)}</p>`;return `<details class="panel grammar-explanation"><summary>Explication</summary><div class="grammar-explanation-body">${body}</div></details>`;}
   function renderSheet(f){
     const index=sheets.indexOf(f);
-    return `<div class="grammar-table-detail grammar-sheet" data-grammar="${esc(f.id)}"><nav class="grammar-breadcrumb" aria-label="Retour aux fiches"><a href="#grammaire">← Les fiches de grammaire</a>${prepositions?.lignes.some(r=>r.fiche===f.id)?'<a href="#grammaire/prepositions">Tableau des prépositions</a>':''}</nav>${intro(f.titre,f.objectif,`${f.id} · ${familyLabel(f.famille)}`)}<div class="demo-actions">${favoriteButton(f.id)}</div><p class="grammar-introduction">${esc(f.explication)}</p><section class="panel grammar-synthesis">${summary(f)}<div class="demo-rules">${f.synthese.reperes.map(t=>`<p>${esc(t)}</p>`).join('')}</div></section>
+    return `<div class="grammar-table-detail grammar-sheet" data-grammar="${esc(f.id)}"><nav class="grammar-breadcrumb" aria-label="Retour aux fiches"><a href="#grammaire">← Les fiches de grammaire</a>${prepositions?.lignes.some(r=>r.fiche===f.id)?'<a href="#grammaire/prepositions">Tableau des prépositions</a>':''}</nav>${intro(f.titre,f.objectif,`${f.id} · ${familyLabel(f.famille)}`)}<div class="demo-actions">${favoriteButton(f.id)}</div>${explanation(f)}<section class="panel grammar-synthesis">${summary(f)}<div class="demo-rules">${f.synthese.reperes.map(t=>`<p>${esc(t)}</p>`).join('')}</div></section>
     <section class="panel grammar-practice"><h2>À vous de jouer</h2><div id="demo-exercise"></div></section>
     <details class="panel grammar-more"><summary>Comprendre et éviter les pièges</summary><div class="grammar-constructions">${f.constructions.map(block).join('')}</div>${f.formation.map(part=>`<h3>${esc(part.texte)}</h3><div class="grammar-form-list">${part.formes.map(t=>`<div>${reading(t)}<p class="fr">${esc(t.fr)}</p></div>`).join('')}</div>`).join('')}<h3>À surveiller</h3><ul>${[...f.pieges,...(f.nuances||[])].map(t=>`<li>${esc(t)}</li>`).join('')}</ul>${f.pour_aller_plus_loin?`<p>${linkSheets(f.pour_aller_plus_loin)}</p>`:''}</details>
     <details class="panel demo-examples"><summary>Exemples dans les leçons · ${f.exemples.length}</summary>${f.exemples.map(e=>`<div class="example-block">${sourceAnchor(e.source)}${block(e)}<details><summary>Repérer la construction</summary>${block(e.cible)}<p>${esc(e.commentaire)}</p></details></div>`).join('')}</details>
@@ -83,9 +87,9 @@ const GrammarView=(()=>{
   }
 
   // Enregistrements pour les favoris et la recherche.
-  function records(){return sheets.map(f=>({id:f.id,type:'grammaire',it:'',fr:f.titre,title:f.titre,note:[f.objectif,f.explication,...f.pieges].join(' '),source:`Fiche ${f.id} · ${familyLabel(f.famille)}`,lesson:null,sheet:f}));}
+  function records(){return sheets.map(f=>({id:f.id,type:'grammaire',it:'',fr:f.titre,title:f.titre,note:[f.objectif,explanationText(f),...f.pieges].join(' '),source:`Fiche ${f.id} · ${familyLabel(f.famille)}`,lesson:null,sheet:f}));}
   function card(r){return `<article class="card grammar-result" id="${esc(r.id)}"><div class="cardtop"><div><span class="meta">Grammaire · <a class="result-link" href="#grammaire/${esc(r.id)}">${esc(r.source)}</a></span><h3><a href="#grammaire/${esc(r.id)}">${esc(r.title)}</a></h3><p>${esc(r.sheet.objectif)}</p></div>${favoriteButton(r.id)}</div></article>`;}
-  function searchDocs(){return sheets.map(f=>({id:f.id,source:'grammaire',kind:'explication',title:f.titre,location:`Fiche ${f.id} · ${familyLabel(f.famille)}`,category:'',chapter:'',lesson:null,lessons:[...f.lecons],themes:[],href:`#grammaire/${f.id}`,parts:[{lang:'fr',text:f.objectif},{lang:'fr',text:f.explication},...f.exemples.flatMap(e=>[{lang:'it',text:e.it},{lang:'fr',text:e.fr}])],context:[...f.pieges,...f.synthese.reperes].map(text=>({lang:'fr',text}))}));}
+  function searchDocs(){return sheets.map(f=>({id:f.id,source:'grammaire',kind:'explication',title:f.titre,location:`Fiche ${f.id} · ${familyLabel(f.famille)}`,category:'',chapter:'',lesson:null,lessons:[...f.lecons],themes:[],href:`#grammaire/${f.id}`,parts:[{lang:'fr',text:f.objectif},{lang:'fr',text:explanationText(f)},...f.exemples.flatMap(e=>[{lang:'it',text:e.it},{lang:'fr',text:e.fr}])],context:[...f.pieges,...f.synthese.reperes].map(text=>({lang:'fr',text}))}));}
 
   return {load,render,afterRender,lessonLinks,records,card,searchDocs,get count(){return sheets.length;}};
 })();

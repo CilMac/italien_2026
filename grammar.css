@@ -49,3 +49,12 @@
 .particles-summary td{vertical-align:top}.particle-sheet-link{display:block;font-size:13px;margin-top:6px}.particles-summary .grammar-source{font-size:12px}
 @media(max-width:760px){.grammar-sheet .grammar-synthesis{padding:12px}.grammar-summary-table th,.grammar-summary-table td{padding:8px}.grammar-options{grid-template-columns:1fr}.grammar-options .choice{flex-direction:row;align-items:center}.grammar-options .choose-answer{flex:0 0 auto}.grammar-form-list{grid-template-columns:1fr}}
 @media(max-width:600px){.grammar-family{padding:16px 12px}.grammar-family .grammar-card{padding:16px}}
+/* Explication repliée par défaut, en rubriques courtes (1er décembre 2026) */
+.grammar-sheet details.grammar-explanation{margin:12px 0 22px;background:#f0edf5;border-left:3px solid #b5a6c3;border-radius:0 16px 16px 0}
+.grammar-explanation-body h3{margin:16px 0 4px;font:600 17px/1.4 Georgia,serif}
+.grammar-explanation-body h3:first-child{margin-top:6px}
+.grammar-explanation-body ul{margin:4px 0 8px;padding-left:22px}
+.grammar-explanation-body li{margin:5px 0;font-size:17px;line-height:1.6;overflow-wrap:anywhere}
+.grammar-explanation-body p{font-size:17px;line-height:1.7;overflow-wrap:anywhere}
+.grammar-explanation-body i[lang="it"]{font-style:italic;color:#2f5a3d}
+

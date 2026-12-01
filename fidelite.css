@@ -77,3 +77,23 @@
 .seal-icon img{display:block;width:100%;height:100%;object-fit:cover}
 .navigation-dock .seal.seal-icon{width:56px;height:56px}.navigation-dock.is-scrolled .seal.seal-icon{width:42px;height:42px}
 @media(max-width:760px){.navigation-dock .seal.seal-icon,.navigation-dock.is-scrolled .seal.seal-icon{width:40px;height:40px;padding:0}}
+/* Fenêtre « À propos » (1er décembre 2026), transposée de Météo_IA : en-tête et onglets fixes, corps qui défile, pied toujours visible */
+dialog.info-modal{width:min(720px,calc(100vw - 24px));max-height:calc(100dvh - 24px);margin:auto;padding:0;overflow:hidden;box-shadow:0 16px 70px #343c3835}
+dialog.info-modal[open]{display:flex;flex-direction:column}
+.info-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px 8px}
+.info-head h2{flex:1 1 auto;min-width:0;margin:0;font:400 25px/1.3 Georgia,serif}
+.info-close{flex:none;min-width:44px;min-height:44px}
+.info-tabs{display:flex;gap:8px;padding:4px 22px 12px;border-bottom:1px solid var(--line)}
+.info-tab{flex:1;min-height:44px;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--sage);color:var(--ink);font:inherit;font-size:16px;cursor:pointer}
+.info-tab:hover{filter:brightness(.97)}
+.info-tab[aria-selected="true"]{background:var(--surface);border:2px solid var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.info-body{flex:1 1 auto;min-height:0;overflow-y:auto;padding:8px 22px 18px;overscroll-behavior:contain}
+.info-body h3{margin:22px 0 6px;font:600 18px/1.35 Georgia,serif}
+.info-body h3:first-child{margin-top:12px}
+.info-body p,.info-body li{font-size:16px;line-height:1.6}
+.info-body ul{margin:6px 0;padding-left:20px}
+.info-body li{margin:4px 0}
+.info-body code{padding:1px 5px;border-radius:5px;background:var(--sage);font:14px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere}
+.info-foot{padding:10px 22px 14px;border-top:1px solid var(--line);background:var(--surface)}
+.info-foot p{margin:0;text-align:center;color:var(--muted);font-size:14px}
+@media(max-width:560px){.info-head,.info-tabs,.info-body,.info-foot{padding-left:14px;padding-right:14px}.info-tabs{gap:6px}.info-tab{flex:1 1 auto;padding:8px 4px;font-size:15px}.info-head h2{font-size:21px}}
