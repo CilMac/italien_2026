@@ -1,0 +1,65 @@
+/* Atelier — lot 1 : choix de l’activité, réglages communs, activité Traduire. */
+.atelier{max-width:1050px;margin:auto}
+.atelier .panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 26px;margin:0 0 18px}
+.atelier h2{font:24px/1.3 Georgia,serif;margin:0 0 16px}
+.atelier-activities{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;border:0;padding:0;margin:0 0 22px}
+.atelier-activity{position:relative;display:block;padding:16px 18px 16px 50px;border:1px solid var(--line);border-radius:14px;background:var(--sage);cursor:pointer;min-width:0}
+.atelier-activity input{position:absolute;left:18px;top:19px;margin:0;accent-color:#52664d}
+.atelier-activity-title{display:block;font:20px/1.3 Georgia,serif;color:#304831}
+.atelier-activity-title small{font:13px system-ui,-apple-system,sans-serif;color:var(--muted);background:#fff9;border-radius:6px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.atelier-activity-text{display:block;font-size:15px;color:var(--ink);margin-top:4px}
+.atelier-activity:has(input:checked){border-color:#52664d;box-shadow:0 0 0 2px #52664d inset}
+.atelier-activity:has(input:focus-visible){outline:3px solid #698794;outline-offset:3px}
+.atelier-activity.is-soon{background:#f1f0ea;cursor:default}
+.atelier-activity.is-soon .atelier-activity-title{color:var(--muted)}
+.atelier-activity.is-soon .atelier-activity-text{color:var(--muted)}
+.atelier-settings{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:flex-end;padding-top:20px;border-top:3px solid #a2af9b}
+.atelier-settings label{display:flex;flex-direction:column;gap:5px;font-size:14px;color:var(--muted);min-width:0;max-width:100%}
+.atelier-settings select{color:var(--ink);font-size:16px;max-width:100%}
+.atelier-available{margin:16px 0 0;color:var(--muted)}
+.atelier-available.is-error{color:#8a3b2e}
+.atelier-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.atelier button.atelier-primary{background:#52664d;border-color:#52664d;color:#fff}
+.atelier button.atelier-primary:hover{background:#435640}
+.atelier-progress{display:flex;align-items:center;gap:14px;font-size:14px;color:var(--muted);margin-bottom:18px}
+.atelier-progress>span:first-child{white-space:nowrap}
+.atelier-bar{flex:1;height:6px;background:#e7e9e0;border-radius:6px;overflow:hidden}
+.atelier-bar>span{display:block;height:100%;background:#7d9573;transition:width .2s}
+.atelier-prompt{font:22px/1.5 Georgia,serif;margin:4px 0 20px}
+.atelier-prompt-it .italian-audio{font-size:var(--italian-size,24px)}
+.atelier-typed-label{display:block;font-size:15px;margin-bottom:6px}
+.atelier-typed-label .muted{font-size:14px}
+.atelier textarea{width:100%;font:inherit;font-size:19px;line-height:1.5;padding:12px 14px;border:1px solid #cbd0c4;border-radius:12px;background:#fff;resize:vertical}
+.atelier textarea[readonly]{background:#f6f5ef;color:var(--muted)}
+.atelier-answer{margin-top:20px;padding:18px 20px;border-radius:14px;background:#f1f3ed;border-left:3px solid #a2af9b}
+.atelier-answer .eyebrow{margin-bottom:4px}
+.atelier-solution{margin:0 0 12px}
+.atelier-solution .italian-audio{font-size:var(--italian-size,24px)}
+.atelier-solution[lang=fr]{font:21px/1.5 Georgia,serif}
+.atelier-compare p{margin:6px 0;line-height:1.7}
+.atelier-compare-label{display:inline-block;min-width:92px;font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}
+.atelier-compare mark{border-radius:4px;padding:0 3px}
+mark.atelier-extra{background:#f3d9d2}
+mark.atelier-missing{background:#f5e8bb}
+.atelier-hint{font-size:14px;color:var(--muted)}
+.atelier-same{color:#3f5a3a;font-weight:500}
+.atelier-note{font-size:15px;border-left:3px solid #b5a6c3;background:#f0edf5;padding:8px 14px;border-radius:0 10px 10px 0}
+.atelier-verdict{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.atelier-verdict button[aria-pressed=true]{background:#52664d;border-color:#52664d;color:#fff}
+.atelier-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
+.atelier-nav button{font-size:15px;padding:7px 14px}
+.atelier-tally{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0;margin:0 0 10px}
+.atelier-tally li{background:var(--sage);border-radius:12px;padding:10px 16px}
+.atelier-tally strong{font-size:22px;margin-right:4px}
+.atelier-review-list{list-style:none;padding:0}
+.atelier-review-list li{border-bottom:1px solid var(--line);padding:12px 0}
+.atelier-review-list p{margin:4px 0}
+.atelier-review-list .italian-audio{font-size:var(--italian-size,24px)}
+@media(max-width:700px){
+  .atelier .panel{padding:16px}
+  .atelier-activities{grid-template-columns:1fr}
+  .atelier-settings{flex-direction:column;align-items:stretch}
+  .atelier-settings select{width:100%}
+  .atelier-prompt{font-size:20px}
+  .atelier-nav button{flex:1 1 auto}
+}

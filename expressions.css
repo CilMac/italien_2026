@@ -6,3 +6,39 @@
 .expressions-page .eyebrow{font-size:11px;letter-spacing:2px;font-weight:600}
 .expressions-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.expression-collection{width:100%;margin:0;color:var(--muted);font-size:14px}.expressions-tools input[type=search]{flex:1 1 280px;min-width:0}.expressions-tools select{max-width:100%;min-width:0}.expressions-tools label{display:flex;align-items:center;gap:6px}.expressions-tools input[type=checkbox]{width:auto}.expression-help{font-size:14px}.expression-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}.expression-card{min-width:0;overflow-wrap:anywhere;padding:22px;background:#fffefb}.expression-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.expression-card .number{font-size:12px;letter-spacing:1px;color:var(--muted)}.expression-card-actions{display:flex;gap:8px;flex-shrink:0}.expression-listen{color:#185f31;min-width:40px;min-height:40px}.expression-card .italian{font-size:var(--italian-size,24px);line-height:1.65;margin:12px 0 4px}.expression-card .fr{font-family:Georgia,"Times New Roman",serif;font-size:21px;font-weight:400;margin:4px 0}.expression-context{margin-top:16px}.expression-context summary{color:#50664b}.expression-context-label{font-size:13px;color:var(--muted);margin-top:16px}.expression-note{font-size:15px}.expression-context a,.expression-card>p>a{text-decoration:underline;color:#3e626b;font-size:14px}.expression-match{font-size:14px;background:#f4f0e4;padding:10px;border-radius:8px}.expression-match mark{background:#f2dfaa}.expression-grid>.empty{grid-column:1/-1}
 @media(max-width:760px){.expression-grid{grid-template-columns:1fr}.expressions-page .header,.expressions-page #nav,.expressions-page main,.expressions-page footer{padding-left:18px;padding-right:18px}.expression-card{padding:18px}.expressions-tools label{width:100%}}
+/* Deux collections, transposées du modèle japonais : sélecteur, registre, mise en garde, source vérifiée. */
+.expression-collections{display:flex;flex-wrap:wrap;gap:8px;width:100%}
+.expression-collections .expression-collection-button{flex:1;text-align:center;background:#eef3ea;border:1px solid var(--line);border-radius:12px;padding:9px 16px}
+.expression-collections .expression-collection-button:hover{border-color:#91a583;background:#e2ebdf}
+.expression-collections .expression-collection-button[aria-pressed=true]{background:var(--sage);border-color:#8ca18a;font-weight:600}
+.expression-register{margin:10px 0}
+.expression-register .pill{display:inline-block;background:var(--lavender);border-radius:6px;padding:3px 9px;font-size:12px;color:var(--ink)}
+.expression-caution{background:#fff4df;border-left:3px solid #a97930;padding:10px 12px;font-size:14px;border-radius:0 8px 8px 0}
+.expression-verified{font-size:14px;color:var(--muted)}
+.expression-verified a.grammar-external{color:#415f66;text-decoration:underline;text-underline-offset:3px}
+.expression-verified a.grammar-external::after{content:" ↗";text-decoration:none;display:inline-block}
+.expression-card.highlight{outline:3px solid #d8be81;outline-offset:2px}
+/* Mode compressé : interrupteur et lignes alternées repris du Dictionnaire (dictionary.css). */
+.expression-view-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:16px 0;font-size:14px}
+.expression-view-bar [role=status]{margin:0}
+#expression-compact{min-height:44px;font-size:14px;flex-shrink:0}
+#expression-compact span{border-radius:12px;background:#e2ebdf;padding:3px 7px;margin-left:6px}
+.expression-grid.expression-compact{display:block;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.expression-compact .expression-card{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;border:0;border-top:2px solid #bac5b5;border-radius:0;padding:7px 12px;margin:0;box-shadow:none;background:#fffefb}
+.expression-compact .expression-card:first-child{border-top:0}
+.expression-compact .expression-card:nth-child(even){background:#eaf0e6}
+.expression-compact .expression-card.highlight{outline-offset:-3px}
+.expression-compact .expression-card-head{order:6;margin-left:auto}
+.expression-compact .expression-card .number{display:none}
+.expression-compact .expression-card .italian{order:1;font-size:calc(var(--italian-size,24px) * .7);margin:0;line-height:1.4}
+.expression-compact .expression-card .fr{order:2;font-size:15px;margin:0}
+.expression-compact .expression-card>.translation{order:2;margin:0;font-size:14px}
+.expression-compact .expression-register{order:3;margin:0}
+.expression-compact .expression-context{order:4;margin:0;font-size:13px}
+.expression-compact .expression-context summary{padding:0;min-height:32px;display:flex;align-items:center;gap:6px}
+.expression-compact .expression-context summary::before{content:'▸'}
+.expression-compact .expression-context[open] summary::before{content:'▾'}
+.expression-compact .expression-context[open]{order:7;flex-basis:100%;border-top:1px solid var(--line);padding-top:6px}
+.expression-compact .expression-caution,.expression-compact .expression-match{order:8;flex-basis:100%;margin:2px 0;padding:4px 10px;font-size:13px}
+.expression-compact .expression-card-actions button{min-height:32px;min-width:32px;padding:2px 8px}
+@media(max-width:600px){.expression-view-bar{flex-wrap:wrap}}

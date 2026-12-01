@@ -1,0 +1,1281 @@
+{
+ "schema_version": "1.0",
+ "title": "Expressions italiennes familières",
+ "description": "Réactions, exclamations, ras-le-bol, accord, réassurance, amour et amitié, table et fête, argent, colère, peur et encouragements de la conversation courante, hors méthode, sans vocabulaire vulgaire. Chaque expression a été vérifiée dans une ressource Treccani ; l’ensemble n’a pas été relu par un linguiste.",
+ "editorial_version": "2026-12-01 — lots 1 à 3",
+ "entries": [
+  {
+   "id": "F001",
+   "it": "Che figata!",
+   "fr": "Trop bien ! / Trop cool !",
+   "category": "réaction",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Enthousiasme devant une chose, une idée, un objet.",
+   "note": "Né dans le langage des jeunes, aujourd’hui répandu bien au-delà.",
+   "verification": {
+    "titre": "Treccani, magazine : « La parola ai giovani » (V)",
+    "url": "https://www.treccani.it/magazine/lingua_italiana/articoli/scritto_e_parlato/lingua_giovani05.html"
+   }
+  },
+  {
+   "id": "F002",
+   "it": "Ma dai!",
+   "fr": "Sans blague ! / Allez !",
+   "category": "réaction",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Surprise ou incrédulité ; aussi pour encourager ou pousser l’autre.",
+   "note": "Écrit aussi « maddai » à l’écrit informel.",
+   "verification": {
+    "titre": "Treccani, magazine : « Ma dai mille volti »",
+    "url": "https://www.treccani.it/magazine/lingua_italiana/articoli/scritto_e_parlato/Ma.html"
+   }
+  },
+  {
+   "id": "F003",
+   "it": "Non ci posso credere!",
+   "fr": "Je n’y crois pas !",
+   "category": "réaction",
+   "register": "courant",
+   "intensity": 2,
+   "usage": "Grand étonnement ou déception.",
+   "note": "Treccani donne la tournure voisine « non posso crederlo ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : credere",
+    "url": "https://www.treccani.it/vocabolario/credere/"
+   }
+  },
+  {
+   "id": "F004",
+   "it": "Che schifo!",
+   "fr": "Beurk ! / C’est dégoûtant !",
+   "category": "réaction",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Dégoût, au propre (nourriture, saleté) comme au figuré (une chose mal faite, injuste).",
+   "note": "« Fare schifo » : être dégoûtant, ou être nul.",
+   "verification": {
+    "titre": "Vocabolario Treccani : schifo¹",
+    "url": "https://www.treccani.it/vocabolario/schifo1/"
+   }
+  },
+  {
+   "id": "F005",
+   "it": "Che casino!",
+   "fr": "Quel bazar ! / Quelle pagaille !",
+   "category": "réaction",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Désordre, bruit, situation embrouillée.",
+   "note": "« Non fate casino! » : ne faites pas de bruit, de désordre.",
+   "caution": "Au sens propre ancien, « casino » désigne une maison close ; le casino de jeux se dit « casinò ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : casino",
+    "url": "https://www.treccani.it/vocabolario/casino/"
+   }
+  },
+  {
+   "id": "F006",
+   "it": "Accidenti!",
+   "fr": "Zut ! / Mince ! / Ça alors !",
+   "category": "réaction",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Contrariété, colère ou surprise.",
+   "note": "Formes adoucies : acciderba, accipicchia.",
+   "verification": {
+    "titre": "Vocabolario Treccani : accidenti",
+    "url": "https://www.treccani.it/vocabolario/accidenti/"
+   }
+  },
+  {
+   "id": "F007",
+   "it": "Cavolo!",
+   "fr": "Mince ! / Punaise !",
+   "category": "réaction",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Surprise, admiration ou agacement.",
+   "note": "Littéralement « chou ». « Col cavolo! » : sûrement pas !",
+   "caution": "Remplace par euphémisme un mot vulgaire : à garder pour les échanges détendus.",
+   "verification": {
+    "titre": "Vocabolario Treccani : cavolo",
+    "url": "https://www.treccani.it/vocabolario/cavolo/"
+   }
+  },
+  {
+   "id": "F008",
+   "it": "Mannaggia!",
+   "fr": "Zut ! / Bon sang !",
+   "category": "réaction",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Contrariété ; aussi « mannaggia la miseria! ».",
+   "note": "Régional : très répandu dans le centre et le sud de l’Italie.",
+   "verification": {
+    "titre": "Vocabolario Treccani : mannaggia",
+    "url": "https://www.treccani.it/vocabolario/mannaggia/"
+   }
+  },
+  {
+   "id": "F009",
+   "it": "Magari!",
+   "fr": "Si seulement ! / Volontiers !",
+   "category": "réaction",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Réponse à une proposition souhaitable mais peu probable, ou acceptation enthousiaste.",
+   "note": "Suivi du subjonctif, il exprime un souhait (fiche G39).",
+   "verification": {
+    "titre": "Vocabolario Treccani : magari",
+    "url": "https://www.treccani.it/vocabolario/magari/"
+   }
+  },
+  {
+   "id": "F010",
+   "it": "Boh!",
+   "fr": "Aucune idée. / Bof.",
+   "category": "hésitation",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Ignorance, incertitude, parfois indifférence.",
+   "note": "Souvent accompagné d’un haussement d’épaules.",
+   "verification": {
+    "titre": "Vocabolario Treccani : boh",
+    "url": "https://www.treccani.it/vocabolario/boh/"
+   }
+  },
+  {
+   "id": "F011",
+   "it": "Mah…",
+   "fr": "Bof… / Mouais…",
+   "category": "hésitation",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "En début de réponse : doute ; en fin de phrase : déception ou résignation.",
+   "note": "Variante écrite de « ma ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : ma²",
+    "url": "https://www.treccani.it/vocabolario/ma2/"
+   }
+  },
+  {
+   "id": "F012",
+   "it": "Ci sta.",
+   "fr": "Ça se tient. / Ça me va.",
+   "category": "accord",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Approuver une idée ou une proposition, à la manière de « va bene ».",
+   "note": "Très fréquent chez les jeunes ; parfois jugé usé.",
+   "verification": {
+    "titre": "Treccani, magazine : « Daje, apericena e altri modi di dire »",
+    "url": "https://www.treccani.it/magazine/atlante/societa/Daje_apericena_e_altri_modi_di_dire_dell_italiano_pazzesco.html"
+   }
+  },
+  {
+   "id": "F013",
+   "it": "Vabbè.",
+   "fr": "Bon, d’accord. / Bref.",
+   "category": "accord",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Accepter sans enthousiasme, ou clore un sujet.",
+   "note": "Contraction de « va bene » ; à éviter dans un écrit formel.",
+   "verification": {
+    "titre": "Treccani, consulenza linguistica : la grafia di « vabbè »",
+    "url": "https://www.treccani.it/magazine/lingua_italiana/domande_e_risposte/grammatica/grammatica_861.html"
+   }
+  },
+  {
+   "id": "F014",
+   "it": "Ci sto!",
+   "fr": "Je suis partant !",
+   "category": "accord",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Accepter de participer à une sortie, un projet.",
+   "note": "Du verbe « starci » : participer, être d’accord.",
+   "verification": {
+    "titre": "Vocabolario Treccani : stare",
+    "url": "https://www.treccani.it/vocabolario/stare/"
+   }
+  },
+  {
+   "id": "F015",
+   "it": "Stai tranquillo! / Stai tranquilla!",
+   "fr": "T’inquiète ! / Sois tranquille !",
+   "category": "réassurance",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Rassurer quelqu’un ; à l’oral, souvent « tranquillo! » seul.",
+   "note": "Avec Lei : « stia tranquillo ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : tranquillo",
+    "url": "https://www.treccani.it/vocabolario/tranquillo/"
+   }
+  },
+  {
+   "id": "F016",
+   "it": "Non fa niente.",
+   "fr": "Ce n’est pas grave.",
+   "category": "réassurance",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Répondre à une excuse ou minimiser un contretemps.",
+   "note": "Treccani donne la forme « non fa nulla », au sens de « non importa ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : fare²",
+    "url": "https://www.treccani.it/vocabolario/fare2/"
+   }
+  },
+  {
+   "id": "F017",
+   "it": "Ci mancherebbe (altro)!",
+   "fr": "Mais bien sûr ! / Il ne manquerait plus que ça !",
+   "category": "réassurance",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Répondre à un remerciement ou à une demande : « c’est la moindre des choses ».",
+   "note": "Selon le ton, peut aussi écarter une chose désagréable.",
+   "verification": {
+    "titre": "Vocabolario Treccani : altro²",
+    "url": "https://www.treccani.it/vocabolario/altro2/"
+   }
+  },
+  {
+   "id": "F018",
+   "it": "Su, dai!",
+   "fr": "Allez, courage !",
+   "category": "réassurance",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Encourager, presser quelqu’un.",
+   "note": "Aussi « su, coraggio! », « su, ragazzi, andiamo! ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : su",
+    "url": "https://www.treccani.it/vocabolario/su/"
+   }
+  },
+  {
+   "id": "F019",
+   "it": "Uffa!",
+   "fr": "Pff ! / Ras-le-bol !",
+   "category": "ras-le-bol",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Agacement, ennui, impatience.",
+   "note": "Se dit en soufflant ; variante « uff! ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : uff",
+    "url": "https://www.treccani.it/vocabolario/uff/"
+   }
+  },
+  {
+   "id": "F020",
+   "it": "Che rottura!",
+   "fr": "Quelle plaie ! / Quelle barbe !",
+   "category": "ras-le-bol",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Une chose ou une personne pénible.",
+   "note": "Forme complète familière : « che rottura di scatole! ».",
+   "caution": "Les variantes avec d’autres compléments sont vulgaires.",
+   "verification": {
+    "titre": "Vocabolario Treccani : rottura",
+    "url": "https://www.treccani.it/vocabolario/rottura/"
+   }
+  },
+  {
+   "id": "F021",
+   "it": "Non ne posso più!",
+   "fr": "Je n’en peux plus !",
+   "category": "ras-le-bol",
+   "register": "courant",
+   "intensity": 2,
+   "usage": "Fatigue ou exaspération ; « non ne posso più di lui ».",
+   "note": "Du verbe « poterne più ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : potere²",
+    "url": "https://www.treccani.it/vocabolario/potere2/"
+   }
+  },
+  {
+   "id": "F022",
+   "it": "Basta!",
+   "fr": "Ça suffit !",
+   "category": "ras-le-bol",
+   "register": "courant",
+   "intensity": 2,
+   "usage": "Faire cesser quelque chose ; « basta, non voglio sentire altro! ».",
+   "note": "Du verbe « bastare ».",
+   "caution": "Peut sonner sec selon le ton.",
+   "verification": {
+    "titre": "Vocabolario Treccani : bastare",
+    "url": "https://www.treccani.it/vocabolario/bastare/"
+   }
+  },
+  {
+   "id": "F023",
+   "it": "Sei fuori (di testa)?",
+   "fr": "T’es dingue ? / Ça va pas la tête ?",
+   "category": "protestation",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Réagir à une idée ou un comportement jugé absurde.",
+   "note": "Né dans l’argot, passé dans l’usage courant avec un sens atténué.",
+   "caution": "Peut vexer : à réserver aux proches.",
+   "verification": {
+    "titre": "Vocabolario Treccani : testa¹",
+    "url": "https://www.treccani.it/vocabolario/testa1/"
+   }
+  },
+  {
+   "id": "F024",
+   "it": "Smettila!",
+   "fr": "Arrête !",
+   "category": "protestation",
+   "register": "courant",
+   "intensity": 2,
+   "usage": "Faire cesser une taquinerie, un ton, un comportement.",
+   "note": "Pluriel : « smettetela! » ; « vuoi smetterla? ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : smettere",
+    "url": "https://www.treccani.it/vocabolario/smettere/"
+   }
+  },
+  {
+   "id": "F025",
+   "it": "Non fare il furbo!",
+   "fr": "Ne fais pas le malin !",
+   "category": "protestation",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Reprendre quelqu’un qui essaie de tricher ou de profiter.",
+   "note": "« Furbo » : rusé, malin, souvent péjoratif.",
+   "verification": {
+    "titre": "Vocabolario Treccani : furbo",
+    "url": "https://www.treccani.it/vocabolario/furbo/"
+   }
+  },
+  {
+   "id": "F026",
+   "it": "Pazienza!",
+   "fr": "Tant pis !",
+   "category": "résignation",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Accepter une petite déception.",
+   "note": "« Santa pazienza! » : colère à peine contenue.",
+   "verification": {
+    "titre": "Vocabolario Treccani : pazienza",
+    "url": "https://www.treccani.it/vocabolario/pazienza/"
+   }
+  },
+  {
+   "id": "F027",
+   "it": "Che ci vuoi fare?",
+   "fr": "Qu’est-ce que tu veux y faire ?",
+   "category": "résignation",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Constater qu’on n’y peut rien.",
+   "note": "Treccani range ce type de formule (« che vuoi? ») parmi les marques de résignation.",
+   "verification": {
+    "titre": "Vocabolario Treccani : volere²",
+    "url": "https://www.treccani.it/vocabolario/volere2/"
+   }
+  },
+  {
+   "id": "F028",
+   "it": "Sono a pezzi.",
+   "fr": "Je suis crevé.",
+   "category": "fatigue",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Grande fatigue physique ou morale.",
+   "note": "Littéralement « je suis en morceaux ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : pezzo",
+    "url": "https://www.treccani.it/vocabolario/pezzo/"
+   }
+  },
+  {
+   "id": "F029",
+   "it": "Che forza!",
+   "fr": "Trop fort ! / Génial !",
+   "category": "réaction",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Admiration devant une personne, un exploit, un spectacle.",
+   "note": "Langage des jeunes ; aussi « sei una forza! » : tu es génial.",
+   "verification": {
+    "titre": "Vocabolario Treccani : forza",
+    "url": "https://www.treccani.it/vocabolario/forza/"
+   }
+  },
+  {
+   "id": "F030",
+   "it": "Che fico! / Che figo!",
+   "fr": "Trop cool ! / Trop beau !",
+   "category": "réaction",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Pour une chose qui plaît beaucoup, ou une personne élégante et séduisante.",
+   "note": "Langage des jeunes ; les deux orthographes existent. L’origine du mot est discutée.",
+   "verification": {
+    "titre": "Vocabolario Treccani : fico¹",
+    "url": "https://www.treccani.it/vocabolario/fico1/"
+   }
+  },
+  {
+   "id": "F031",
+   "it": "Pazzesco!",
+   "fr": "Dingue ! / Incroyable !",
+   "category": "réaction",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Ce qui sort de l’ordinaire, en bien ou en mal ; « una fame pazzesca » : une faim de loup.",
+   "note": "Sens premier : absurde, insensé.",
+   "verification": {
+    "titre": "Vocabolario Treccani : pazzesco",
+    "url": "https://www.treccani.it/vocabolario/pazzesco/"
+   }
+  },
+  {
+   "id": "F032",
+   "it": "Sei mitico!",
+   "fr": "T’es génial !",
+   "category": "compliment",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Admirer une personne ou un geste ; aussi « un gol mitico ».",
+   "note": "Langage des jeunes ; « sei un mito » s’entend aussi.",
+   "verification": {
+    "titre": "Vocabolario Treccani : mitico",
+    "url": "https://www.treccani.it/vocabolario/mitico/"
+   }
+  },
+  {
+   "id": "F033",
+   "it": "Caspita!",
+   "fr": "Ça alors ! / Mince alors !",
+   "category": "réaction",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Surprise ou admiration ; parfois léger agacement.",
+   "note": "Formes plaisantes : caspiterina, caspiterétta.",
+   "caution": "Altération adoucie d’un mot vulgaire, aujourd’hui sans connotation.",
+   "verification": {
+    "titre": "Vocabolario Treccani : caspita",
+    "url": "https://www.treccani.it/vocabolario/caspita/"
+   }
+  },
+  {
+   "id": "F034",
+   "it": "Ma va'!",
+   "fr": "Allons donc ! / Penses-tu !",
+   "category": "incrédulité",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Rejeter une affirmation jugée absurde ou couper court.",
+   "note": "S’écrit avec une apostrophe, jamais un accent ; variante « ma va' là! ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : camminare",
+    "url": "https://www.treccani.it/vocabolario/camminare/"
+   }
+  },
+  {
+   "id": "F035",
+   "it": "Sul serio?",
+   "fr": "Sérieux ? / Vraiment ?",
+   "category": "incrédulité",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Demander confirmation d’une nouvelle étonnante.",
+   "note": "Sans point d’interrogation : « parlo sul serio », je parle sérieusement.",
+   "verification": {
+    "titre": "Treccani, Sinonimi e Contrari : serio",
+    "url": "https://www.treccani.it/vocabolario/serio_(Sinonimi-e-Contrari)/"
+   }
+  },
+  {
+   "id": "F036",
+   "it": "Stai scherzando? / Scherzi?",
+   "fr": "Tu plaisantes ?",
+   "category": "incrédulité",
+   "register": "courant",
+   "intensity": 2,
+   "usage": "Réagir à une nouvelle surprenante ou difficile à croire.",
+   "note": "Avec Lei : « sta scherzando? ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : scherzare",
+    "url": "https://www.treccani.it/vocabolario/scherzare/"
+   }
+  },
+  {
+   "id": "F037",
+   "it": "Eccome!",
+   "fr": "Et comment !",
+   "category": "accord",
+   "register": "courant",
+   "intensity": 2,
+   "usage": "Confirmer avec force : « Ti sei stancato? » « Eccome! ».",
+   "note": "Graphie soudée de « e come ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : eccome",
+    "url": "https://www.treccani.it/vocabolario/eccome/"
+   }
+  },
+  {
+   "id": "F038",
+   "it": "Come no!",
+   "fr": "Bien sûr ! / Mais oui, c’est ça !",
+   "category": "accord",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Accepter avec empressement : « Posso venire? » « Come no! ».",
+   "note": "Souvent ironique, pour dire le contraire.",
+   "caution": "Selon le ton, signifie « sûrement pas ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : no",
+    "url": "https://www.treccani.it/vocabolario/no/"
+   }
+  },
+  {
+   "id": "F039",
+   "it": "Che iella!",
+   "fr": "Quelle poisse !",
+   "category": "réaction",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Une série de malchances ; « avere la iella ».",
+   "note": "« Iellato » : qui n’a pas de chance.",
+   "verification": {
+    "titre": "Vocabolario Treccani : iella",
+    "url": "https://www.treccani.it/vocabolario/iella/"
+   }
+  },
+  {
+   "id": "F040",
+   "it": "Morire dal ridere",
+   "fr": "Mourir de rire",
+   "category": "réaction",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "« Mi fai morire dal ridere! » : tu me fais mourir de rire.",
+   "note": "Variante plus forte : « crepare dal ridere ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : ridere",
+    "url": "https://www.treccani.it/vocabolario/ridere/"
+   }
+  },
+  {
+   "id": "F041",
+   "it": "Che carino! / Che carina!",
+   "fr": "Comme c’est mignon ! / C’est gentil !",
+   "category": "compliment",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Une chose jolie, ou un geste attentionné : « sei molto carino a venire ».",
+   "note": "Diminutif de « caro ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : carino",
+    "url": "https://www.treccani.it/vocabolario/carino/"
+   }
+  },
+  {
+   "id": "F042",
+   "it": "Sei in gamba!",
+   "fr": "T’es doué ! / T’assures !",
+   "category": "compliment",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Saluer la compétence ou le dynamisme de quelqu’un.",
+   "note": "Aussi « essere in gamba » : être en forme. Par plaisanterie : « in gambissima ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : gamba",
+    "url": "https://www.treccani.it/vocabolario/gamba/"
+   }
+  },
+  {
+   "id": "F043",
+   "it": "Complimenti!",
+   "fr": "Félicitations ! / Bravo !",
+   "category": "compliment",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Féliciter pour un succès, un plat, une tenue.",
+   "note": "Formule de politesse très fréquente.",
+   "caution": "Souvent ironique : « hai combinato un bel pasticcio, complimenti! ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : complimento²",
+    "url": "https://www.treccani.it/vocabolario/complimento2/"
+   }
+  },
+  {
+   "id": "F044",
+   "it": "Rompiscatole",
+   "fr": "Casse-pieds",
+   "category": "taquinerie",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Une personne qui importune ; « sei un rompiscatole! ».",
+   "note": "Invariable ; abrégé familier : « rompi ».",
+   "caution": "Les variantes avec d’autres mots sont vulgaires.",
+   "verification": {
+    "titre": "Vocabolario Treccani : rompiscatole",
+    "url": "https://www.treccani.it/vocabolario/rompiscatole/"
+   }
+  },
+  {
+   "id": "F045",
+   "it": "Ficcanaso",
+   "fr": "Fouineur / Fouineuse",
+   "category": "taquinerie",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Quelqu’un qui fourre son nez partout.",
+   "note": "Littéralement « fourre-nez » ; « ficcare il naso » : fourrer son nez.",
+   "verification": {
+    "titre": "Vocabolario Treccani : ficcanaso",
+    "url": "https://www.treccani.it/vocabolario/ficcanaso/"
+   }
+  },
+  {
+   "id": "F046",
+   "it": "Secchione / Secchiona",
+   "fr": "Bûcheur / Bûcheuse, intello",
+   "category": "taquinerie",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Argot scolaire, moqueur ou affectueux.",
+   "note": "Celui qui réussit à force de travail obstiné.",
+   "verification": {
+    "titre": "Vocabolario Treccani : secchione",
+    "url": "https://www.treccani.it/vocabolario/secchione/"
+   }
+  },
+  {
+   "id": "F047",
+   "it": "Non fare lo spiritoso!",
+   "fr": "Ne fais pas le malin ! / Arrête de faire le rigolo !",
+   "category": "protestation",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Reprendre quelqu’un qui plaisante à contretemps.",
+   "note": "« C’è poco da fare lo spiritoso » : il n’y a pas de quoi rire.",
+   "verification": {
+    "titre": "Vocabolario Treccani : bellospirito",
+    "url": "https://www.treccani.it/vocabolario/bellospirito/"
+   }
+  },
+  {
+   "id": "F048",
+   "it": "Che figuraccia!",
+   "fr": "La honte ! / Quelle gaffe !",
+   "category": "réaction",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Après une maladresse en public.",
+   "note": "Péjoratif de « figura » ; voir aussi « fare bella / brutta figura » dans les expressions de la méthode.",
+   "verification": {
+    "titre": "Treccani, Sinonimi e Contrari : figuraccia",
+    "url": "https://www.treccani.it/vocabolario/figuraccia_(Sinonimi-e-Contrari)/"
+   }
+  },
+  {
+   "id": "F049",
+   "it": "Sono stufo! / Sono stufa!",
+   "fr": "J’en ai marre !",
+   "category": "ras-le-bol",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Lassitude ou exaspération ; « sono stufo dei tuoi capricci ».",
+   "note": "Renforcé : « arcistufo ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : stufo",
+    "url": "https://www.treccani.it/vocabolario/stufo/"
+   }
+  },
+  {
+   "id": "F050",
+   "it": "Quanto rompi!",
+   "fr": "Ce que tu es pénible !",
+   "category": "ras-le-bol",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Agacement devant l’insistance de quelqu’un.",
+   "note": "« Rompere » au sens figuré et familier : ennuyer, importuner.",
+   "caution": "Direct : à réserver aux proches.",
+   "verification": {
+    "titre": "Treccani, Sinonimi e Contrari : rompere",
+    "url": "https://www.treccani.it/vocabolario/rompere_(Sinonimi-e-Contrari)/"
+   }
+  },
+  {
+   "id": "F051",
+   "it": "Piantala!",
+   "fr": "Arrête ! / Ça suffit !",
+   "category": "protestation",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Invitation agacée à cesser : « vuoi piantarla? ».",
+   "note": "Du verbe « piantare », planter, au sens de « laisser tomber ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : piantare",
+    "url": "https://www.treccani.it/vocabolario/piantare/"
+   }
+  },
+  {
+   "id": "F052",
+   "it": "Datti una calmata!",
+   "fr": "Calme-toi !",
+   "category": "protestation",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Demander à quelqu’un de cesser de s’agiter.",
+   "note": "Plus neutre : « calmati! ».",
+   "verification": {
+    "titre": "Treccani, Sinonimi e Contrari : calmata",
+    "url": "https://www.treccani.it/vocabolario/calmata_(Sinonimi-e-Contrari)/"
+   }
+  },
+  {
+   "id": "F053",
+   "it": "Fatti gli affari tuoi!",
+   "fr": "Occupe-toi de tes affaires !",
+   "category": "protestation",
+   "register": "familier",
+   "intensity": 3,
+   "usage": "Repousser une curiosité jugée indiscrète.",
+   "note": "Treccani donne la tournure de base « farsi gli affari propri ».",
+   "caution": "Sec, voire blessant.",
+   "verification": {
+    "titre": "Vocabolario Treccani : affare",
+    "url": "https://www.treccani.it/vocabolario/affare/"
+   }
+  },
+  {
+   "id": "F054",
+   "it": "Lascia perdere!",
+   "fr": "Laisse tomber !",
+   "category": "réassurance",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Ne pas s’en faire, ne pas insister, ou clore une dispute.",
+   "note": "« Lascialo perdere » : ne fais pas attention à lui.",
+   "verification": {
+    "titre": "Vocabolario Treccani : lasciare",
+    "url": "https://www.treccani.it/vocabolario/lasciare/"
+   }
+  },
+  {
+   "id": "F055",
+   "it": "Non te la prendere!",
+   "fr": "Ne le prends pas mal !",
+   "category": "réassurance",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Consoler quelqu’un qui se vexe ou se tracasse.",
+   "note": "Du verbe « prendersela » : se vexer, s’en faire.",
+   "verification": {
+    "titre": "Vocabolario Treccani : prendere",
+    "url": "https://www.treccani.it/vocabolario/prendere/"
+   }
+  },
+  {
+   "id": "F056",
+   "it": "Non ti preoccupare! / Non preoccuparti!",
+   "fr": "Ne t’inquiète pas !",
+   "category": "réassurance",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Rassurer.",
+   "note": "Les deux places du pronom sont correctes. Avec Lei : « non si preoccupi ».",
+   "verification": {
+    "titre": "Treccani, La grammatica italiana : imperativo negativo",
+    "url": "https://www.treccani.it/enciclopedia/imperativo-negativo_(La-grammatica-italiana)/"
+   }
+  },
+  {
+   "id": "F057",
+   "it": "Ci penso io!",
+   "fr": "Je m’en occupe !",
+   "category": "réassurance",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Prendre une chose en charge pour décharger l’autre.",
+   "note": "Treccani le cite avec « lascia fare a me, non preoccuparti ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : lasciare",
+    "url": "https://www.treccani.it/vocabolario/lasciare/"
+   }
+  },
+  {
+   "id": "F058",
+   "it": "Ci vediamo!",
+   "fr": "À plus ! / On se voit !",
+   "category": "salutation",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Prendre congé entre proches ; « ci vediamo domani », « ci vediamo presto ».",
+   "note": "Sans date précise, reste vague comme « à plus tard ».",
+   "verification": {
+    "titre": "Treccani, consulenza linguistica : « Ci vediamo presto »",
+    "url": "https://www.treccani.it/magazine/lingua_italiana/domande_e_risposte/grammatica/grammatica_1394.html"
+   }
+  },
+  {
+   "id": "F059",
+   "it": "Sei un tesoro!",
+   "fr": "Tu es un amour ! / Tu es adorable !",
+   "category": "amour et amitié",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour remercier quelqu’un de gentil ou dire son affection : « grazie, sei un tesoro! ».",
+   "note": "Treccani signale l’emploi familier de tesoro pour une personne pleine de gentillesse (« che tesoro di ragazzo ») et comme appellatif affectueux.",
+   "verification": {
+    "titre": "Vocabolario Treccani : tesoro",
+    "url": "https://www.treccani.it/vocabolario/tesoro/"
+   }
+  },
+  {
+   "id": "F060",
+   "it": "Fare il filo (a qualcuno)",
+   "fr": "Faire la cour (à quelqu’un), draguer",
+   "category": "amour et amitié",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "« Marco fa il filo a Giulia da mesi » : il lui tourne autour pour la séduire.",
+   "note": "Treccani donne fare il filo comme équivalent familier de corteggiare et fare la corte.",
+   "verification": {
+    "titre": "Treccani, Sinonimi e Contrari : filo",
+    "url": "https://www.treccani.it/vocabolario/filo_(Sinonimi-e-Contrari)/"
+   }
+  },
+  {
+   "id": "F061",
+   "it": "Fare gli occhi dolci (a qualcuno)",
+   "fr": "Faire les yeux doux (à quelqu’un)",
+   "category": "amour et amitié",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Regarder quelqu’un tendrement pour le séduire ou pour obtenir quelque chose.",
+   "note": "Même image qu’en français ; Treccani le range parmi les synonymes de corteggiare.",
+   "verification": {
+    "titre": "Treccani, Sinonimi e Contrari : dolce¹",
+    "url": "https://www.treccani.it/vocabolario/dolce1_(Sinonimi-e-Contrari)/"
+   }
+  },
+  {
+   "id": "F062",
+   "it": "Prendersi una cotta (per qualcuno)",
+   "fr": "Avoir le béguin (pour quelqu’un)",
+   "category": "amour et amitié",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "« Si è presa una cotta per il suo compagno di banco » : coup de cœur soudain.",
+   "note": "Treccani parle d’un engouement fort et soudain, souvent adolescent ; on dit aussi avere una cotta.",
+   "verification": {
+    "titre": "Vocabolario Treccani : cotta¹",
+    "url": "https://www.treccani.it/vocabolario/cotta1/"
+   }
+  },
+  {
+   "id": "F063",
+   "it": "Mettersi insieme",
+   "fr": "Se mettre ensemble, sortir ensemble",
+   "category": "amour et amitié",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Commencer une relation amoureuse : « Luca e Sara si sono messi insieme ».",
+   "note": "Treccani le donne comme synonyme familier de fidanzarsi ; contraire : lasciarsi.",
+   "verification": {
+    "titre": "Treccani, Sinonimi e Contrari : fidanzarsi",
+    "url": "https://www.treccani.it/vocabolario/fidanzarsi_(Sinonimi-e-Contrari)/"
+   }
+  },
+  {
+   "id": "F064",
+   "it": "Mollare (qualcuno)",
+   "fr": "Larguer (quelqu’un), plaquer",
+   "category": "amour et amitié",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Rompre avec quelqu’un : « l’ha mollato dopo tre anni », « è stato mollato dalla sua ragazza ».",
+   "note": "Emploi familier relevé par Treccani avec l’exemple du fiancé ; voir aussi « Non mollare! » dans les encouragements.",
+   "caution": "Assez brutal : pour en parler avec tact, on dit plutôt « si sono lasciati ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : mollare¹",
+    "url": "https://www.treccani.it/vocabolario/mollare1/"
+   }
+  },
+  {
+   "id": "F065",
+   "it": "Piantare in asso",
+   "fr": "Laisser en plan, planter là",
+   "category": "amour et amitié",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Abandonner quelqu’un brusquement, au moment où il s’y attend le moins : « mi ha piantato in asso alla stazione ».",
+   "note": "Treccani note que « m’ha piantato in asso » est plus expressif que « m’ha piantato » ; l’origine de la locution est incertaine.",
+   "verification": {
+    "titre": "Vocabolario Treccani : piantare",
+    "url": "https://www.treccani.it/vocabolario/piantare/"
+   }
+  },
+  {
+   "id": "F066",
+   "it": "Essere pappa e ciccia",
+   "fr": "Être comme cul et chemise, inséparables",
+   "category": "amour et amitié",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Deux amis toujours ensemble, en grande confiance : « quei due sono pappa e ciccia ».",
+   "note": "Treccani range la locution sous pappa et lui oppose essere come cane e gatto.",
+   "verification": {
+    "titre": "Vocabolario Treccani : pappa",
+    "url": "https://www.treccani.it/vocabolario/pappa/"
+   }
+  },
+  {
+   "id": "F067",
+   "it": "Fare pace",
+   "fr": "Faire la paix, se réconcilier",
+   "category": "amour et amitié",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Après une dispute : « dai, facciamo pace! ».",
+   "note": "Treccani le donne comme synonyme de riconciliarsi et comme contraire de litigare.",
+   "verification": {
+    "titre": "Treccani, Sinonimi e Contrari : litigare",
+    "url": "https://www.treccani.it/vocabolario/litigare_(Sinonimi-e-Contrari)/"
+   }
+  },
+  {
+   "id": "F068",
+   "it": "Ho una fame da lupi!",
+   "fr": "J’ai une faim de loup !",
+   "category": "table et fête",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Avant de passer à table, quand on est affamé.",
+   "note": "Même image qu’en français ; Treccani cite fame da lupi parmi les locutions de la voix fame.",
+   "verification": {
+    "titre": "Vocabolario Treccani : fame",
+    "url": "https://www.treccani.it/vocabolario/fame_res-bfec6e15-dff0-11eb-94e0-00271042e8d9/"
+   }
+  },
+  {
+   "id": "F069",
+   "it": "Farsi un’abbuffata",
+   "fr": "Se faire une grosse bouffe, s’empiffrer",
+   "category": "table et fête",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Repas copieux jusqu’à l’excès, souvent en groupe : « a Natale ci siamo fatti un’abbuffata ».",
+   "note": "Treccani le marque familier ; aussi fare un’abbuffata. Synonyme : scorpacciata.",
+   "verification": {
+    "titre": "Vocabolario Treccani : abbuffata",
+    "url": "https://www.treccani.it/vocabolario/abbuffata/"
+   }
+  },
+  {
+   "id": "F070",
+   "it": "Fare la scarpetta",
+   "fr": "Saucer son assiette avec du pain",
+   "category": "table et fête",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Essuyer la sauce restée dans l’assiette avec un morceau de pain.",
+   "note": "Usage très répandu mais jugé peu élégant dans un repas formel. Treccani le marque familier ; l’origine reste discutée.",
+   "verification": {
+    "titre": "Vocabolario Treccani : scarpetta",
+    "url": "https://www.treccani.it/vocabolario/scarpetta/"
+   }
+  },
+  {
+   "id": "F071",
+   "it": "Cin cin!",
+   "fr": "Santé ! / Tchin-tchin !",
+   "category": "table et fête",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "En trinquant ; aussi comme nom : « facciamo un cin cin per il festeggiato ».",
+   "note": "Treccani explique l’origine : un mot du pidgin anglais tiré d’une formule de politesse chinoise, compris ensuite comme le bruit des verres.",
+   "verification": {
+    "titre": "Vocabolario Treccani : cincin",
+    "url": "https://www.treccani.it/vocabolario/cincin/"
+   }
+  },
+  {
+   "id": "F072",
+   "it": "Fare baldoria",
+   "fr": "Faire la fête, faire la bringue",
+   "category": "table et fête",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Fête bruyante et joyeuse entre amis : « ieri sera abbiamo fatto baldoria fino a tardi ».",
+   "note": "Treccani l’utilise pour définir fare baracca et far bisboccia ; la page liée cite l’expression dans cette définition.",
+   "verification": {
+    "titre": "Vocabolario Treccani : baracca",
+    "url": "https://www.treccani.it/vocabolario/baracca/"
+   }
+  },
+  {
+   "id": "F073",
+   "it": "Fare le ore piccole",
+   "fr": "Se coucher très tard, faire la nuit blanche",
+   "category": "table et fête",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "« Abbiamo fatto le ore piccole a chiacchierare » : jusqu’au petit matin.",
+   "note": "Treccani le marque figuré et familier ; synonyme : tirare tardi.",
+   "verification": {
+    "titre": "Treccani, Sinonimi e Contrari : ora²",
+    "url": "https://www.treccani.it/vocabolario/ora2_(Sinonimi-e-Contrari)/"
+   }
+  },
+  {
+   "id": "F074",
+   "it": "Essere al verde",
+   "fr": "Être fauché, à sec",
+   "category": "argent",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "« Non posso uscire stasera, sono al verde ».",
+   "note": "Treccani propose comme origine probable les anciennes bougies dont le bas était teint en vert : arrivé au vert, il n’y avait plus rien.",
+   "verification": {
+    "titre": "Treccani, magazine : « Essere al verde »",
+    "url": "https://www.treccani.it/magazine/lingua_italiana/articoli/parole/Modi_di_dire23.html"
+   }
+  },
+  {
+   "id": "F075",
+   "it": "Squattrinato / Squattrinata",
+   "fr": "Fauché, sans le sou",
+   "category": "argent",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "« Sono uno studente squattrinato » ; aussi comme nom : uno squattrinato.",
+   "note": "Dérivé de quattrino, la petite monnaie d’autrefois.",
+   "verification": {
+    "titre": "Vocabolario Treccani : squattrinato",
+    "url": "https://www.treccani.it/vocabolario/squattrinato/"
+   }
+  },
+  {
+   "id": "F076",
+   "it": "Costare un occhio della testa",
+   "fr": "Coûter les yeux de la tête",
+   "category": "argent",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "« Quella macchina costa un occhio della testa » : bien trop cher.",
+   "note": "Treccani relève aussi pagare et valere un occhio della testa.",
+   "verification": {
+    "titre": "Vocabolario Treccani : pagare",
+    "url": "https://www.treccani.it/vocabolario/pagare/"
+   }
+  },
+  {
+   "id": "F077",
+   "it": "Tirchio / Tirchia",
+   "fr": "Radin, pingre",
+   "category": "argent",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "« Non offre mai un caffè, è proprio tirchio ».",
+   "note": "Treccani le marque familier ; synonymes : spilorcio, taccagno.",
+   "caution": "Reproche direct : à éviter devant l’intéressé, sauf pour plaisanter.",
+   "verification": {
+    "titre": "Vocabolario Treccani : tirchio",
+    "url": "https://www.treccani.it/vocabolario/tirchio/"
+   }
+  },
+  {
+   "id": "F078",
+   "it": "Pagare alla romana",
+   "fr": "Partager l’addition en parts égales",
+   "category": "argent",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Au restaurant ou au bar : « paghiamo alla romana? ».",
+   "note": "Treccani le définit comme la division de la somme en parts égales entre les présents.",
+   "verification": {
+    "titre": "Vocabolario Treccani : romano¹",
+    "url": "https://www.treccani.it/vocabolario/romano1/"
+   }
+  },
+  {
+   "id": "F079",
+   "it": "Che fregatura!",
+   "fr": "Quelle arnaque ! / On s’est fait avoir !",
+   "category": "argent",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Achat décevant, mauvaise affaire ; aussi prendersi una fregatura. Treccani : « che fregatura, questo film! ».",
+   "note": "Mot familier pour imbroglio ou déception. Il apparaît aussi dans un exemple de la méthode (a chilometro zero).",
+   "verification": {
+    "titre": "Vocabolario Treccani : fregatura",
+    "url": "https://www.treccani.it/vocabolario/fregatura/"
+   }
+  },
+  {
+   "id": "F080",
+   "it": "Perdere le staffe",
+   "fr": "Sortir de ses gonds, péter les plombs",
+   "category": "colère",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "« Quando l’ho sentito mentire, ho perso le staffe » : on perd le contrôle de soi.",
+   "note": "Image du cavalier qui perd ses étriers ; Treccani le marque familier.",
+   "verification": {
+    "titre": "Treccani, Sinonimi e Contrari : staffa",
+    "url": "https://www.treccani.it/vocabolario/staffa_(Sinonimi-e-Contrari)/"
+   }
+  },
+  {
+   "id": "F081",
+   "it": "Andare in bestia",
+   "fr": "Se mettre dans une rage folle",
+   "category": "colère",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "« Se lo scopre, va in bestia » : colère violente.",
+   "note": "Treccani donne aussi montare, saltare, entrare in bestia ; plus fort qu’arrabbiarsi.",
+   "verification": {
+    "titre": "Vocabolario Treccani : bestia",
+    "url": "https://www.treccani.it/vocabolario/bestia/"
+   }
+  },
+  {
+   "id": "F082",
+   "it": "Avere un diavolo per capello",
+   "fr": "Être d’une humeur massacrante",
+   "category": "colère",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "« Oggi lascialo stare, ha un diavolo per capello » : très irrité.",
+   "note": "Treccani : être très irrité ou de très mauvaise humeur.",
+   "verification": {
+    "titre": "Vocabolario Treccani : capello",
+    "url": "https://www.treccani.it/vocabolario/capello/"
+   }
+  },
+  {
+   "id": "F083",
+   "it": "Avere fifa",
+   "fr": "Avoir la trouille, avoir les chocottes",
+   "category": "peur et surprise",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "« Ho una fifa tremenda dell’esame » ; on entend aussi avere una fifa blu.",
+   "note": "Treccani le marque familier et plaisant ; mot venu de l’argot militaire.",
+   "verification": {
+    "titre": "Vocabolario Treccani : fifa¹",
+    "url": "https://www.treccani.it/vocabolario/fifa1/"
+   }
+  },
+  {
+   "id": "F084",
+   "it": "Avere la pelle d’oca",
+   "fr": "Avoir la chair de poule",
+   "category": "peur et surprise",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "De froid, de peur ou d’émotion : « questa canzone mi fa venire la pelle d’oca ».",
+   "note": "En italien c’est la peau d’oie, pas de poule.",
+   "verification": {
+    "titre": "Treccani, Sinonimi e Contrari : pelle",
+    "url": "https://www.treccani.it/vocabolario/pelle_(Sinonimi-e-Contrari)/"
+   }
+  },
+  {
+   "id": "F085",
+   "it": "Restare di stucco",
+   "fr": "Rester comme deux ronds de flan, rester figé",
+   "category": "peur et surprise",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Stupeur devant une nouvelle inattendue : « quando me l’ha detto, sono rimasto di stucco ».",
+   "note": "Variante : rimanere di sasso. Treccani les donne comme synonymes de trasecolare.",
+   "verification": {
+    "titre": "Treccani, Sinonimi e Contrari : trasecolare",
+    "url": "https://www.treccani.it/vocabolario/trasecolare_(Sinonimi-e-Contrari)/"
+   }
+  },
+  {
+   "id": "F086",
+   "it": "Rimanerci male",
+   "fr": "Être déçu, vexé",
+   "category": "déception",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "« Non mi ha invitato e ci sono rimasto male » ; aussi restarci male.",
+   "note": "Treccani : être déçu ou peiné par quelque chose.",
+   "verification": {
+    "titre": "Vocabolario Treccani : rimanere",
+    "url": "https://www.treccani.it/vocabolario/rimanere/"
+   }
+  },
+  {
+   "id": "F087",
+   "it": "Forza!",
+   "fr": "Allez ! / Courage !",
+   "category": "encouragement",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour pousser quelqu’un à agir ou l’encourager : « forza, ce la fai! ». Très présent dans les stades.",
+   "note": "Ne pas confondre avec « Che forza! » (trop fort !) ; Treccani le classe parmi les interjections secondaires.",
+   "verification": {
+    "titre": "Treccani, Grammatica italiana : interiezioni secondarie",
+    "url": "https://www.treccani.it/enciclopedia/interiezioni-secondarie_(La-grammatica-italiana)/"
+   }
+  },
+  {
+   "id": "F088",
+   "it": "Tieni duro!",
+   "fr": "Tiens bon !",
+   "category": "encouragement",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "À quelqu’un qui traverse une épreuve : « tieni duro, manca poco ».",
+   "note": "Treccani donne la forme tener duro : résister, ne pas céder.",
+   "verification": {
+    "titre": "Vocabolario Treccani : duro",
+    "url": "https://www.treccani.it/vocabolario/duro/"
+   }
+  },
+  {
+   "id": "F089",
+   "it": "Non mollare!",
+   "fr": "Ne lâche rien ! / N’abandonne pas !",
+   "category": "encouragement",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Encouragement dans l’effort : sport, examens, projet difficile.",
+   "note": "Treccani donne pour mollare le sens familier de renoncer, céder. Le même verbe sert à « larguer » quelqu’un.",
+   "verification": {
+    "titre": "Vocabolario Treccani : mollare¹",
+    "url": "https://www.treccani.it/vocabolario/mollare1/"
+   }
+  },
+  {
+   "id": "F090",
+   "it": "In bocca al lupo! – Crepi!",
+   "fr": "Bonne chance ! – Merci !",
+   "category": "encouragement",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Avant un examen, un entretien, une épreuve ; on répond « crepi! » ou « crepi il lupo! ».",
+   "note": "Répondre « grazie » est possible, mais « crepi » est la réponse attendue.",
+   "verification": {
+    "titre": "Vocabolario Treccani : crepare",
+    "url": "https://www.treccani.it/vocabolario/crepare/"
+   }
+  }
+ ]
+}

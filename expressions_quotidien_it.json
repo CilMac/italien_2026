@@ -1,0 +1,1098 @@
+{
+ "schema_version": "1.0",
+ "title": "Expressions italiennes du quotidien",
+ "description": "Petites phrases de la vie de tous les jours, surtout entre proches, hors méthode. Une page Treccani est citée quand la tournure y est décrite ; sinon la phrase est marquée « construction courante ». L’ensemble n’a pas été relu par un linguiste.",
+ "editorial_version": "2026-12-01 — lots 1 à 3",
+ "entries": [
+  {
+   "id": "Q001",
+   "it": "Sveglia!",
+   "fr": "Debout ! / Réveille-toi !",
+   "category": "matin",
+   "register": "familier",
+   "intensity": 2,
+   "usage": "Pour réveiller quelqu’un : « sveglia, sono già le otto! ».",
+   "note": "Treccani le donne comme ordre de se réveiller ; au figuré, aussi « secoue-toi ! » à quelqu’un d’endormi.",
+   "verification": {
+    "titre": "Vocabolario Treccani : sveglia",
+    "url": "https://www.treccani.it/vocabolario/sveglia/"
+   }
+  },
+  {
+   "id": "Q002",
+   "it": "Hai dormito bene?",
+   "fr": "Tu as bien dormi ?",
+   "category": "matin",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Au réveil, à la maison ou chez des amis qui vous hébergent.",
+   "note": "Passé composé de dormire avec avere. Au pluriel : avete dormito bene?",
+   "construction": "courante"
+  },
+  {
+   "id": "Q003",
+   "it": "Ho ancora sonno.",
+   "fr": "J’ai encore sommeil.",
+   "category": "matin",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Au réveil, quand on a du mal à se lever.",
+   "note": "Avere sonno, comme avere fame ou avere sete : avere + nom, là où le français dit aussi « avoir ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q004",
+   "it": "Sei già sveglio? / Sei già sveglia?",
+   "fr": "Tu es déjà réveillé ? / réveillée ?",
+   "category": "matin",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand on trouve un proche levé plus tôt que prévu.",
+   "note": "Sveglio s’accorde avec la personne : sveglio, sveglia, svegli, sveglie.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q005",
+   "it": "Faccio tardi!",
+   "fr": "Je vais être en retard !",
+   "category": "matin",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Le matin, en se dépêchant : « faccio tardi al lavoro! ».",
+   "note": "Treccani : fare tardi, ne pas arriver à l’heure ; aussi rester tard le soir. Le présent sert ici de futur proche.",
+   "verification": {
+    "titre": "Vocabolario Treccani : tardi",
+    "url": "https://www.treccani.it/vocabolario/tardi/"
+   }
+  },
+  {
+   "id": "Q006",
+   "it": "Ti va un caffè?",
+   "fr": "Ça te dit, un café ?",
+   "category": "boisson",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Proposer un café ou une boisson ; aussi « ti va di uscire? ».",
+   "note": "Andare au sens de « plaire, convenir » ; Treccani cite précisément « ti va un caffè? ». Réponse négative : « no, non mi va ».",
+   "verification": {
+    "titre": "Treccani, Sinonimi e Contrari : volere²",
+    "url": "https://www.treccani.it/vocabolario/volere2_(Sinonimi-e-Contrari)/"
+   }
+  },
+  {
+   "id": "Q007",
+   "it": "Ti faccio un tè?",
+   "fr": "Je te fais un thé ?",
+   "category": "boisson",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Proposer de préparer une boisson à la maison.",
+   "note": "Fare un tè, un caffè : préparer. Le pronom ti indique pour qui on le prépare.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q008",
+   "it": "Cosa si mangia?",
+   "fr": "On mange quoi ?",
+   "category": "repas",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Avant un repas, en famille ; aussi « cosa si mangia stasera? ».",
+   "note": "Si impersonnel : « on mange ». Che si mangia? s’entend aussi.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q009",
+   "it": "A tavola!",
+   "fr": "À table !",
+   "category": "repas",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour appeler tout le monde quand le repas est prêt ; souvent « è pronto, a tavola! ».",
+   "note": "Treccani : avertissement que le repas est prêt et invitation à prendre place.",
+   "verification": {
+    "titre": "Vocabolario Treccani : tavola",
+    "url": "https://www.treccani.it/vocabolario/tavola/"
+   }
+  },
+  {
+   "id": "Q010",
+   "it": "Buon appetito!",
+   "fr": "Bon appétit !",
+   "category": "repas",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Au début du repas ; on répond « grazie, altrettanto! ».",
+   "note": "S’écrit sans apostrophe : buon appetito, pas buon’appetito.",
+   "verification": {
+    "titre": "Vocabolario Treccani : appetito",
+    "url": "https://www.treccani.it/vocabolario/appetito/"
+   }
+  },
+  {
+   "id": "Q011",
+   "it": "Comincia pure, non aspettarmi.",
+   "fr": "Commence, ne m’attends pas.",
+   "category": "repas",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand on est retardé et que l’autre est déjà servi.",
+   "note": "Pure adoucit l’impératif : « vas-y, je t’en prie ». Non + infinitif : impératif négatif à tu.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q012",
+   "it": "È buonissimo!",
+   "fr": "C’est délicieux !",
+   "category": "repas",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pendant le repas, pour complimenter le plat.",
+   "note": "Superlatif en -issimo ; au féminin : è buonissima (la pasta).",
+   "construction": "courante"
+  },
+  {
+   "id": "Q013",
+   "it": "È un po’ salato.",
+   "fr": "C’est un peu salé.",
+   "category": "repas",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Remarque prudente sur un plat.",
+   "note": "Un po’ s’écrit avec une apostrophe (troncation de poco).",
+   "construction": "courante"
+  },
+  {
+   "id": "Q014",
+   "it": "Ne vuoi ancora?",
+   "fr": "Tu en reveux ?",
+   "category": "repas",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Proposer de resservir ; aussi « ancora un po’? ».",
+   "note": "Ne remplace la quantité : « tu en veux encore ? ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q015",
+   "it": "Sono pieno. / Sono piena.",
+   "fr": "Je n’en peux plus, j’ai bien mangé.",
+   "category": "repas",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Pour refuser poliment d’être resservi : « grazie, sono pieno! ».",
+   "note": "Treccani donne pieno au sens de rassasié (« mi sento pieno ») ; sazio est plus neutre.",
+   "verification": {
+    "titre": "Vocabolario Treccani : pieno¹",
+    "url": "https://www.treccani.it/vocabolario/pieno1/"
+   }
+  },
+  {
+   "id": "Q016",
+   "it": "Apparecchi tu?",
+   "fr": "Tu mets la table ?",
+   "category": "repas",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Répartir les tâches avant le repas.",
+   "note": "Apparecchiare (la tavola) : mettre la table. Contraire : sparecchiare.",
+   "verification": {
+    "titre": "Vocabolario Treccani : apparecchiare",
+    "url": "https://www.treccani.it/vocabolario/apparecchiare/"
+   }
+  },
+  {
+   "id": "Q017",
+   "it": "Sparecchio io.",
+   "fr": "Je débarrasse.",
+   "category": "repas",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Proposer de débarrasser après le repas.",
+   "note": "Le pronom io après le verbe insiste : « c’est moi qui débarrasse ».",
+   "verification": {
+    "titre": "Vocabolario Treccani : sparecchiare",
+    "url": "https://www.treccani.it/vocabolario/sparecchiare/"
+   }
+  },
+  {
+   "id": "Q018",
+   "it": "Esco un attimo.",
+   "fr": "Je sors un instant.",
+   "category": "sortie",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Prévenir qu’on s’absente brièvement.",
+   "note": "Un attimo : un très court instant. À l’oral, on entend aussi un attimino.",
+   "verification": {
+    "titre": "Vocabolario Treccani : attimo",
+    "url": "https://www.treccani.it/vocabolario/attimo/"
+   }
+  },
+  {
+   "id": "Q019",
+   "it": "Torno subito.",
+   "fr": "Je reviens tout de suite.",
+   "category": "sortie",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "En partant pour peu de temps ; aussi sur un mot laissé sur une porte.",
+   "note": "Le présent exprime ici un futur proche.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q020",
+   "it": "Allora, andiamo?",
+   "fr": "Bon, on y va ?",
+   "category": "sortie",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Au moment de partir, pour presser gentiment les autres.",
+   "note": "Allora ouvre la phrase comme « bon » ou « alors » ; l’intonation fait la question.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q021",
+   "it": "Hai preso le chiavi?",
+   "fr": "Tu as pris les clés ?",
+   "category": "sortie",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Juste avant de fermer la porte.",
+   "note": "Le chiavi : pluriel de la chiave.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q022",
+   "it": "Prendi l’ombrello!",
+   "fr": "Prends le parapluie !",
+   "category": "sortie",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand le temps menace : « prendi l’ombrello, sta per piovere ».",
+   "note": "Impératif de prendere à tu : prendi.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q023",
+   "it": "Eccomi!",
+   "fr": "Me voilà !",
+   "category": "retour",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "En arrivant, ou pour répondre à quelqu’un qui appelle.",
+   "note": "Treccani : ecco + mi ; sert à répondre à un appel ou à se présenter (« eccomi qua »).",
+   "verification": {
+    "titre": "Vocabolario Treccani : ecco¹",
+    "url": "https://www.treccani.it/vocabolario/ecco1/"
+   }
+  },
+  {
+   "id": "Q024",
+   "it": "Bentornato! / Bentornata!",
+   "fr": "Bon retour ! / Te voilà !",
+   "category": "retour",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour accueillir quelqu’un qui rentre d’un voyage, d’une absence.",
+   "note": "S’accorde : bentornati pour plusieurs personnes. Treccani : salut à qui revient d’un voyage.",
+   "verification": {
+    "titre": "Vocabolario Treccani : bentornato",
+    "url": "https://www.treccani.it/vocabolario/bentornato/"
+   }
+  },
+  {
+   "id": "Q025",
+   "it": "Com’è andata oggi?",
+   "fr": "Comment ça s’est passé aujourd’hui ?",
+   "category": "retour",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Le soir, à quelqu’un qui rentre du travail ou de l’école.",
+   "note": "Treccani : com’è andata?, pour demander l’issue d’une chose. Réponse : è andata bene / male.",
+   "verification": {
+    "titre": "Vocabolario Treccani : andare¹",
+    "url": "https://www.treccani.it/vocabolario/andare1/"
+   }
+  },
+  {
+   "id": "Q026",
+   "it": "Arrivo!",
+   "fr": "J’arrive !",
+   "category": "interaction",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand on vous appelle ou qu’on vous attend.",
+   "note": "Présent à valeur de futur proche, comme en français.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q027",
+   "it": "Tutto bene?",
+   "fr": "Tout va bien ? / Ça va ?",
+   "category": "interaction",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Prendre des nouvelles ou vérifier qu’un proche n’a pas de souci.",
+   "note": "Réponse : « sì, tutto bene, grazie ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q028",
+   "it": "Sbrigati!",
+   "fr": "Dépêche-toi !",
+   "category": "interaction",
+   "register": "courant",
+   "intensity": 2,
+   "usage": "Pour presser quelqu’un : « sbrigati, è tardi! ».",
+   "note": "Treccani : sbrigarsi, faire vite ; synonymes familiers muoversi (« muoviti! ») et spicciarsi.",
+   "caution": "Peut sembler sec : un « dai » ou un sourire adoucit.",
+   "verification": {
+    "titre": "Vocabolario Treccani : sbrigare",
+    "url": "https://www.treccani.it/vocabolario/sbrigare/"
+   }
+  },
+  {
+   "id": "Q029",
+   "it": "Vado a letto.",
+   "fr": "Je vais me coucher.",
+   "category": "soir",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Le soir, avant de quitter les autres.",
+   "note": "Andare a letto : se coucher, sans article.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q030",
+   "it": "Sogni d’oro!",
+   "fr": "Fais de beaux rêves !",
+   "category": "soir",
+   "register": "familier",
+   "intensity": 1,
+   "usage": "Au moment de dormir, surtout entre proches ou à un enfant ; souvent après « buonanotte ».",
+   "note": "Treccani range la locution parmi les expressions de la voix sogno.",
+   "verification": {
+    "titre": "Vocabolario Treccani : sogno",
+    "url": "https://www.treccani.it/vocabolario/sogno_res-b31c180c-e3e9-11eb-94e0-00271042e8d9/"
+   }
+  },
+  {
+   "id": "Q031",
+   "it": "Mi dai una mano?",
+   "fr": "Tu me donnes un coup de main ?",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Petite demande d’aide : porter un carton, ranger, cuisiner.",
+   "note": "Treccani : dare una mano (a qualcuno), aider, prêter main-forte.",
+   "verification": {
+    "titre": "Treccani, Sinonimi e Contrari : dare",
+    "url": "https://www.treccani.it/vocabolario/dare_(Sinonimi-e-Contrari)/"
+   }
+  },
+  {
+   "id": "Q032",
+   "it": "Porti giù la spazzatura?",
+   "fr": "Tu descends la poubelle ?",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Vie domestique, en immeuble surtout.",
+   "note": "Portare giù : descendre quelque chose. La spazzatura : les ordures.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q033",
+   "it": "Faccio il bucato.",
+   "fr": "Je fais la lessive.",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Annoncer qu’on lance une lessive, à la main ou en machine.",
+   "note": "Treccani : fare il bucato, laver le linge, à la main ou en lavatrice. Il bucato désigne aussi le linge lavé.",
+   "verification": {
+    "titre": "Vocabolario Treccani : bucato²",
+    "url": "https://www.treccani.it/vocabolario/bucato2/"
+   }
+  },
+  {
+   "id": "Q034",
+   "it": "Oggi facciamo le pulizie.",
+   "fr": "Aujourd’hui, on fait le ménage.",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Organiser le grand ménage du week-end.",
+   "note": "Toujours au pluriel dans fare le pulizie (di casa), note Treccani.",
+   "verification": {
+    "titre": "Vocabolario Treccani : pulizia",
+    "url": "https://www.treccani.it/vocabolario/pulizia/"
+   }
+  },
+  {
+   "id": "Q035",
+   "it": "Mettiamo un po’ in ordine.",
+   "fr": "Rangeons un peu.",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Avant l’arrivée d’invités, ou quand tout traîne.",
+   "note": "Mettere in ordine : ranger. Impératif à noi : mettiamo.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q036",
+   "it": "Dove lo metto?",
+   "fr": "Je le mets où ?",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "En rangeant, en déballant les courses.",
+   "note": "Lo, la, li, le selon l’objet : dove la metto? (la borsa).",
+   "construction": "courante"
+  },
+  {
+   "id": "Q037",
+   "it": "Lascialo lì.",
+   "fr": "Laisse-le là.",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Réponse à « dove lo metto? ».",
+   "note": "Le pronom se soude à l’impératif : lascia + lo.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q038",
+   "it": "Apro la finestra?",
+   "fr": "J’ouvre la fenêtre ?",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Demander l’accord des autres.",
+   "note": "Le présent sert à proposer : « j’ouvre ? ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q039",
+   "it": "Ho un po’ freddo.",
+   "fr": "J’ai un peu froid.",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour dire ce qu’on ressent, sans parler de la météo.",
+   "note": "Avere freddo (la personne) ≠ fare freddo (le temps).",
+   "construction": "courante"
+  },
+  {
+   "id": "Q040",
+   "it": "Spegni la luce!",
+   "fr": "Éteins la lumière !",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "En quittant une pièce, ou le soir.",
+   "note": "Spegnere ≠ accendere (allumer).",
+   "construction": "courante"
+  },
+  {
+   "id": "Q041",
+   "it": "Accendi il riscaldamento?",
+   "fr": "Tu allumes le chauffage ?",
+   "category": "maison",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand il commence à faire froid à la maison.",
+   "note": "Accendere : allumer (lumière, chauffage, télévision).",
+   "construction": "courante"
+  },
+  {
+   "id": "Q042",
+   "it": "Cosa manca?",
+   "fr": "Qu’est-ce qui manque ?",
+   "category": "courses",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Avant de faire les courses, en préparant la liste.",
+   "note": "Mancare : faire défaut ; « manca il pane » : il n’y a plus de pain.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q043",
+   "it": "È finito il latte.",
+   "fr": "Il n’y a plus de lait.",
+   "category": "courses",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Constat en ouvrant le frigo.",
+   "note": "Finire avec essere : la chose est épuisée. Au pluriel : sono finite le uova.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q044",
+   "it": "Non ce n’è più.",
+   "fr": "Il n’y en a plus.",
+   "category": "courses",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Réponse quand on cherche un produit à la maison ou au magasin.",
+   "note": "Ce n’è = ci + ne + è. Au pluriel : non ce ne sono più.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q045",
+   "it": "Faccio un salto al supermercato.",
+   "fr": "Je fais un saut au supermarché.",
+   "category": "courses",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Course rapide : « faccio un salto in farmacia ».",
+   "note": "Treccani : fare un salto, aller rapidement quelque part et revenir.",
+   "verification": {
+    "titre": "Vocabolario Treccani : salto¹",
+    "url": "https://www.treccani.it/vocabolario/salto1/"
+   }
+  },
+  {
+   "id": "Q046",
+   "it": "Passi tu dal fornaio?",
+   "fr": "Tu passes chez le boulanger ?",
+   "category": "courses",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Répartir les courses sur le trajet.",
+   "note": "Passare da qualcuno : passer chez quelqu’un ; dal = da + il.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q047",
+   "it": "Quanto ti devo?",
+   "fr": "Combien je te dois ?",
+   "category": "courses",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Rembourser un proche qui a avancé de l’argent.",
+   "note": "Dovere au sens de « devoir de l’argent » ; au vouvoiement : quanto le devo?",
+   "construction": "courante"
+  },
+  {
+   "id": "Q048",
+   "it": "Che tempo fa?",
+   "fr": "Quel temps fait-il ?",
+   "category": "météo",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Avant de sortir, ou au téléphone avec quelqu’un d’une autre ville.",
+   "note": "Réponses : fa bel tempo, fa brutto tempo. Treccani : il tempo au sens d’état météorologique.",
+   "verification": {
+    "titre": "Vocabolario Treccani : tempo",
+    "url": "https://www.treccani.it/vocabolario/tempo/"
+   }
+  },
+  {
+   "id": "Q049",
+   "it": "Che bella giornata!",
+   "fr": "Quelle belle journée !",
+   "category": "météo",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Au réveil ou en sortant, quand il fait beau.",
+   "note": "Bella devant le nom : sens affectif, « belle journée ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q050",
+   "it": "Che afa!",
+   "fr": "Quelle chaleur étouffante !",
+   "category": "météo",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Été humide et lourd : « senti che afa! ».",
+   "note": "Treccani : chaleur moite, due à l’humidité de l’air.",
+   "verification": {
+    "titre": "Vocabolario Treccani : afa",
+    "url": "https://www.treccani.it/vocabolario/afa/"
+   }
+  },
+  {
+   "id": "Q051",
+   "it": "Sono bagnato fradicio. / Sono bagnata fradicia.",
+   "fr": "Je suis trempé jusqu’aux os.",
+   "category": "météo",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "En rentrant sous une averse.",
+   "note": "Fradicio renforce l’adjectif ; Treccani cite aussi sudato fradicio.",
+   "verification": {
+    "titre": "Vocabolario Treccani : fradicio",
+    "url": "https://www.treccani.it/vocabolario/fradicio/"
+   }
+  },
+  {
+   "id": "Q052",
+   "it": "Copriti bene!",
+   "fr": "Couvre-toi bien !",
+   "category": "météo",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Conseil affectueux avant de sortir par temps froid.",
+   "note": "Coprirsi : se couvrir. Impératif à tu : copriti.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q053",
+   "it": "Si è messo a piovere.",
+   "fr": "Il s’est mis à pleuvoir.",
+   "category": "météo",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Constat en regardant par la fenêtre.",
+   "note": "Mettersi a + infinitif : se mettre à.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q054",
+   "it": "Non ti sento bene.",
+   "fr": "Je t’entends mal.",
+   "category": "téléphone",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Au téléphone, quand la ligne est mauvaise.",
+   "note": "Sentire : entendre ; ascoltare : écouter.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q055",
+   "it": "Ti richiamo dopo.",
+   "fr": "Je te rappelle plus tard.",
+   "category": "téléphone",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand on ne peut pas parler tout de suite.",
+   "note": "Treccani cite « ti richiamo » parmi les formules rituelles des appels sur portable.",
+   "verification": {
+    "titre": "Treccani, Enciclopedia dell’Italiano : variazione diamesica",
+    "url": "https://www.treccani.it/enciclopedia/variazione-diamesica_(Enciclopedia-dell'Italiano)/"
+   }
+  },
+  {
+   "id": "Q056",
+   "it": "È caduta la linea.",
+   "fr": "La communication a été coupée.",
+   "category": "téléphone",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Après une coupure : « scusa, è caduta la linea ».",
+   "note": "Treccani le donne comme expression courante quand la communication s’interrompt.",
+   "verification": {
+    "titre": "Vocabolario Treccani : linea",
+    "url": "https://www.treccani.it/vocabolario/linea/"
+   }
+  },
+  {
+   "id": "Q057",
+   "it": "Non c’è campo.",
+   "fr": "Il n’y a pas de réseau.",
+   "category": "téléphone",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Dans un tunnel, à la montagne ; aussi « non prende » (ça ne capte pas).",
+   "note": "Treccani range non c’è campo et non prende parmi les formules rituelles des appels sur portable.",
+   "verification": {
+    "titre": "Treccani, Enciclopedia dell’Italiano : variazione diamesica",
+    "url": "https://www.treccani.it/enciclopedia/variazione-diamesica_(Enciclopedia-dell'Italiano)/"
+   }
+  },
+  {
+   "id": "Q058",
+   "it": "Ho il telefono scarico.",
+   "fr": "Mon téléphone est déchargé.",
+   "category": "téléphone",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour expliquer pourquoi on ne répondait pas ; aussi « mi si è scaricato il telefono ».",
+   "note": "Treccani : scarico, sans charge (une batterie scarica).",
+   "verification": {
+    "titre": "Vocabolario Treccani : scarico¹",
+    "url": "https://www.treccani.it/vocabolario/scarico1/"
+   }
+  },
+  {
+   "id": "Q059",
+   "it": "Mandami un messaggio.",
+   "fr": "Envoie-moi un message.",
+   "category": "téléphone",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour rester en contact : SMS ou messagerie.",
+   "note": "Le pronom se soude à l’impératif : manda + mi.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q060",
+   "it": "Ti chiamo stasera.",
+   "fr": "Je t’appelle ce soir.",
+   "category": "téléphone",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "En se quittant, pour fixer un appel.",
+   "note": "Chiamare : appeler (au téléphone) ; le présent vaut futur proche.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q061",
+   "it": "A che ora ci vediamo?",
+   "fr": "On se retrouve à quelle heure ?",
+   "category": "organisation",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Fixer un rendez-vous entre amis.",
+   "note": "Vedersi : se voir, se retrouver. Réponse : « alle otto ? ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q062",
+   "it": "Sei libero domani? / Sei libera domani?",
+   "fr": "Tu es libre demain ?",
+   "category": "organisation",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Proposer une sortie ou demander un service.",
+   "note": "Libero s’accorde : libera, liberi, libere.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q063",
+   "it": "Facciamo domani?",
+   "fr": "On dit demain ?",
+   "category": "organisation",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Proposer de remettre ou de fixer une date : « facciamo sabato? ».",
+   "note": "Fare au sens de « fixer, convenir » ; très courant à l’oral.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q064",
+   "it": "Ti va bene sabato?",
+   "fr": "Samedi, ça te va ?",
+   "category": "organisation",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Proposer une date ou un horaire.",
+   "note": "Andare bene a qualcuno : convenir. Réponse : « sì, mi va bene ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q065",
+   "it": "Per me va bene.",
+   "fr": "Pour moi, ça va.",
+   "category": "organisation",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Donner son accord sur une proposition.",
+   "note": "Variante : a me va bene.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q066",
+   "it": "Che ne dici?",
+   "fr": "Qu’en dis-tu ?",
+   "category": "organisation",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Demander l’avis de quelqu’un : « che ne dici di una pizza? ».",
+   "note": "Ne reprend la chose dont on parle ; di + infinitif ou nom pour la proposition.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q067",
+   "it": "Aggiornami!",
+   "fr": "Tiens-moi au courant !",
+   "category": "organisation",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour suivre une affaire en cours : « aggiornami quando sai qualcosa ».",
+   "note": "Treccani : aggiornare, mettre au courant (« aggiornami sui prossimi sviluppi »).",
+   "verification": {
+    "titre": "Vocabolario Treccani : aggiornare",
+    "url": "https://www.treccani.it/vocabolario/aggiornare/"
+   }
+  },
+  {
+   "id": "Q068",
+   "it": "Mi sono dimenticato. / Mi sono dimenticata.",
+   "fr": "J’ai oublié.",
+   "category": "organisation",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "S’excuser d’un oubli ; aussi « me ne sono dimenticato ».",
+   "note": "Dimenticarsi se conjugue avec essere ; le participe s’accorde.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q069",
+   "it": "Cosa guardiamo stasera?",
+   "fr": "On regarde quoi ce soir ?",
+   "category": "détente",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Choisir un film ou une série à la maison.",
+   "note": "Guardare : regarder ; vedere : voir.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q070",
+   "it": "Guardiamo un altro episodio?",
+   "fr": "On regarde encore un épisode ?",
+   "category": "détente",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Devant une série, en fin de soirée.",
+   "note": "Un altro : un autre, encore un.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q071",
+   "it": "Sembra interessante.",
+   "fr": "Ça a l’air intéressant.",
+   "category": "détente",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "À propos d’un film, d’un livre, d’une proposition.",
+   "note": "Sembrare : avoir l’air, sembler.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q072",
+   "it": "Per oggi basta così.",
+   "fr": "On s’arrête là pour aujourd’hui.",
+   "category": "détente",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Fin d’une activité, d’une séance de travail.",
+   "note": "Basta così : ça suffit comme ça, sans reproche ici.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q073",
+   "it": "Mi annoio.",
+   "fr": "Je m’ennuie.",
+   "category": "détente",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Enfant ou adulte qui ne sait pas quoi faire.",
+   "note": "Annoiarsi : verbe réfléchi ; che noia! : quel ennui !",
+   "construction": "courante"
+  },
+  {
+   "id": "Q074",
+   "it": "Facciamo due passi?",
+   "fr": "On va faire quelques pas ?",
+   "category": "détente",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Proposer une courte promenade après le repas.",
+   "note": "Treccani : fare due (ou quattro) passi, faire une petite promenade.",
+   "verification": {
+    "titre": "Vocabolario Treccani : passo²",
+    "url": "https://www.treccani.it/vocabolario/passo2/"
+   }
+  },
+  {
+   "id": "Q075",
+   "it": "Mi rilasso un po’.",
+   "fr": "Je me détends un peu.",
+   "category": "détente",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Après le travail, sur le canapé.",
+   "note": "Rilassarsi : se détendre.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q076",
+   "it": "Faccio un pisolino.",
+   "fr": "Je fais une petite sieste.",
+   "category": "repos",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Dans l’après-midi ; on dit aussi schiacciare un pisolino.",
+   "note": "Treccani : pisolino, sommeil léger et bref ; familier : pisolo.",
+   "verification": {
+    "titre": "Vocabolario Treccani : pisolino",
+    "url": "https://www.treccani.it/vocabolario/pisolino/"
+   }
+  },
+  {
+   "id": "Q077",
+   "it": "Sono stanco morto. / Sono stanca morta.",
+   "fr": "Je suis mort de fatigue.",
+   "category": "repos",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Après une longue journée.",
+   "note": "Treccani cite stanco morto comme superlatif formé de deux adjectifs, comme bagnato fradicio et pieno zeppo.",
+   "verification": {
+    "titre": "Vocabolario Treccani : comparazione",
+    "url": "https://www.treccani.it/vocabolario/comparazione/"
+   }
+  },
+  {
+   "id": "Q078",
+   "it": "Mi riposo un attimo.",
+   "fr": "Je me repose un instant.",
+   "category": "repos",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Faire une pause dans la journée.",
+   "note": "Riposarsi : se reposer ; un attimo : un court instant.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q079",
+   "it": "Ti passo a prendere.",
+   "fr": "Je passe te prendre.",
+   "category": "transport",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Proposer d’aller chercher quelqu’un : « ti passo a prendere alle otto ».",
+   "note": "Treccani cite « passerò io stesso a prenderti » à la voix passare.",
+   "verification": {
+    "titre": "Vocabolario Treccani : passare",
+    "url": "https://www.treccani.it/vocabolario/passare/"
+   }
+  },
+  {
+   "id": "Q080",
+   "it": "Mi dai un passaggio?",
+   "fr": "Tu peux me déposer ?",
+   "category": "transport",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Demander à être emmené en voiture ; réponse : « ti do un passaggio fino a casa ».",
+   "note": "Treccani : passaggio, court trajet offert dans sa voiture ; synonyme familier : strappo.",
+   "verification": {
+    "titre": "Vocabolario Treccani : passaggio",
+    "url": "https://www.treccani.it/vocabolario/passaggio/"
+   }
+  },
+  {
+   "id": "Q081",
+   "it": "Prendiamo la macchina?",
+   "fr": "On prend la voiture ?",
+   "category": "transport",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Choisir comment se déplacer.",
+   "note": "La macchina : la voiture, à l’oral.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q082",
+   "it": "C’è un traffico!",
+   "fr": "Qu’est-ce qu’il y a comme circulation !",
+   "category": "transport",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Coincé dans les bouchons, ou pour expliquer un retard.",
+   "note": "Un exclamatif : « c’è un traffico! », comme « c’è una fila! ».",
+   "construction": "courante"
+  },
+  {
+   "id": "Q083",
+   "it": "Ho perso l’autobus.",
+   "fr": "J’ai raté le bus.",
+   "category": "transport",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour expliquer un retard.",
+   "note": "Perdere : rater (un bus, un train).",
+   "construction": "courante"
+  },
+  {
+   "id": "Q084",
+   "it": "Dove parcheggio?",
+   "fr": "Je me gare où ?",
+   "category": "transport",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "En arrivant en voiture chez quelqu’un.",
+   "note": "Parcheggiare : se garer ; il parcheggio : le parking.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q085",
+   "it": "Aspettami!",
+   "fr": "Attends-moi !",
+   "category": "interaction",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand on est en retard sur les autres.",
+   "note": "Le pronom se soude à l’impératif : aspetta + mi.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q086",
+   "it": "Che c’è?",
+   "fr": "Qu’est-ce qu’il y a ?",
+   "category": "interaction",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Quand quelqu’un appelle ou a l’air soucieux.",
+   "note": "Selon le ton : neutre, inquiet ou agacé.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q087",
+   "it": "Dimmi.",
+   "fr": "Dis-moi. / Oui ?",
+   "category": "interaction",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Pour inviter quelqu’un à parler ; aussi en répondant au téléphone entre proches.",
+   "note": "Di’ + mi : l’apostrophe tombe et la consonne double.",
+   "construction": "courante"
+  },
+  {
+   "id": "Q088",
+   "it": "Hai un attimo?",
+   "fr": "Tu as une minute ?",
+   "category": "interaction",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Avant de demander quelque chose à quelqu’un d’occupé.",
+   "note": "Un attimo : un très court instant.",
+   "verification": {
+    "titre": "Vocabolario Treccani : attimo",
+    "url": "https://www.treccani.it/vocabolario/attimo/"
+   }
+  },
+  {
+   "id": "Q089",
+   "it": "Come mai?",
+   "fr": "Comment ça se fait ? / Pourquoi donc ?",
+   "category": "interaction",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Demander la raison avec curiosité : « come mai sei qui? ».",
+   "note": "Treccani : moins brusque et plus familier que perché, souvent avec une nuance de surprise.",
+   "verification": {
+    "titre": "Treccani, Sinonimi e Contrari : perché",
+    "url": "https://www.treccani.it/vocabolario/perche_(Sinonimi-e-Contrari)/"
+   }
+  },
+  {
+   "id": "Q090",
+   "it": "Ti dispiace se apro la finestra?",
+   "fr": "Ça te dérange si j’ouvre la fenêtre ?",
+   "category": "interaction",
+   "register": "courant",
+   "intensity": 1,
+   "usage": "Demander poliment la permission.",
+   "note": "Dispiacere a qualcuno : déranger quelqu’un. Réponse : « no, figurati! ».",
+   "construction": "courante"
+  }
+ ]
+}
