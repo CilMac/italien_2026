@@ -55,14 +55,18 @@ const CarnetShell=(()=>{
  commands.addEventListener('close',restoreControls);
  function update(){if(commands.open&&moved.some(([,p])=>!p.isConnected))closeCommands();commandButton.hidden=!commands.open&&!document.querySelector('#main '+controlSelector.split(',').join(',#main '));}
  const oldSaved=document.querySelector('.tools a[href="#favoris"]');oldSaved.outerHTML='<button data-action="saved" aria-label="Mes favoris" title="Mes favoris" aria-expanded="false" aria-controls="saved">☆</button>';
- const eye=document.createElement('button');eye.dataset.action='quick-display';eye.innerHTML='<svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>';eye.setAttribute('aria-label','Affichage');eye.setAttribute('aria-expanded','false');eye.setAttribute('aria-controls','display-panel');document.querySelector('.tools').insertBefore(eye,document.querySelector('[data-action="saved"]'));
- const reading=document.createElement('div');reading.id='display-panel';reading.hidden=true;reading.setAttribute('role','group');reading.setAttribute('aria-label','Aides de lecture');reading.innerHTML='<span>Afficher</span><label><input id="shell-french" type="checkbox"> Français</label><button data-action="selection">Écouter le texte sélectionné</button><button data-action="stop">Arrêter l’écoute</button>';dock.append(reading);
- reading.addEventListener('change',e=>{if(e.target.id==='shell-french'){settings.translation=e.target.checked;save();render();}});
+ const eye=document.createElement('button');eye.dataset.action='quick-display';eye.innerHTML='<svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>';eye.setAttribute('aria-label','Affichage');eye.setAttribute('aria-expanded','false');eye.setAttribute('aria-controls','display-panel');const eyeMenu=document.createElement('span');eyeMenu.className='eye-menu';eyeMenu.append(eye);document.querySelector('.tools').insertBefore(eyeMenu,document.querySelector('[data-action="saved"]'));
+ const reading=document.createElement('div');reading.id='display-panel';reading.hidden=true;reading.setAttribute('role','group');reading.setAttribute('aria-label','Aides de lecture');reading.innerHTML='<span>Afficher</span><label><input id="shell-italian" type="checkbox"> Italien</label><label><input id="shell-french" type="checkbox"> Français</label>';eyeMenu.append(reading);
+ // Menu déroulant : Échap le referme et rend la main au bouton œil.
+ reading.addEventListener('keydown',e=>{if(e.key==='Escape'){reading.hidden=true;eye.setAttribute('aria-expanded','false');eye.focus();}});
+ // Œil général : italien et/ou français, jamais aucune des deux langues. Les réglages particuliers d’une page (exercices des leçons) restent prioritaires.
+ const syncReading=()=>{const it=reading.querySelector('#shell-italian'),fr=reading.querySelector('#shell-french');it.checked=settings.italian!==false;fr.checked=settings.translation;it.disabled=it.checked&&!fr.checked;fr.disabled=fr.checked&&!it.checked;};
+ reading.addEventListener('change',e=>{if(e.target.id==='shell-french'){settings.translation=e.target.checked;save();render();}if(e.target.id==='shell-italian'){settings.italian=e.target.checked;save();applyItalian();}syncReading();});
  document.addEventListener('click',e=>{
   const action=e.target.closest('[data-action]')?.dataset.action;
   if(action==='search'){e.preventDefault();e.stopImmediatePropagation();openSearch();}
   if(action==='saved'){e.preventDefault();saved.hidden?openSaved():closeSaved();}
-  if(action==='quick-display'){reading.hidden=!reading.hidden;document.querySelector('#shell-french').checked=settings.translation;eye.setAttribute('aria-expanded',String(!reading.hidden));}else if(!reading.contains(e.target)){reading.hidden=true;eye.setAttribute('aria-expanded','false');}
+  if(action==='quick-display'){reading.hidden=!reading.hidden;syncReading();eye.setAttribute('aria-expanded',String(!reading.hidden));}else if(!reading.contains(e.target)){reading.hidden=true;eye.setAttribute('aria-expanded','false');}
   if(e.target.closest('#saved-close'))closeSaved();if(e.target.closest('#corpus-close'))dialog.close();
   if(e.target.closest('#commands-toggle')){commands.open?closeCommands():openCommands();}
   if(e.target.closest('[data-close-commands]'))closeCommands();
