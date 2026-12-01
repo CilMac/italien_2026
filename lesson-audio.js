@@ -67,7 +67,7 @@ const LessonAudio = (() => {
     currentUtterance = utterance;
     utterance.voice = voice;
     utterance.lang = voice.lang;
-    utterance.rate = Number(settings.rate);
+    utterance.rate = Number(queue[index].rate || settings.rate);
     utterance.onend = () => {
       if (token !== generation) return;
       currentUtterance = null;
