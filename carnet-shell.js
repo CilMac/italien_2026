@@ -88,3 +88,9 @@ const CarnetShell=(()=>{
  return {openSearch,openSaved,closeCommands,capture:()=>({searchOpen:dialog.open,savedOpen:!saved.hidden,searchState:state(),searchPage:page,searchDetails:[...dialog.querySelectorAll('details')].map(d=>d.open),searchScroll:dialog.scrollTop,savedScroll:saved.scrollTop}),restore:s=>{if(s?.searchOpen){if(s.searchState){const st=s.searchState;source=st.source;page=s.searchPage||0;for(const k of ['query','mode','kind','lang','scope','from','to','category','chapter','theme'])q(k).value=st[k];q('favorites').checked=st.favorites;}openSearch();[...dialog.querySelectorAll('details')].forEach((d,i)=>d.open=!!s.searchDetails?.[i]);dialog.scrollTop=s.searchScroll;}if(s?.savedOpen){openSaved();saved.scrollTop=s.savedScroll;}}};
 })();
 window.CarnetShell=CarnetShell;
+// Clin d’œil : un clic sur l’icône (et non sur le nom) ouvre l’illustration de Plume et Pierrette ; un clic n’importe où, ✕ ou Échap la ferment.
+document.addEventListener('click',e=>{
+  const box=document.getElementById('clin-doeil');if(!box)return;
+  if(e.target.closest('.brand .seal')){e.preventDefault();if(!box.open)box.showModal();return;}
+  if(box.open&&box.contains(e.target))box.close();
+});
