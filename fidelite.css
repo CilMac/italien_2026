@@ -69,8 +69,15 @@
  .lesson-aside{position:static;max-height:none}
 }
 @media(max-width:440px){
- .navigation-dock .brand .seal{display:none}
- .navigation-dock .brand strong,.navigation-dock.is-scrolled .brand strong{font-size:16px;letter-spacing:0}
+ /* Téléphone en portrait : l’icône remplace le nom « Italiano » (demande de CilMac) ; un clic dessus ouvre le clin d’œil. */
+ .navigation-dock .brand>span:not(.seal){display:none}
+ .navigation-dock .brand,.navigation-dock .brand .seal{flex:none}
+}
+/* Très petits téléphones (iPhone SE 1re génération, 320 px) : icône et six boutons tiennent sur une ligne. */
+@media(max-width:359px){
+ .navigation-dock .tools{gap:2px}
+ .navigation-dock .tools button,.navigation-dock .tools .icon{flex:0 0 38px;width:38px;height:38px;font-size:21px}
+ .navigation-dock .seal.seal-icon,.navigation-dock.is-scrolled .seal.seal-icon{width:36px!important;height:36px!important}
 }
 /* Sceau remplacé par l’icône du site (demande de CilMac, 1er décembre 2026) : même emplacement et mêmes dimensions que le sceau « It. ». */
 .seal.seal-icon{padding:0;background:none;overflow:hidden}
