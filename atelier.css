@@ -151,6 +151,10 @@ mark.atelier-missing{background:#f5e8bb}
 .atelier-dir{display:inline-block;margin:0 0 10px;padding:3px 11px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.5px;background:#fff9}
 .dir-fr-it .atelier-dir{color:#8a5326}
 .dir-it-fr .atelier-dir{color:#2f6658}
+/* Lot 5 : liste « À revoir » conservée d’une visite à l’autre. */
+.atelier-review-option{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;margin:0 0 14px;padding:6px 14px;border-radius:12px;background:#fff4df;border:1px solid #ecd3a4}
+.atelier-review-count{display:inline-block;min-width:24px;text-align:center;font-size:13px;font-weight:600;color:#fff;background:#a97930;border-radius:999px;padding:1px 8px}
+.atelier button.atelier-link-button{background:none;border:0;padding:4px 0;min-height:36px;font-size:14px;color:#415f66;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 @media(max-width:700px){
   .atelier-card{padding:16px}
   .atelier .panel{padding:16px}
