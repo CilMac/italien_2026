@@ -189,3 +189,14 @@ mark.atelier-missing{background:#f5e8bb}
 .voice-status{font-size:14px;color:var(--muted);line-height:1.45}
 .voice-status:empty{display:none}
 
+/* Micros IT / FR à côté des champs de recherche (voix-it.js). */
+.voice-search{display:inline-flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0;vertical-align:middle}
+.voice-search .voice-button{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:6px 11px;border-radius:999px;background:#f1f5ee;border:1px solid #b9c7b3;color:#52664d;font-size:13px;font-weight:700;letter-spacing:.5px}
+.voice-search .voice-button:hover{background:#e4ece0}
+.voice-search .voice-button.is-listening{background:#fbe9da;border-color:#a2523f;color:#8a3b2e;box-shadow:0 0 0 3px #f3d9d2}
+.voice-search{position:relative}
+.voice-search .voice-status{position:absolute;top:calc(100% + 6px);right:0;z-index:5;width:max-content;max-width:min(320px,80vw);padding:6px 10px;background:#fffefb;border:1px solid #d9d4c7;border-radius:9px;box-shadow:0 4px 14px #343c381c;font-size:13px;color:#4c514a}
+#corpus-search .voice-search{margin-top:8px}
+#corpus-search .voice-search .voice-status{top:50%;transform:translateY(-50%);right:auto;left:calc(100% + 10px)}
+#guide-active-tools>.toolbar:has(>.voice-search){grid-template-columns:auto minmax(0,1fr) auto auto}
+@media(max-width:600px){#guide-active-tools>.toolbar:has(>.voice-search){grid-template-columns:auto minmax(0,1fr)}#guide-active-tools>.toolbar:has(>.voice-search)>input{grid-column:1/-1}#guide-active-tools>.toolbar:has(>.voice-search)>#guide-clear{justify-self:end}}
