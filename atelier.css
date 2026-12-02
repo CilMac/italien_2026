@@ -170,3 +170,22 @@ mark.atelier-missing{background:#f5e8bb}
   .atelier-prompt{font-size:20px}
   .atelier-nav button{flex:1 1 auto}
 }
+/* Boutons adoucis (2 décembre 2026, demande de CilMac : les aplats foncés agressaient dans le contexte pastel).
+   Choix et boutons principaux : teinte claire de l'activité, contour et texte dans sa couleur foncée. */
+.atelier-pill input:checked+span{background:color-mix(in srgb,var(--act-strong) 16%,#fff);border-color:var(--act-strong);color:var(--act-strong);box-shadow:inset 0 0 0 1px var(--act-strong);font-weight:600}
+.atelier-pill input:checked+span small{background:#fffefb;color:var(--act-strong)}
+.atelier button.atelier-primary,.atelier .atelier-setup button.atelier-primary,.atelier .atelier-question button.atelier-primary,.atelier .atelier-summary button.atelier-primary{background:color-mix(in srgb,var(--act-strong,#52664d) 20%,#fff);border:2px solid var(--act-strong,#52664d);color:var(--act-strong,#52664d);font-weight:600}
+.atelier button.atelier-primary:hover,.atelier .atelier-setup button.atelier-primary:hover,.atelier .atelier-question button.atelier-primary:hover,.atelier .atelier-summary button.atelier-primary:hover{filter:none;background:color-mix(in srgb,var(--act-strong,#52664d) 30%,#fff);border-color:var(--act-strong,#52664d)}
+.atelier-verdict button[aria-pressed=true]{background:color-mix(in srgb,var(--act-strong,#52664d) 16%,#fff);border-color:var(--act-strong,#52664d);color:var(--act-strong,#52664d);box-shadow:inset 0 0 0 1px var(--act-strong,#52664d);font-weight:600}
+.atelier-review-count{background:#f3e8d3;color:#80632f}
+/* Répondre à voix haute (reconnaissance vocale, lot 1). */
+.voice-bar{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin:8px 0 4px}
+.atelier .voice-button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;background:color-mix(in srgb,var(--act-strong,#52664d) 12%,#fff);border:1px solid var(--act-strong,#52664d);color:var(--act-strong,#52664d);font-size:15px;font-weight:600}
+.atelier .voice-button:hover{background:color-mix(in srgb,var(--act-strong,#52664d) 22%,#fff)}
+.atelier .voice-button.is-listening{background:#fbe9da;border-color:#a2523f;color:#8a3b2e;box-shadow:0 0 0 3px #f3d9d2}
+.voice-button.is-listening svg{animation:voice-pulse 1.2s ease-in-out infinite}
+@keyframes voice-pulse{50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.voice-button.is-listening svg{animation:none}}
+.voice-status{font-size:14px;color:var(--muted);line-height:1.45}
+.voice-status:empty{display:none}
+

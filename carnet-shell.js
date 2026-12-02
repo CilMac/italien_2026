@@ -15,25 +15,108 @@ const CarnetShell=(()=>{
  const saved=document.createElement('aside');saved.id='saved';saved.hidden=true;saved.setAttribute('aria-label','Mes favoris');saved.innerHTML='<div class="panel-heading"><h2>Mes favoris</h2><button id="saved-close">Fermer ×</button></div><div id="saved-list"></div>';document.body.append(saved);
  const dialog=document.createElement('dialog');dialog.id='corpus-search';dialog.setAttribute('aria-labelledby','corpus-title');
  const opts=items=>items.map(([v,l])=>`<option value="${esc(v)}">${esc(l)}</option>`).join('');
- dialog.innerHTML=`<div class="corpus-top"><div class="panel-heading"><h2 id="corpus-title">Rechercher dans tout le carnet</h2><button id="corpus-close">Fermer ×</button></div><label for="corpus-query">Un mot, une expression ou une question</label><input id="corpus-query" type="search" placeholder="Possessifs, passé composé, réservation…"><div id="corpus-suggestions"></div></div><div class="corpus-body"><details class="corpus-advanced"><summary>Affiner la recherche</summary><div class="corpus-filters"><label>Recherche<select id="corpus-mode">${opts([['large','Pertinence · mots et questions'],['exact','Expression exacte'],['notion','Par notion · rapprochements suggérés']])}</select></label><label>Contenu<select id="corpus-kind">${opts([['','Tous les contenus'],...Object.entries(CarnetSearch.kinds)])}</select></label><label>Langue<select id="corpus-lang">${opts([['all','Toutes'],['it','Italien'],['fr','Français']])}</select></label><label>Périmètre<select id="corpus-scope">${opts([['all','Tout le corpus'],['lesson','Une leçon'],['through','Jusqu’à la leçon…'],['range','Plage de leçons']])}</select></label><label id="corpus-from-label" hidden>De<input id="corpus-from" type="number" min="1" max="100" value="1"></label><label id="corpus-to-label" hidden>À<input id="corpus-to" type="number" min="1" max="100" value="100"></label><label>Catégorie<select id="corpus-category"><option value="">Toutes</option></select></label><label>Chapitre du Guide<select id="corpus-chapter"><option value="">Tous</option></select></label><label>Thème du Guide<select id="corpus-theme">${opts([['','Tous'],...GuideThemes.map(t=>[t.id,t.title])])}</select></label><label class="check"><input id="corpus-favorites" type="checkbox"> Mes favoris</label></div><p class="muted">Les guillemets imposent une expression littérale. Les questions reconnues orientent vers les notes du corpus ; les rapprochements par notion sont signalés. Le périmètre par leçon retient les contenus dont toutes les leçons associées sont dans la plage.</p><label><input id="corpus-french" type="checkbox"> Afficher le français</label><button id="corpus-reset">Tout réinitialiser</button></details><div id="corpus-sources" role="group" aria-label="Sources"></div><div id="corpus-active"></div><p id="corpus-status" role="status"></p><div id="corpus-results"></div><div class="pagination"><button id="corpus-prev">← Précédents</button><span id="corpus-page"></span><button id="corpus-next">Suivants →</button></div><details><summary>Couverture du corpus</summary><div id="corpus-coverage"></div><p>Corpus italien uniquement. Documentation, modèle japonais, Grammaire et Atelier exclus. Les tableaux du Guide sont indexés une seule fois.</p></details><button data-action="stop">■ Arrêter l’écoute</button></div>`;
+ // Recherche globale conçue de zéro (2 décembre 2026) : un champ, des onglets par rubrique avec leur compteur,
+ // des listes compactes propres à chaque rubrique, et des filtres seulement là où ils servent.
+ dialog.innerHTML=`<div class="corpus-top"><div class="panel-heading"><h2 id="corpus-title">Rechercher dans tout le carnet</h2><button id="corpus-close">Fermer ×</button></div><label for="corpus-query" class="corpus-label">Un mot ou une expression, en italien ou en français</label><input id="corpus-query" type="search" autocomplete="off" spellcheck="false" placeholder="casa, maison, andare, « a casa »…"><div id="corpus-tabs" role="tablist" aria-label="Rubriques"></div></div><div class="corpus-body"><div id="corpus-filters"></div><p id="corpus-status" role="status"></p><div id="corpus-results" role="tabpanel" aria-labelledby="corpus-title"></div></div>`;
  document.body.append(dialog);
- let source='',page=0,initialized=false;
+ const PAGE=40,NEAR=60;
+ let tab='tout',browseSpec=null,refine={},from='1',to='100',chapter='',onlyFav=false,shown=PAGE,nearOpen=false,result=null,timer=0,initialized=false;
  const q=id=>dialog.querySelector('#corpus-'+id);
- function state(){return {query:q('query').value,mode:q('mode').value,source,kind:q('kind').value,lang:q('lang').value,scope:q('scope').value,from:q('from').value,to:q('to').value,category:q('category').value,chapter:q('chapter').value,theme:q('theme').value,favorites:q('favorites').checked};}
- function initialize(){if(initialized||!ready)return;initialized=true;const docs=CarnetSearch.all();q('category').innerHTML=opts([['','Toutes'],...[...new Set(docs.map(d=>d.category).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fr')).map(c=>[c,c])]);q('chapter').innerHTML=opts([['','Tous'],...data.guide.chapitres.flatMap((c,i)=>c.masque?[]:[[String(i),c.titre]])]);q('coverage').innerHTML='<ul>'+Object.entries(CarnetSearch.sources).map(([s,l])=>`<li>${l} : ${docs.filter(d=>d.source===s).length} éléments</li>`).join('')+'</ul>';}
- function marked(text){const terms=CarnetSearch.queryInfo(q('query').value,q('mode').value).terms;return String(text).split(/(\s+|[.,;:!?()])/).map(w=>w.trim()&&terms.some(t=>norm(w).includes(t))?`<mark>${esc(w)}</mark>`:esc(w)).join('');}
+ function state(){return {query:q('query').value,tab,browse:browseSpec,refine:{...refine},from,to,chapter,favorites:onlyFav,shown,nearOpen};}
+ function initialize(){if(initialized||!ready)return;initialized=true;CarnetSearch.all();}
+ const many=(n,one,more)=>`${n.toLocaleString('fr-FR')} ${n>1?more:one}`;
+ const ranged=()=>Number(from)!==1||Number(to)!==100;
+ const lessonOptions=v=>Array.from({length:100},(_,i)=>`<option value="${i+1}"${String(i+1)===String(v)?' selected':''}>${i+1}</option>`).join('');
+ // Une ligne de résultat : texte principal (lien vers la source), traduction, extrait éventuel, provenance.
+ function row(m,near=false){
+  const {d,field}=m,Q=result.query,h=t=>CarnetSearch.highlight(t,Q,near),ex=t=>h(CarnetSearch.excerpt(t,Q));
+  let main='',lang='it',fr='',extract='',meta='',say='';
+  if(d.source==='dictionnaire'){main=h(d.title);fr=h(d.parts[1].text);say=d.title;meta=[d.category,d.gender&&`genre ${d.gender}`,d.location].filter(Boolean).join(' · ');}
+  else if(d.source==='lecons'){main=h(d.parts[0].text);fr=h(d.parts[1].text);say=d.parts[0].text;meta=d.location;}
+  else if(d.source==='expressions'){main=h(d.parts[0].text);fr=h(d.parts[1].text);say=d.parts[0].text;meta=d.extra?d.location:['Expressions de la méthode',d.location].filter(Boolean).join(' · ');}
+  else if(d.source==='grammaire'){main=h(d.title);lang='';meta=d.location;if(field.i>0){const p=d.parts[field.i];extract=p.lang==='it'?`<span lang="it">${ex(p.text)}</span>`:ex(p.text);}}
+  else{const p=CarnetSearch.pair(d,field);if(p.it){main=ex(p.it);say=p.it;fr=p.fr?ex(p.fr):'';}else{main=ex(p.fr);lang='';}meta=(d.kind==='tableau'?'Tableau · ':'')+d.location;}
+  return `<article class="sr-row${near?' sr-near':''}"><div class="sr-text"><a class="sr-link" data-panel-source href="${esc(d.href)}"${lang?' lang="it"':''}>${main}</a>${fr?`<p class="sr-fr">${fr}</p>`:''}${extract?`<p class="sr-extract">${extract}</p>`:''}<p class="sr-meta">${esc(meta)}</p></div><div class="sr-actions">${say?`<button type="button" class="sr-say" data-say="${esc(say)}" aria-label="Écouter : ${esc(say)}" title="Écouter en italien">♪</button>`:''}${favoriteButton(d.id)}</div></article>`;
+ }
+ // ——— Accueil de chaque onglet (sans recherche) et listes à parcourir. ———
+ const RECENT='italiano-search-recent';
+ const recent=()=>{try{const r=JSON.parse(localStorage.getItem(RECENT));return Array.isArray(r)?r.filter(x=>typeof x==='string'):[];}catch{return [];}};
+ function remember(){const v=q('query').value.trim();if(!v||!result?.query.tokens.length)return;try{localStorage.setItem(RECENT,JSON.stringify([v,...recent().filter(x=>x!==v)].slice(0,8)));}catch{}}
+ const chipList=items=>`<div class="sr-chips">${items.join('')}</div>`;
+ const tryChip=x=>`<button type="button" class="sr-chip" data-search-try="${esc(x)}">${esc(x)}</button>`;
+ const HELP=`<details class="corpus-help"><summary>Comment fonctionne la recherche</summary><ul><li>Les mots sont cherchés <strong>entiers</strong> : « casa » ne ramène pas « occasione ».</li><li>Les accents et les apostrophes sont facultatifs : « perche » trouve « perché ».</li><li>Plusieurs mots doivent figurer dans la même phrase ; entre guillemets, l’expression exacte, dans cet ordre : "a casa".</li><li>Les mots qui <strong>commencent</strong> par votre recherche (« mang » → mangiare) sont rangés à part, sous « Mots proches » ; leur compteur est précédé de « ~ ».</li></ul></details>`;
+ function browseLabel(s){if(s.source==='dictionnaire')return s.letter?`Lettre ${s.letter.toUpperCase()}`:CarnetSearch.familyLabel(s.family);return CarnetSearch.collections[s.collection]+(s.category?` · ${s.category}`:'');}
+ function home(C){
+  if(tab==='tout'){
+   const r=recent(),n=x=>x.toLocaleString('fr-FR');
+   const cards=[['dictionnaire',`${n(C.dictionary.total)} mots`,'Par lettre ou par nature : noms, verbes, adjectifs…'],['lecons',`${C.lessons.length} leçons`,'Les titres des leçons ; recherche dans leurs phrases, sur une plage de leçons.'],['expressions',`${n(C.expressions.reduce((t,e)=>t+e.total,0))} expressions`,'De la méthode, du quotidien, familières, rangées par thème.'],['grammaire',`${C.grammar.reduce((t,g)=>t+g.sheets.length,0)} fiches`,`${C.grammar.length} familles, de la phrase simple au niveau avancé.`],['guide',`${C.guide.reduce((t,p)=>t+p.chapters.length,0)} chapitres`,'Le Guide de conversation, partie par partie.']];
+   return (r.length?`<section class="sr-home"><h3>Recherches récentes <button type="button" class="sr-link-button" data-search-forget>Effacer</button></h3>${chipList(r.map(tryChip))}</section>`:'')
+    +`<section class="sr-home"><h3>Pour essayer</h3>${chipList(['casa','maison','andare','il y a','passé composé','buongiorno','mang'].map(tryChip))}</section>`
+    +`<section class="sr-home"><h3>Parcourir une rubrique</h3><div class="sr-cards">${cards.map(([s,count,text])=>`<button type="button" class="sr-card sr-src-${s}" data-search-tab="${s}"><strong>${CarnetSearch.sources[s]}</strong><span class="sr-card-count">${count}</span><span class="sr-card-text">${text}</span></button>`).join('')}</div></section>`+HELP;
+  }
+  if(tab==='dictionnaire')return `<section class="sr-home"><h3>Par lettre</h3><div class="sr-letters">${C.dictionary.letters.map(([l,count])=>`<button type="button" data-search-browse="dictionnaire|letter|${l}" aria-label="Lettre ${l.toUpperCase()} : ${count} mots"><strong>${l.toUpperCase()}</strong><small>${count}</small></button>`).join('')}</div></section><section class="sr-home"><h3>Par nature</h3>${chipList(C.dictionary.families.map(f=>`<button type="button" class="sr-chip" data-search-browse="dictionnaire|family|${f.id}">${esc(f.label)}<span class="count">${f.total}</span></button>`))}<p class="muted">Un mot de deux natures (adjectif / adverbe…) figure dans les deux listes.</p></section>`;
+  if(tab==='lecons')return `<section class="sr-home"><h3>Les ${C.lessons.length} leçons</h3><p class="muted">Tapez un mot pour chercher dans leurs phrases ; vous pourrez alors limiter la recherche à une plage de leçons.</p><ol class="sr-lessons">${C.lessons.map(l=>`<li><a data-panel-source href="#lecons/${l.id}"><span class="sr-num">${l.number}</span><span class="sr-lesson-title"><span lang="it">${esc(l.title)}</span><small>${esc(l.fr)}</small></span></a></li>`).join('')}</ol></section>`;
+  if(tab==='expressions')return C.expressions.map(e=>`<section class="sr-home"><h3>${esc(e.label)} <span class="count">${e.total}</span></h3>${chipList([`<button type="button" class="sr-chip sr-chip-strong" data-search-browse="expressions|collection|${e.id}">Toutes, de A à Z</button>`,...e.categories.map(([c,count])=>`<button type="button" class="sr-chip" data-search-browse="expressions|collection|${e.id}|${esc(c)}">${esc(c)}<span class="count">${count}</span></button>`)])}</section>`).join('');
+  if(tab==='grammaire')return C.grammar.map(g=>`<section class="sr-home"><h3>${esc(g.label)} <span class="count">${g.sheets.length}</span></h3><ul class="sr-index">${g.sheets.map(d=>`<li><a data-panel-source href="${esc(d.href)}"><span class="sr-num">${esc(d.id)}</span>${esc(d.title)}</a></li>`).join('')}</ul></section>`).join('');
+  if(tab==='guide')return C.guide.map(p=>`<section class="sr-home"><h3>${esc(p.label)} <span class="count">${p.chapters.length}</span></h3><ul class="sr-index sr-index-columns">${p.chapters.map(c=>`<li><a data-panel-source href="#guide/${c.index}">${esc(c.title)}</a></li>`).join('')}</ul></section>`).join('');
+  return '';
+ }
+ function browseView(){
+  const list=CarnetSearch.browse({...browseSpec,favorites:onlyFav}),label=CarnetSearch.sources[browseSpec.source];
+  let html=`<div class="sr-browse-head"><button type="button" data-search-unbrowse>← ${esc(label)}</button><h3>${esc(browseLabel(browseSpec))} <span class="count">${list.length}</span></h3></div>`;
+  html+=list.slice(0,shown).map(d=>row({d,field:d.fields[0]||{i:0}})).join('')||'<p class="corpus-none">Aucune entrée ici avec ces filtres.</p>';
+  if(list.length>shown)html+=`<button type="button" class="sr-more" data-search-more>Afficher ${Math.min(PAGE,list.length-shown)} de plus (${(list.length-shown).toLocaleString('fr-FR')} restants)</button>`;
+  return html;
+ }
+ // Affinage propre à un onglet, une fois la recherche faite : nature des mots, collection des expressions.
+ function refineChips(g){
+  const all=[...g.main,...g.near];if(all.length<2)return '';
+  let opts=[];
+  if(tab==='dictionnaire'){const m=new Map();for(const x of all)for(const f of CarnetSearch.familiesOf(x.d))m.set(f,(m.get(f)||0)+1);opts=[...m].map(([id,n])=>[id,CarnetSearch.familyLabel(id),n]);}
+  else if(tab==='expressions'){const m=new Map();for(const x of all){const c=CarnetSearch.collectionOf(x.d);m.set(c,(m.get(c)||0)+1);}opts=Object.keys(CarnetSearch.collections).filter(c=>m.has(c)).map(c=>[c,CarnetSearch.collections[c],m.get(c)]);}
+  if(opts.length<2)return '';
+  return `<div class="sr-chips sr-refine" role="group" aria-label="Affiner">${[['','Tout',all.length],...opts].map(([id,l,n])=>`<button type="button" class="sr-chip" data-search-refine="${id}" aria-pressed="${(refine[tab]||'')===id}">${esc(l)}<span class="count">${n}</span></button>`).join('')}</div>`;
+ }
+ const keep=m=>!refine[tab]||(tab==='dictionnaire'?CarnetSearch.familiesOf(m.d).includes(refine[tab]):tab==='expressions'?CarnetSearch.collectionOf(m.d)===refine[tab]:true);
+ function filtersHTML(has){
+  if(!has&&!browseSpec)return '';
+  const chips=[];
+  if(has&&tab!=='lecons'&&ranged())chips.push(`<button data-search-clear="range">Leçons ${Math.min(from,to)} à ${Math.max(from,to)} ×</button>`);
+  if(has&&tab!=='guide'&&chapter)chips.push(`<button data-search-clear="chapter">Guide : ${esc(data.guide.chapitres[+chapter]?.titre||'')} ×</button>`);
+  const fav=`<label class="corpus-check"><input id="corpus-fav" type="checkbox"${onlyFav?' checked':''}> Seulement mes favoris</label>`;
+  const own=!has?'':tab==='lecons'?`<label class="corpus-range">Leçons de <select id="corpus-from" aria-label="Première leçon">${lessonOptions(from)}</select> à <select id="corpus-to" aria-label="Dernière leçon">${lessonOptions(to)}</select></label>`:tab==='guide'?`<label class="corpus-chapter">Chapitre <select id="corpus-chapter"><option value="">Tous les chapitres</option>${data.guide.chapitres.flatMap((c,i)=>c.masque?[]:[`<option value="${i}"${String(i)===chapter?' selected':''}>${esc(c.titre)}</option>`]).join('')}</select></label>`:'';
+  return own+fav+chips.join('');
+ }
  function run(){
   initialize();if(!ready)return;
-  q('from-label').hidden=q('scope').value!=='range';q('to-label').hidden=q('scope').value==='all';q('french').checked=settings.translation;dialog.classList.toggle('hide-translations',!settings.translation);
-  const result=CarnetSearch.select(state()),pages=Math.max(1,Math.ceil(result.rows.length/30));page=Math.min(page,pages-1);
-  q('sources').innerHTML=[['','Tout'],...Object.entries(CarnetSearch.sources)].map(([s,l])=>`<button data-search-source="${s}" aria-pressed="${source===s}">${l}${s?' · '+result.counts[s]:''}</button>`).join('');
-  q('status').textContent=`${result.rows.length} résultats${result.concepts.length?' · Notions : '+result.concepts.map(n=>n.label).join(', '):''}`;
-  q('suggestions').innerHTML=q('query').value?'':CarnetSearch.notions.slice(0,5).map(n=>`<button data-search-suggestion="${esc(n.label)}">${esc(n.label)}</button>`).join('');
-  q('results').innerHTML=result.rows.slice(page*30,(page+1)*30).map(({d,related})=>`<article class="corpus-card"><div class="panel-heading"><span class="pill">${CarnetSearch.sources[d.source]} · ${CarnetSearch.kinds[d.kind]}</span>${favoriteButton(d.id)}</div><h3>${marked(d.title)}</h3><p class="muted">${esc(d.location||'')}</p>${related?'<p class="corpus-related">Rapprochement suggéré par notion</p>':''}${d.parts.slice(0,4).filter(p=>p.text).map(p=>p.lang==='it'?`<p>${italian(p.text)}</p>`:settings.translation?`<p class="fr">${marked(p.text)}</p>`:'').join('')}<p><a data-panel-source href="${esc(d.href)}">Ouvrir le passage →</a></p><details class="corpus-context"><summary>Voir le contexte complet</summary>${CarnetSearch.contextHTML(d)}</details></article>`).join('')||'<p>Aucun résultat. Modifiez la recherche ou retirez un filtre.</p>';
-  q('page').textContent=`${page+1} / ${pages}`;q('prev').disabled=page===0;q('next').disabled=page===pages-1;
-  const active=['mode','kind','lang','scope','category','chapter','theme'].filter(k=>!['','all','large'].includes(q(k).value));q('active').innerHTML=active.map(k=>`<button data-search-clear="${k}">${esc(q(k).selectedOptions[0].textContent)} ×</button>`).join('');
+  result=CarnetSearch.select({query:q('query').value,from,to,chapter,favorites:onlyFav});
+  const Q=result.query,G=result.groups,has=Q.tokens.length>0,word=esc(Q.raw),C=CarnetSearch.catalog();
+  if(browseSpec&&browseSpec.source!==tab)browseSpec=null;
+  // Compteur d'un onglet : sans recherche, ce que contient la rubrique ; avec, les résultats exacts ou, à défaut, les mots proches (« ~ »).
+  const sizes={tout:'',dictionnaire:C.dictionary.total,lecons:C.lessons.length,expressions:C.expressions.reduce((t,e)=>t+e.total,0),grammaire:C.grammar.reduce((t,g)=>t+g.sheets.length,0),guide:C.guide.reduce((t,p)=>t+p.chapters.length,0)};
+  const nearTotal=Object.values(G).reduce((n,g)=>n+g.near.length,0),badge=(k,n,near)=>!has?(sizes[k]?`<span class="count is-size">${sizes[k].toLocaleString('fr-FR')}</span>`:''):n?`<span class="count">${n.toLocaleString('fr-FR')}</span>`:near?`<span class="count is-near" title="mots proches">~${near.toLocaleString('fr-FR')}</span>`:'<span class="count">0</span>';
+  q('tabs').innerHTML=[['tout','Tout',result.total,nearTotal],...Object.entries(CarnetSearch.sources).map(([s,l])=>[s,l,G[s].main.length,G[s].near.length])].map(([k,l,n,near])=>`<button type="button" role="tab" id="corpus-tab-${k}" data-search-tab="${k}" aria-selected="${tab===k}" tabindex="${tab===k?0:-1}" class="sr-src-${k}${has&&!n&&!near?' is-empty':''}">${l}${badge(k,n,near)}</button>`).join('');
+  q('filters').innerHTML=filtersHTML(has);
+  let html='',status='';
+  if(!has)html=browseSpec?browseView():home(C);
+  else if(tab==='tout'){
+   const parts=[];
+   for(const [s,label] of Object.entries(CarnetSearch.sources)){const g=G[s];if(!g.main.length&&!g.near.length)continue;const near=!g.main.length,list=near?g.near:g.main;
+    parts.push(`<section class="sr-group sr-src-${s}"><h3>${label} <span class="count${near?' is-near':''}">${near?'~':''}${list.length}</span>${near?` <small>${g.near.length>1?'mots proches seulement':'mot proche seulement'}</small>`:''}</h3>${list.slice(0,3).map(m=>row(m,near)).join('')}${list.length>3||g.near.length&&!near?`<button type="button" class="sr-more" data-search-tab="${s}">Voir ${near?many(g.near.length,'mot proche','mots proches'):g.main.length>3?many(g.main.length,'résultat','résultats'):'la rubrique'}${!near&&g.near.length?` et ${many(g.near.length,'mot proche','mots proches')}`:''} →</button>`:''}</section>`);}
+   status=result.total?`${result.total.toLocaleString('fr-FR')} résultat${result.total>1?'s':''} pour « ${word} »`:parts.length?`Aucun mot entier « ${word} ». Voici les mots proches.`:'';
+   html=parts.join('')||`<p class="corpus-none">Aucun résultat pour « ${word} ». Vérifiez l’orthographe, ou tapez seulement le début du mot.</p>`;
+  }else{
+   const g=G[tab],label=CarnetSearch.sources[tab],main=g.main.filter(keep),near=g.near.filter(keep);
+   status=main.length?`${main.length.toLocaleString('fr-FR')} résultat${main.length>1?'s':''} dans « ${label} »`:`Aucun mot entier « ${word} » dans « ${label} ».`;
+   html=refineChips(g)+main.slice(0,shown).map(m=>row(m)).join('');
+   if(main.length>shown)html+=`<button type="button" class="sr-more" data-search-more>Afficher ${Math.min(PAGE,main.length-shown)} de plus (${(main.length-shown).toLocaleString('fr-FR')} restants)</button>`;
+   if(near.length)html+=`<details class="sr-near-list" data-search-near${nearOpen||!main.length?' open':''}><summary>Mots proches : commencent par « ${word} » · ${near.length}</summary>${near.slice(0,NEAR).map(m=>row(m,true)).join('')}${near.length>NEAR?`<p class="muted">Les ${NEAR} premiers seulement : précisez la recherche.</p>`:''}</details>`;
+   if(!main.length&&!near.length)html+=`<p class="corpus-none">Rien dans cette rubrique. Essayez l’onglet « Tout », ou retirez un filtre.</p>`;
+  }
+  dialog.dataset.tab=tab;q('status').innerHTML=status;q('results').innerHTML=html;
+  q('results').setAttribute('aria-labelledby','corpus-tab-'+tab);
  }
- function openSearch(){initialize();saved.hidden=true;run();if(!dialog.open)dialog.showModal();q('query').focus();}
+ function openSearch(){initialize();saved.hidden=true;run();if(!dialog.open)dialog.showModal();q('query').focus();q('query').select();}
  function savedHTML(){
   const docs=new Map(CarnetSearch.all().map(d=>[d.id,d]));
   return [...favorites].map(id=>{let d=docs.get(id);if(!d&&id.startsWith('guide-word-')){const e=GuideView.entries.find(e=>e.id===id);if(e)d={title:e.it,source:'guide',href:`#guide/${e.ci}/guide-${e.ci}-b${e.bi}`};}if(!d&&/^guide-\d+$/.test(id)){const ci=+id.slice(6);if(data.guide.chapitres[ci]&&!data.guide.chapitres[ci].masque)d={title:data.guide.chapitres[ci].titre,source:'guide',href:'#guide/'+ci};}return d?`<div class="saved-row"><a data-panel-source href="${esc(d.href)}"><small>${CarnetSearch.sources[d.source]}</small>${esc(d.title)}</a>${favoriteButton(id)}</div>`:'';}).join('')||'<p>Aucun favori pour le moment. Utilisez les étoiles du carnet.</p>';
@@ -71,21 +154,28 @@ const CarnetShell=(()=>{
   if(e.target.closest('#commands-toggle')){commands.open?closeCommands():openCommands();}
   if(e.target.closest('[data-close-commands]'))closeCommands();
   const command=e.target.closest('[data-shell-command]')?.dataset.shellCommand;if(command){closeCommands();if(command==='top')window.scrollTo(0,0);if(command==='play')document.querySelector('#play-lesson')?.click();const target=command==='lesson'?'#lesson-select':command==='dictionary'?'#vocab-search':'#guide-search,#expression-search';if(command!=='top'&&command!=='play'){document.querySelector(target)?.scrollIntoView({block:'center'});document.querySelector(target)?.focus();}}
-  const src=e.target.closest('[data-search-source]');if(src){source=src.dataset.searchSource;page=0;run();}
-  const suggestion=e.target.closest('[data-search-suggestion]');if(suggestion){q('query').value=suggestion.dataset.searchSuggestion;page=0;run();}
-  const clear=e.target.closest('[data-search-clear]');if(clear){q(clear.dataset.searchClear).selectedIndex=0;page=0;run();}
-  if(e.target.closest('#corpus-reset')){source='';page=0;q('query').value='';dialog.querySelectorAll('select').forEach(s=>s.selectedIndex=0);q('favorites').checked=false;run();}
-  if(e.target.closest('#corpus-prev')){page--;run();dialog.scrollTop=0;}if(e.target.closest('#corpus-next')){page++;run();dialog.scrollTop=0;}
-  if(e.target.closest('[data-panel-source]')){dialog.close();closeSaved();}
+  const tabButton=e.target.closest('[data-search-tab]');if(tabButton){remember();tab=tabButton.dataset.searchTab;browseSpec=null;shown=PAGE;nearOpen=false;run();dialog.scrollTop=0;q('tab-'+tab)?.focus();}
+  const tryIt=e.target.closest('[data-search-try]');if(tryIt){q('query').value=tryIt.dataset.searchTry;browseSpec=null;shown=PAGE;run();dialog.scrollTop=0;}
+  if(e.target.closest('[data-search-forget]')){try{localStorage.removeItem(RECENT);}catch{}run();}
+  const browseButton=e.target.closest('[data-search-browse]');if(browseButton){const [source,key,value,category]=browseButton.dataset.searchBrowse.split('|');browseSpec={source,[key]:value,...(category?{category}:{})};shown=PAGE;run();dialog.scrollTop=0;dialog.querySelector('[data-search-unbrowse]')?.focus();}
+  if(e.target.closest('[data-search-unbrowse]')){browseSpec=null;shown=PAGE;run();dialog.scrollTop=0;}
+  const refineButton=e.target.closest('[data-search-refine]');if(refineButton){refine[tab]=refineButton.dataset.searchRefine;shown=PAGE;run();}
+  if(e.target.closest('[data-search-more]')){shown+=PAGE;run();}
+  const clear=e.target.closest('[data-search-clear]')?.dataset.searchClear;if(clear){if(clear==='range'){from='1';to='100';}if(clear==='chapter')chapter='';run();}
+  if(e.target.closest('[data-panel-source]')){if(dialog.contains(e.target))remember();dialog.close();closeSaved();}
  },true);
- dialog.addEventListener('input',e=>{if(e.target.matches('input:not([type=checkbox])')){page=0;run();}});
- dialog.addEventListener('change',e=>{if(e.target.id==='corpus-french'){settings.translation=e.target.checked;save();render();}page=0;run();});
+ dialog.addEventListener('input',e=>{if(e.target.id==='corpus-query'){clearTimeout(timer);timer=setTimeout(()=>{shown=PAGE;refine={};run();dialog.scrollTop=0;},120);}});
+ dialog.addEventListener('change',e=>{const t=e.target;if(t.id==='corpus-from')from=t.value;else if(t.id==='corpus-to')to=t.value;else if(t.id==='corpus-chapter')chapter=t.value;else if(t.id==='corpus-fav')onlyFav=t.checked;else return;shown=PAGE;run();});
+ q('query').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();clearTimeout(timer);run();remember();}});
+ dialog.addEventListener('toggle',e=>{if(e.target.matches('[data-search-near]'))nearOpen=e.target.open;},true);
+ // Onglets au clavier : flèches gauche et droite, Début et Fin.
+ dialog.addEventListener('keydown',e=>{if(!e.target.matches('[role=tab]')||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;const tabs=[...dialog.querySelectorAll('[role=tab]')],i=tabs.indexOf(e.target),n=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;e.preventDefault();tabs[n].click();});
  document.addEventListener('click',e=>{if(e.target.closest('[data-fav]'))queueMicrotask(()=>{if(!saved.hidden)document.querySelector('#saved-list').innerHTML=savedHTML();if(dialog.open)run();});});
  window.addEventListener('scroll',()=>dock.classList.toggle('is-scrolled',scrollY>100),{passive:true});window.addEventListener('hashchange',()=>{closeCommands();update();});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeSaved();closeCommands();}});
  if(typeof ResizeObserver!=='undefined')new ResizeObserver(()=>document.documentElement.style.setProperty('--navigation-height',Math.ceil(dock.getBoundingClientRect().height)+'px')).observe(dock);
  const observer=new MutationObserver(()=>update());observer.observe(document.querySelector('#main'),{childList:true});update();
- return {openSearch,openSaved,closeCommands,capture:()=>({searchOpen:dialog.open,savedOpen:!saved.hidden,searchState:state(),searchPage:page,searchDetails:[...dialog.querySelectorAll('details')].map(d=>d.open),searchScroll:dialog.scrollTop,savedScroll:saved.scrollTop}),restore:s=>{if(s?.searchOpen){if(s.searchState){const st=s.searchState;source=st.source;page=s.searchPage||0;for(const k of ['query','mode','kind','lang','scope','from','to','category','chapter','theme'])q(k).value=st[k];q('favorites').checked=st.favorites;}openSearch();[...dialog.querySelectorAll('details')].forEach((d,i)=>d.open=!!s.searchDetails?.[i]);dialog.scrollTop=s.searchScroll;}if(s?.savedOpen){openSaved();saved.scrollTop=s.savedScroll;}}};
+ return {openSearch,openSaved,closeCommands,capture:()=>({searchOpen:dialog.open,savedOpen:!saved.hidden,searchState:state(),searchScroll:dialog.scrollTop,savedScroll:saved.scrollTop}),restore:s=>{if(s?.searchOpen){const st=s.searchState;if(st){q('query').value=st.query||'';tab=st.tab||'tout';browseSpec=st.browse||null;refine={...st.refine};from=st.from||'1';to=st.to||'100';chapter=st.chapter||'';onlyFav=!!st.favorites;shown=st.shown||PAGE;nearOpen=!!st.nearOpen;}openSearch();dialog.scrollTop=s.searchScroll;}if(s?.savedOpen){openSaved();saved.scrollTop=s.savedScroll;}}};
 })();
 window.CarnetShell=CarnetShell;
 // Clin d’œil : un clic sur l’icône (et non sur le nom) ouvre l’illustration de Plume et Pierrette ; un clic n’importe où, ✕ ou Échap la ferment.
