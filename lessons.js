@@ -43,17 +43,64 @@ const LessonView = (() => {
     return wordIndex.get(`${row.lesson}-${row.line || row.id.split('-').at(-1)}`) || [];
   }
 
+  // Décorticage mot par mot (decorticage-it.js), transposé du modèle japonais : tableau Élément | Sens et rôle,
+  // lien vers le dictionnaire pour chaque mot retrouvé, « À compléter » sinon, méthode et décomptes.
+  let engine = null, engineCount = -1;
+  const dictionaryIcon = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 3h15v18H6a2 2 0 0 1-2-2V3Zm0 14h15M8 3v14"/><path d="M11 7h5m-5 4h5"/></svg>';
+  function decompose(text) {
+    if (!globalThis.DecorticageIt) return null;
+    if (!engine || engineCount !== records.length) {
+      engine = DecorticageIt.create(records.filter(r => r.type === 'dictionnaire').map(r => ({ id: r.id, mot: r.it ?? r.mot, fr: r.fr, categorie_grammaticale: r.cat ?? r.categorie_grammaticale ?? '' })));
+      engineCount = records.length;
+    }
+    return engine.analyze(text);
+  }
+  function sense(segment) {
+    if (segment.kind === 'number') return '<div class="fr" lang="fr"><span>Nombre</span></div>';
+    if (segment.kind === 'proper') return '<div class="fr" lang="fr"><span>Nom propre</span><span class="analysis-simple-role">Absent du dictionnaire de la méthode.</span></div>';
+    if (segment.kind === 'unknown') return '<div class="fr analysis-unknown" lang="fr"><span>À compléter</span><span class="analysis-simple-role">Cette forme n’est pas encore retrouvée dans le dictionnaire de la méthode.</span></div>';
+    // Un rôle commun à tous les sens (préposition contractée…) s’affiche une fois ; sinon chaque sens porte le sien.
+    const roles = [...new Set(segment.candidates.map(c => c.role))];
+    const shared = roles.length === 1 && roles[0] ? roles[0] : '';
+    return `${shared ? `<p class="analysis-rule">${esc(shared)}</p>` : ''}${segment.candidates.map(({ entry, role }) => `<div class="analysis-sense"><div class="fr" lang="fr">${!shared && role ? `<span class="analysis-rule">${esc(role)}</span>` : ''}<span>${esc(entry.fr)}</span><span class="analysis-simple-role"><span lang="it">${esc(entry.mot)}</span>${entry.categorie_grammaticale ? ` · ${esc(entry.categorie_grammaticale)}` : ''}</span></div><a class="analysis-word-link dictionary-icon" data-lesson-dictionary href="#dictionnaire/${esc(entry.id)}" aria-label="Voir ${esc(entry.mot)} dans le dictionnaire" title="Voir dans le dictionnaire">${dictionaryIcon}</a></div>`).join('')}`;
+  }
+
+  // Encadré « La construction » : note du corpus, fiches où la phrase sert d’exemple, repères automatiques.
+  function construction(row, result) {
+    const line = row.line || row.id.split('-').at(-1), ref = `${row.lesson}-${line}`;
+    const all = (typeof data !== 'undefined' && data?.grammaire?.fiches) || [];
+    const sheets = all.flatMap(f => (f.exemples || []).filter(e => e.source === ref).map(e => ({ f, e })));
+    const reps = result.reperes || [];
+    if (!row.note && !sheets.length && !reps.length) return '';
+    const title = id => all.find(f => f.id === id)?.titre || id;
+    const link = id => id ? ` <a class="analysis-sheet" href="#grammaire/${esc(id)}" title="${esc(title(id))}">Fiche ${esc(id)} →</a>` : '';
+    return `<section class="analysis-construction" aria-label="La construction"><h3>La construction</h3>
+      ${row.note ? `<p class="note">${esc(row.note)}</p>` : ''}
+      ${sheets.map(({ f, e }) => `<p class="analysis-example">Exemple de la fiche <a href="#grammaire/${esc(f.id)}">${esc(f.id)} — ${esc(f.titre)}</a> : <span lang="it">« ${esc(e.cible?.it || '')} »</span>${e.commentaire ? ` — ${esc(e.commentaire)}` : ''}</p>`).join('')}
+      ${reps.length ? `<ul class="analysis-reperes">${reps.map(r => `<li>${esc(r.label)}${link(r.fiche)}</li>`).join('')}</ul><p class="muted">Repères trouvés automatiquement : ils signalent une construction, sans analyser toute la phrase.</p>` : ''}
+    </section>`;
+  }
+
   function analysis(row) {
-    // Pas d’analyse sur le titre ni sur les exercices (lignes T), à la demande de CilMac.
+    // Pas d’analyse sur la consigne T00 (« Esercizio 1 - Traducete »), répétée dans chaque leçon.
     const line = row.line || row.id.split('-').at(-1);
-    if (line === 'S00' || line.startsWith('T')) return '';
-    const words = wordsFor(row);
+    if (line === 'T00') return '';
+    const result = decompose(row.it);
+    if (!result) return '';
+    const { counts } = result;
+    const labels = { dictionary: 'Forme trouvée telle quelle dans le dictionnaire', rule: 'Forme rattachée par une liste fermée', form: 'Forme conjuguée, pluriel, féminin ou dérivé', number: 'Nombre', proper: 'Nom propre', unknown: 'À compléter' };
     return `<details class="sentence-analysis"><summary>Décortiquer cette phrase</summary>
       <div class="analysis-content">
-        ${row.note ? `<h3>À comprendre</h3><p class="note">${esc(row.note)}</p>` : ''}
-        <h3>Vocabulaire de la phrase</h3>
-        <p class="muted">Entrées rattachées à cette phrase dans le dictionnaire fourni. Ce relevé ne constitue pas une analyse complète de la construction.</p>
-        ${words.length ? `<div class="table-wrap"><table><thead><tr><th>Italien</th><th>Sens</th><th>Catégorie</th><th>Explorer</th></tr></thead><tbody>${words.map(v => `<tr><td>${italian(v.it)}</td><td>${esc(v.fr)}</td><td>${esc(v.cat || 'Non précisée')}</td><td><a data-lesson-dictionary href="#dictionnaire/${esc(v.id)}">Voir la fiche</a></td></tr>`).join('')}</tbody></table></div>` : '<p>Aucune entrée n’est rattachée explicitement à cette phrase.</p>'}
+        ${construction(row, result)}
+        <div class="analysis-heading"><span class="analysis-state">${result.partial ? 'Décorticage partiel' : 'Tous les mots retrouvés'}</span></div>
+        <table class="analysis-simple"><caption class="visually-hidden">Décorticage de la phrase</caption>
+        <thead><tr><th scope="col">Élément</th><th scope="col">Sens et rôle</th></tr></thead>
+        <tbody>${result.segments.map(s => `<tr><td class="analysis-element">${italian(s.text)}</td><td class="analysis-meaning">${sense(s)}</td></tr>`).join('')}</tbody></table>
+        <details class="analysis-method"><summary>Sources et méthode</summary>
+        <p>Le calcul se fait dans votre navigateur, sans appel à une IA. La traduction vient de la leçon. Chaque mot est cherché dans le dictionnaire de la méthode : tel quel ; par des listes fermées (articles, prépositions contractées, élisions, formes tronquées, déterminants accordés) ; ou parmi les formes engendrées à partir des fiches (conjugaisons, avec les verbes irréguliers ; pluriels et féminins ; pronoms attachés au verbe ; superlatifs en -issimo).</p>
+        <p>Quand une forme peut se lire de plusieurs façons, toutes les lectures sont listées : la traduction de la phrase indique la bonne. Le temps et la personne indiqués décrivent la forme, pas son emploi dans cette phrase.</p>
+        <ul>${Object.entries(counts).filter(([, n]) => n).map(([k, n]) => `<li>${labels[k]} : ${n} mot${n > 1 ? 's' : ''}.</li>`).join('')}</ul>
+        <p>Reconnaître les mots ne garantit pas que toute la construction soit comprise. Non relu par un linguiste.</p></details>
       </div></details>`;
   }
 
@@ -157,5 +204,5 @@ const LessonView = (() => {
     return `${dictionaryReturn?`<a class="back" data-return-lesson href="${esc(dictionaryReturn.hash)}">← Retour à la leçon</a> · `:''}<a class="back" href="#dictionnaire">Tout le dictionnaire</a>`;
   }
 
-  return {render, afterRender, dictionaryRows, returnLink, wordsFor, selection};
+  return {render, afterRender, dictionaryRows, returnLink, wordsFor, selection, analysisFor: analysis};
 })();

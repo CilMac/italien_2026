@@ -76,3 +76,32 @@
 @media(max-width:900px){.lesson-layout{grid-template-columns:minmax(0,1fr)}.lesson-aside{position:static;max-height:none}}
 @media(max-width:600px){.lessons-page .header,.lessons-page #nav,.lessons-page main,.lessons-page footer{padding-left:18px;padding-right:18px}.lessons-page main{padding-top:26px}.lesson-selector{width:100%}.lesson-selector select{width:0}.lesson-selector>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.lesson-toolbar>label{width:100%}.lesson-toolbar>label select{flex:1;width:0}.lesson-commands>summary{display:list-item;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:#eef3ea;margin-bottom:12px}.lesson-layout .card,.lesson-aside{padding:17px}.lesson-list .lesson-card{padding:7px 10px}.lesson-list .card-head{flex-direction:column;gap:4px}.lesson-compact .lesson-card{padding:10px 12px}.lesson-range label{flex-basis:100%}.audio-player{right:12px;bottom:12px}.audio-player span{font-size:12px}}
 .lesson-layout .fr-toggle{display:inline-grid;place-items:center;color:#52664d}.lesson-layout .fr-toggle[aria-pressed=true]{background:var(--blue);border-color:#cfdee7}
+/* Décorticage mot par mot (transposé de .analysis-simple du modèle japonais). */
+.analysis-heading{margin:16px 0 0}
+.analysis-state{display:inline-block;background:#f8ecd7;border-radius:7px;padding:3px 10px;font-size:13px}
+.analysis-simple{width:100%;border-collapse:collapse;table-layout:fixed;margin:16px 0}
+.analysis-content .analysis-simple th{width:32%;padding:9px 8px}
+.analysis-content .analysis-simple th+th{width:auto}
+.analysis-simple th,.analysis-simple td{text-align:left;vertical-align:top;padding:12px 8px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.lesson-layout .analysis-simple .italian-audio{font-size:calc(var(--italian-size,24px) * .85);line-height:1.45}
+.lesson-layout .analysis-simple .fr{font-size:17px;line-height:1.45;margin:0;color:#444a43}
+.analysis-simple .fr>span{display:block}
+.analysis-simple-role{margin-top:3px;font:14px/1.45 system-ui,-apple-system,sans-serif;color:var(--muted)}
+.analysis-simple-role [lang=it]{color:#185f31}
+.analysis-rule{margin:0 0 8px;font-size:14px;color:#5b4a6b}
+.analysis-sense{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.analysis-sense+.analysis-sense{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.analysis-unknown>span:first-child{color:#8a6a3a}
+.dictionary-icon{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-width:40px;min-height:40px;border:1px solid var(--line);border-radius:7px;background:var(--blue);color:#415f66}
+.analysis-content a.dictionary-icon{text-decoration:none}
+.analysis-method{font-size:14px;margin-top:4px}
+.analysis-method>summary{min-height:44px;display:list-item;padding-top:8px}
+.analysis-construction{margin:4px 0 8px;padding:14px 16px;background:#f6f1e8;border-left:3px solid #cbbb98;border-radius:0 10px 10px 0}
+.analysis-construction h3{margin:0 0 8px}
+.analysis-construction .note{margin:0 0 10px;background:#fffefb}
+.analysis-example{margin:0 0 10px;font-size:15px}
+.analysis-reperes{margin:0;padding-left:20px}
+.analysis-reperes li{margin:6px 0;font-size:15px;line-height:1.5}
+.analysis-construction .muted{margin:10px 0 0;font-size:13px}
+.analysis-content a.analysis-sheet{white-space:nowrap;font-size:14px}
+@media(max-width:520px){.analysis-construction{padding:12px}.analysis-content .analysis-simple th{width:38%}.analysis-simple th,.analysis-simple td{padding:10px 4px}.lesson-layout .analysis-simple .fr{font-size:16px}}
