@@ -215,3 +215,65 @@ mark.atelier-missing{background:#f5e8bb}
 
 /* Verdict proposé par le site (Dictée, phrases à trous), modifiable avec les boutons */
 .atelier-auto{margin:14px 0 8px;font-size:15px}.atelier-auto span{display:block;font-weight:400;color:var(--muted);font-size:14px}
+
+/* Lot 2 de la charte des Réglages (3 décembre 2026, demande de CilMac) : écrans d'exercice.
+   En-tête teinté pleine largeur (progression + contexte), carte blanche à bande de couleur à gauche
+   (couleur du sens de traduction, sinon de l'activité), réponse en bloc à ligne de titre teintée,
+   « Je savais / À revoir » en commande segmentée comme dans les Réglages. */
+.atelier-question,.atelier-summary{--act-line:color-mix(in srgb,var(--act-strong) 24%,#fff)}
+.atelier .panel.atelier-question{border-color:var(--act-line);overflow:hidden;padding-top:0}
+.atelier-question .atelier-progress{margin:0 -26px;padding:12px 26px 4px;background:var(--act);color:var(--act-strong);font-weight:600}
+.atelier-question .atelier-progress>span:first-child{font:600 17px Georgia,serif}
+.atelier-question .atelier-bar{background:#fff9;height:5px}
+.atelier-question .atelier-context{display:block;margin:0 -26px 20px;padding:2px 26px 11px;border-radius:0;background:var(--act);color:var(--act-strong);font-size:13px;opacity:1;border-bottom:1px solid var(--act-line)}
+.atelier-question .atelier-card,.atelier-question .atelier-card.dir-fr-it,.atelier-question .atelier-card.dir-it-fr{background:var(--surface);border:1px solid var(--act-line);box-shadow:inset 6px 0 0 var(--band,var(--act-strong));padding-left:30px;padding-right:24px}
+.atelier-question .atelier-card.dir-fr-it{--band:#d9a273}
+.atelier-question .atelier-card.dir-it-fr{--band:#6fae9c}
+.dir-fr-it .atelier-dir{background:#fbe9da}
+.dir-it-fr .atelier-dir{background:#dcefe9}
+.atelier-question .atelier-answer{padding:0 18px 16px;background:var(--surface);border:1px solid var(--act-line);border-left:1px solid var(--act-line);border-radius:14px;overflow:hidden}
+.atelier-question .atelier-answer>.eyebrow:first-child{margin:0 -18px 12px;padding:10px 18px;background:var(--act);color:var(--act-strong);border-bottom:1px solid var(--act-line)}
+.atelier-question .atelier-verdict{display:inline-flex;gap:0;padding:3px;border-radius:12px;background:#eceee6;border:1px solid var(--line)}
+.atelier .atelier-question .atelier-verdict button{min-width:110px;min-height:42px;padding:7px 16px;border:0;border-radius:9px;background:transparent;box-shadow:none;color:#4c5a4a;font-size:16px;font-weight:400}
+.atelier .atelier-question .atelier-verdict button:hover{color:#2f3c2e;background:#ffffff80}
+.atelier .atelier-question .atelier-verdict button[aria-pressed=true]{background:var(--surface);color:var(--act-strong);font-weight:600;box-shadow:0 1px 3px #343c3826}
+.atelier .atelier-question .atelier-verdict button[data-atelier=review][aria-pressed=true]{color:#8a4a35}
+.atelier-question .atelier-auto{padding:8px 12px;border-radius:10px;background:var(--act-soft)}
+.atelier-question .atelier-nav{border-top-color:var(--act-line)}
+@media(max-width:700px){
+  .atelier-question .atelier-progress{margin:0 -16px;padding:10px 16px 4px}
+  .atelier-question .atelier-context{margin:0 -16px 16px;padding:2px 16px 10px}
+  .atelier-question .atelier-card,.atelier-question .atelier-card.dir-fr-it,.atelier-question .atelier-card.dir-it-fr{padding-left:22px;padding-right:16px}
+  .atelier-question .atelier-verdict{display:flex}
+  .atelier .atelier-question .atelier-verdict button{flex:1;min-width:0}
+}
+
+/* Lot 3 de la charte des Réglages (3 décembre 2026) : bilan de séance et « À revoir ».
+   En-tête teinté comme les écrans d'exercice, compteurs en pavés colorés, liste « À revoir » en bloc à ligne
+   de titre lavande (même couleur que « À revoir » dans Réglages → Mes données), option « À revoir » du choix dans ce ton. */
+.atelier-summary{--rv-bg:#efe8f6;--rv-line:#d9cce8;--rv-ink:#5e4c7a}
+.atelier .panel.atelier-summary{border-color:var(--act-line);overflow:hidden;padding-top:0}
+.atelier-summary>h2{margin:0 -26px;padding:16px 26px 2px;background:var(--act);color:var(--act-strong)}
+.atelier-summary>.atelier-context{display:block;margin:0 -26px 18px;padding:2px 26px 12px;border-radius:0;background:var(--act);color:var(--act-strong);font-size:13px;border-bottom:1px solid var(--act-line)}
+.atelier-summary .atelier-tally{gap:10px}
+.atelier-summary .atelier-tally li{flex:1 1 140px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:#f3f4ef;color:#4c5a4a}
+.atelier-summary .atelier-tally li.is-known{background:#e4ede0;border-color:#cfdcc8;color:#3f5a3a}
+.atelier-summary .atelier-tally li.is-review{background:var(--rv-bg);border-color:var(--rv-line);color:var(--rv-ink)}
+.atelier-summary .atelier-tally strong{font:600 26px Georgia,serif}
+.atelier-review-block{margin:18px 0 4px;border:1px solid var(--rv-line,#d9cce8);border-radius:14px;overflow:hidden;background:var(--surface)}
+.atelier-review-block h3{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0;min-height:46px;padding:8px 16px;background:var(--rv-bg,#efe8f6);color:var(--rv-ink,#5e4c7a);font:600 17px Georgia,serif;border-bottom:1px solid var(--rv-line,#d9cce8)}
+.atelier-review-block .atelier-review-count{background:#fffc;color:var(--rv-ink,#5e4c7a);font:500 14px system-ui,-apple-system,sans-serif}
+.atelier-review-block .atelier-review-list{margin:0;padding:0 16px}
+.atelier-review-block .atelier-review-list li{padding:10px 0;border-bottom:0}
+.atelier-review-block .atelier-review-list li+li{border-top:1px solid #eceee6}
+.atelier-review-block .atelier-review-list p{margin:2px 0}
+.atelier-summary .atelier-actions{margin-top:20px;padding-top:16px;border-top:1px solid var(--act-line)}
+.atelier-review-option{background:#efe8f6;border-color:#d9cce8;color:#5e4c7a}
+.atelier-review-option .atelier-review-count{background:#fffc;color:#5e4c7a}
+.atelier-review-option .atelier-check input{accent-color:#5e4c7a}
+.atelier .atelier-review-option button.atelier-link-button{color:#5e4c7a}
+@media(max-width:700px){
+  .atelier-summary>h2{margin:0 -16px;padding:14px 16px 2px}
+  .atelier-summary>.atelier-context{margin:0 -16px 16px;padding:2px 16px 10px}
+  .atelier-review-block .atelier-review-list{padding:0 12px}
+}

@@ -422,9 +422,9 @@ const AtelierView=(()=>{
     return `<section class="panel atelier-summary atelier-${s.activity}" aria-labelledby="atelier-sum-title">
       <h2 id="atelier-sum-title" tabindex="-1">Séance terminée</h2>
       <p class="atelier-context">${esc(s.label)}</p>
-      <ul class="atelier-tally"><li><strong>${known.length}</strong> ${listen?'compris':gram&&s.grammar!=='trous'?'réussi':'je savais'}</li><li><strong>${review.length}</strong> à revoir</li>${skipped?`<li><strong>${skipped}</strong> sans réponse</li>`:''}</ul>
+      <ul class="atelier-tally"><li class="is-known"><strong>${known.length}</strong> ${listen?'compris':gram&&s.grammar!=='trous'?'réussi':'je savais'}</li><li class="is-review"><strong>${review.length}</strong> à revoir</li>${skipped?`<li class="is-skip"><strong>${skipped}</strong> sans réponse</li>`:''}</ul>
       <p class="muted">${gram?(s.grammar==='trous'?'Ce bilan reprend ton estimation.':'Ce bilan reprend les corrections du site.'):mots?'Ce bilan reprend ton estimation.':listen?'Ce bilan reprend ton estimation : le site ne juge pas tes réponses.':'Ce bilan reprend ton estimation : le site ne juge pas les traductions.'}</p>
-      ${review.length?`<h3>À revoir</h3><ul class="atelier-review-list">${review.map(x=>`<li><p>${italian(x.it,spoken(x.it))}</p><p class="fr" lang="fr">${esc(x.fr)}</p><a class="result-link" href="${esc(x.href)}">${esc(x.ref)}</a></li>`).join('')}</ul>`:''}
+      ${review.length?`<div class="atelier-review-block"><h3>À revoir <span class="atelier-review-count">${review.length}</span></h3><ul class="atelier-review-list">${review.map(x=>`<li><p>${italian(x.it,spoken(x.it))}</p><p class="fr" lang="fr">${esc(x.fr)}</p><a class="result-link" href="${esc(x.href)}">${esc(x.ref)}</a></li>`).join('')}</ul></div>`:''}
       <div class="atelier-actions">
         ${review.length?`<button type="button" class="atelier-primary" data-atelier="again-review">Reprendre les ${mots?'cartes':listen?'répliques':gram&&s.grammar==='qcm'?'questions':'phrases'} à revoir</button>`:''}
         <button type="button" ${review.length?'':'class="atelier-primary"'} data-atelier="start">Nouvelle séance</button>
