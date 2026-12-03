@@ -287,3 +287,8 @@ dialog#settings{width:min(520px,94vw);max-height:92dvh;padding:20px 24px 24px;ba
 #sections-panel #nav .navlinks a .count{display:inline-block;grid-column:2;grid-row:1;margin:0;font-size:13px;background:#fffc}
 #sections-panel #nav .nav-desc{display:block;grid-column:1/-1;font-size:13px;font-weight:400;color:var(--muted);line-height:1.35}
 #sections-panel #nav .navlinks a[aria-current]{background:var(--g-bg);border-color:var(--g-line);box-shadow:inset 5px 0 0 var(--g-ink);padding-left:18px;font-weight:650;color:var(--g-ink)}
+
+/* Barre du haut qui s'efface en descendant sur petit écran (classe posée par carnet-shell.js). */
+.navigation-dock{transition:transform .25s ease}
+.navigation-dock.is-tucked{transform:translateY(-100%)}
+@media(prefers-reduced-motion:reduce){.navigation-dock{transition:none}}

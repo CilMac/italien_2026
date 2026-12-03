@@ -8,7 +8,9 @@ const LessonAudio = (() => {
     const pause = document.querySelector('#pause-audio');
     if (pause) {
       const label = paused ? 'Reprendre l’écoute' : 'Mettre l’écoute en pause';
-      pause.hidden = typeof route === 'function' && route().tab !== 'lecons';
+      // Visible seulement pendant l'écoute d'une leçon, pause comprise (3 décembre 2026, accord de CilMac) :
+      // auparavant (modèle japonais) il restait affiché, grisé, sur toute la page des leçons.
+      pause.hidden = !active || (typeof route === 'function' && route().tab !== 'lecons');
       pause.disabled = !active;
       pause.setAttribute('aria-pressed', String(paused));
       pause.setAttribute('aria-label', label);

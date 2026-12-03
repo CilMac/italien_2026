@@ -181,7 +181,17 @@ const CarnetShell=(()=>{
  // Onglets au clavier : flèches gauche et droite, Début et Fin.
  dialog.addEventListener('keydown',e=>{if(!e.target.matches('[role=tab]')||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;const tabs=[...dialog.querySelectorAll('[role=tab]')],i=tabs.indexOf(e.target),n=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;e.preventDefault();tabs[n].click();});
  document.addEventListener('click',e=>{if(e.target.closest('[data-fav]'))queueMicrotask(()=>{if(!saved.hidden)document.querySelector('#saved-list').innerHTML=savedHTML();if(dialog.open)run();});});
- window.addEventListener('scroll',()=>{dock.classList.toggle('is-scrolled',scrollY>100);update();},{passive:true});window.addEventListener('hashchange',update);
+ // Petit écran (3 décembre 2026, accord de CilMac) : la barre du haut, héritée du modèle japonais, s'efface quand on descend
+ // et revient dès qu'on remonte un peu, ou quand le clavier y amène le focus. Grand écran : inchangé.
+ let lastY=scrollY;
+ function tuck(){
+  const y=scrollY,d=y-lastY;
+  if(!narrow.matches||y<dock.offsetHeight+40||dock.contains(document.activeElement)){dock.classList.remove('is-tucked');lastY=y;return;}
+  if(d>8){dock.classList.add('is-tucked');lastY=y;}else if(d<-24){dock.classList.remove('is-tucked');lastY=y;}
+ }
+ dock.addEventListener('focusin',()=>dock.classList.remove('is-tucked'));
+ narrow.addEventListener('change',()=>dock.classList.remove('is-tucked'));
+ window.addEventListener('scroll',()=>{dock.classList.toggle('is-scrolled',scrollY>100);tuck();update();},{passive:true});window.addEventListener('hashchange',update);
  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSaved();});
  if(typeof ResizeObserver!=='undefined')new ResizeObserver(()=>document.documentElement.style.setProperty('--navigation-height',Math.ceil(dock.getBoundingClientRect().height)+'px')).observe(dock);
  // Dès que les données sont là, l'index de recherche (toutes les formes comprises) se prépare quand le navigateur est libre.
