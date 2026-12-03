@@ -275,7 +275,9 @@ dialog#settings{width:min(520px,94vw);max-height:92dvh;padding:20px 24px 24px;ba
 .navigation-dock #sections-toggle[hidden]{display:none}
 #sections-toggle .st-icon{font-size:18px;font-weight:400;line-height:1}
 #sections-toggle .st-count{font-size:13px;font-weight:500;background:#fff9;border-radius:20px;padding:1px 9px}
-#sections-toggle .st-caret{margin-left:auto;font-size:14px}
+/* Chevron dessiné (comme ceux des accordeons des Réglages) : le caractère ▾ était trop petit. */
+#sections-toggle .st-caret{flex:none;margin:0 6px 4px auto;width:11px;height:11px;font-size:0;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(45deg);transition:transform .15s}
+#sections-toggle[aria-expanded=true] .st-caret{transform:rotate(-135deg);margin-bottom:-4px}
 #sections-panel{padding:18px 18px 20px}
 #sections-panel .panel-heading h2{font:400 24px/1.25 Georgia,serif}
 #sections-panel #sections-close{display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:12px;font-size:18px}
