@@ -2,8 +2,7 @@
 const CarnetShell=(()=>{
  const dock=document.createElement('div');dock.className='navigation-dock';
  const header=document.querySelector('.header'),nav=document.querySelector('#nav');header.before(dock);dock.append(header,document.querySelector('#context-return'),nav);
- const commandButton=document.createElement('button');commandButton.id='commands-toggle';commandButton.innerHTML='<svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 6h12M9 12h12M9 18h12M3 6h1M3 12h1M3 18h1"/></svg>';commandButton.setAttribute('aria-label','Commandes');commandButton.title='Commandes';commandButton.setAttribute('aria-expanded','false');commandButton.setAttribute('aria-controls','commands-panel');header.querySelector('.tools').insertBefore(commandButton,header.querySelector('[data-action="info"]'));
- const commands=document.createElement('dialog');commands.id='commands-panel';commands.innerHTML='<h2>Commandes de la page</h2><div id="page-commands"></div><button data-close-commands>Fermer les commandes</button>';dock.after(commands);
+ // Bouton Commandes (hérité du modèle japonais) retiré le 3 décembre 2026 à la demande de CilMac : remplacé par le bouton flottant « ↑ » qui ramène en haut de page, où sont tous les contrôles.
  const sections=document.createElement('button');sections.id='sections-toggle';sections.textContent='Rubriques ▾';sections.setAttribute('aria-expanded','false');sections.setAttribute('aria-controls','sections-panel');dock.append(sections);
  const sectionsPanel=document.createElement('dialog');sectionsPanel.id='sections-panel';sectionsPanel.setAttribute('aria-label','Les rubriques');sectionsPanel.innerHTML='<div class="panel-heading"><h2>Les rubriques</h2><button id="sections-close">Fermer ×</button></div>';document.body.append(sectionsPanel);
  const narrow=matchMedia('(max-width:1100px)');
@@ -134,20 +133,12 @@ const CarnetShell=(()=>{
  }
  function openSaved(){if(!ready)return;dialog.close();document.querySelector('#saved-list').innerHTML=savedHTML();saved.hidden=false;document.querySelector('[data-action="saved"]').setAttribute('aria-expanded','true');}
  function closeSaved(){saved.hidden=true;document.querySelector('[data-action="saved"]').setAttribute('aria-expanded','false');}
- let moved=[];
- const controlSelector='.lesson-commands,.dictionary-filters,.expressions-tools,.guide-view-buttons,#guide-active-tools,.guide-display';
- function restoreControls(){for(const [node,placeholder] of moved){if(placeholder.isConnected)placeholder.replaceWith(node);else node.remove();}moved=[];commandButton.setAttribute('aria-expanded','false');}
- function closeCommands(){if(commands.open)commands.close();restoreControls();}
- function openCommands(){
-  document.querySelector('#page-commands').replaceChildren();
-  commands.querySelector('h2').textContent='Commandes · '+names[route().tab];
-  for(const node of document.querySelectorAll('#main '+controlSelector.split(',').join(',#main '))){
-   const placeholder=document.createElement('div');placeholder.style.height=node.getBoundingClientRect().height+'px';placeholder.setAttribute('aria-hidden','true');node.before(placeholder);moved.push([node,placeholder]);document.querySelector('#page-commands').append(node);
-  }
-  commandButton.setAttribute('aria-expanded','true');commands.showModal();
- }
- commands.addEventListener('close',restoreControls);
- function update(){if(commands.open&&moved.some(([,p])=>!p.isConnected))closeCommands();commandButton.hidden=!commands.open&&!document.querySelector('#main '+controlSelector.split(',').join(',#main '));}
+ // Bouton flottant « ↑ » : apparaît après un bon défilement et ramène en haut de page (contrôles de la rubrique).
+ const toTop=document.createElement('button');toTop.type='button';toTop.id='to-top';toTop.className='floating-top';toTop.hidden=true;toTop.setAttribute('aria-label','Revenir en haut de la page');toTop.title='Haut de page';
+ toTop.innerHTML='<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
+ (document.querySelector('#pause-audio')||document.body.lastChild).after(toTop);
+ function update(){toTop.hidden=scrollY<Math.max(600,innerHeight*0.9);}
+ toTop.addEventListener('click',()=>{const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});document.querySelector('#main')?.focus({preventScroll:true});});
  const oldSaved=document.querySelector('.tools a[href="#favoris"]');oldSaved.outerHTML='<button data-action="saved" aria-label="Mes favoris" title="Mes favoris" aria-expanded="false" aria-controls="saved">☆</button>';
  const eye=document.createElement('button');eye.dataset.action='quick-display';eye.innerHTML='<svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>';eye.setAttribute('aria-label','Affichage');eye.setAttribute('aria-expanded','false');eye.setAttribute('aria-controls','display-panel');const eyeMenu=document.createElement('span');eyeMenu.className='eye-menu';eyeMenu.append(eye);document.querySelector('.tools').insertBefore(eyeMenu,document.querySelector('[data-action="saved"]'));
  const reading=document.createElement('div');reading.id='display-panel';reading.hidden=true;reading.setAttribute('role','group');reading.setAttribute('aria-label','Aides de lecture');reading.innerHTML='<span>Afficher</span><label><input id="shell-italian" type="checkbox"> Italien</label><label><input id="shell-french" type="checkbox"> Français</label>';eyeMenu.append(reading);
@@ -162,9 +153,6 @@ const CarnetShell=(()=>{
   if(action==='saved'){e.preventDefault();saved.hidden?openSaved():closeSaved();}
   if(action==='quick-display'){reading.hidden=!reading.hidden;syncReading();eye.setAttribute('aria-expanded',String(!reading.hidden));}else if(!reading.contains(e.target)){reading.hidden=true;eye.setAttribute('aria-expanded','false');}
   if(e.target.closest('#saved-close'))closeSaved();if(e.target.closest('#corpus-close'))dialog.close();
-  if(e.target.closest('#commands-toggle')){commands.open?closeCommands():openCommands();}
-  if(e.target.closest('[data-close-commands]'))closeCommands();
-  const command=e.target.closest('[data-shell-command]')?.dataset.shellCommand;if(command){closeCommands();if(command==='top')window.scrollTo(0,0);if(command==='play')document.querySelector('#play-lesson')?.click();const target=command==='lesson'?'#lesson-select':command==='dictionary'?'#vocab-search':'#guide-search,#expression-search';if(command!=='top'&&command!=='play'){document.querySelector(target)?.scrollIntoView({block:'center'});document.querySelector(target)?.focus();}}
   const tabButton=e.target.closest('[data-search-tab]');if(tabButton){remember();tab=tabButton.dataset.searchTab;browseSpec=null;shown=PAGE;nearOpen=false;run();dialog.scrollTop=0;q('tab-'+tab)?.focus();}
   const tryIt=e.target.closest('[data-search-try]');if(tryIt){q('query').value=tryIt.dataset.searchTry;browseSpec=null;shown=PAGE;run();dialog.scrollTop=0;}
   if(e.target.closest('[data-search-forget]')){try{localStorage.removeItem(RECENT);}catch{}run();}
@@ -182,13 +170,13 @@ const CarnetShell=(()=>{
  // Onglets au clavier : flèches gauche et droite, Début et Fin.
  dialog.addEventListener('keydown',e=>{if(!e.target.matches('[role=tab]')||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;const tabs=[...dialog.querySelectorAll('[role=tab]')],i=tabs.indexOf(e.target),n=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;e.preventDefault();tabs[n].click();});
  document.addEventListener('click',e=>{if(e.target.closest('[data-fav]'))queueMicrotask(()=>{if(!saved.hidden)document.querySelector('#saved-list').innerHTML=savedHTML();if(dialog.open)run();});});
- window.addEventListener('scroll',()=>dock.classList.toggle('is-scrolled',scrollY>100),{passive:true});window.addEventListener('hashchange',()=>{closeCommands();update();});
- document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeSaved();closeCommands();}});
+ window.addEventListener('scroll',()=>{dock.classList.toggle('is-scrolled',scrollY>100);update();},{passive:true});window.addEventListener('hashchange',update);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSaved();});
  if(typeof ResizeObserver!=='undefined')new ResizeObserver(()=>document.documentElement.style.setProperty('--navigation-height',Math.ceil(dock.getBoundingClientRect().height)+'px')).observe(dock);
  // Dès que les données sont là, l'index de recherche (toutes les formes comprises) se prépare quand le navigateur est libre.
  let warmed=false;const warm=()=>{if(warmed||!ready)return;warmed=true;const go=()=>{try{CarnetSearch.warm();}catch{}};typeof requestIdleCallback==='function'?requestIdleCallback(go,{timeout:5000}):setTimeout(go,1500);};
  const observer=new MutationObserver(()=>{update();warm();});observer.observe(document.querySelector('#main'),{childList:true});update();
- return {openSearch,openSaved,closeCommands,favoriteDocs,capture:()=>({searchOpen:dialog.open,savedOpen:!saved.hidden,searchState:state(),searchScroll:dialog.scrollTop,savedScroll:saved.scrollTop}),restore:s=>{if(s?.searchOpen){const st=s.searchState;if(st){q('query').value=st.query||'';tab=st.tab||'tout';browseSpec=st.browse||null;refine={...st.refine};from=st.from||'1';to=st.to||'100';chapter=st.chapter||'';onlyFav=!!st.favorites;shown=st.shown||PAGE;nearOpen=!!st.nearOpen;}openSearch();dialog.scrollTop=s.searchScroll;}if(s?.savedOpen){openSaved();saved.scrollTop=s.savedScroll;}}};
+ return {openSearch,openSaved,favoriteDocs,capture:()=>({searchOpen:dialog.open,savedOpen:!saved.hidden,searchState:state(),searchScroll:dialog.scrollTop,savedScroll:saved.scrollTop}),restore:s=>{if(s?.searchOpen){const st=s.searchState;if(st){q('query').value=st.query||'';tab=st.tab||'tout';browseSpec=st.browse||null;refine={...st.refine};from=st.from||'1';to=st.to||'100';chapter=st.chapter||'';onlyFav=!!st.favorites;shown=st.shown||PAGE;nearOpen=!!st.nearOpen;}openSearch();dialog.scrollTop=s.searchScroll;}if(s?.savedOpen){openSaved();saved.scrollTop=s.savedScroll;}}};
 })();
 window.CarnetShell=CarnetShell;
 // Clin d’œil : un clic sur l’icône (et non sur le nom) ouvre l’animation de Plume et Pierrette (3 décembre 2026,

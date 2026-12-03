@@ -14,8 +14,8 @@ const ContextNavigation=(()=>{
     const link=e.target.closest('a[href^="#"]');if(!link||e.button!==0||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey||e.defaultPrevented)return;
     const destination=link.getAttribute('href');if(!/^#(lecons|dictionnaire|guide|expressions|favoris|recherche|grammaire|atelier)(\/|$)/.test(destination)||destination===hash())return;
     const ancestor=trail.findLastIndex(item=>item.hash===destination);
-    if(link.hasAttribute('data-context-back')||ancestor>=0&&link.closest('#main,#corpus-search,#saved,#commands-panel'))pending={destination,restore:ancestor};
-    else if(link.closest('#main,#corpus-search,#saved,#commands-panel'))pending={destination,source:capture(link)};
+    if(link.hasAttribute('data-context-back')||ancestor>=0&&link.closest('#main,#corpus-search,#saved'))pending={destination,restore:ancestor};
+    else if(link.closest('#main,#corpus-search,#saved'))pending={destination,source:capture(link)};
     else{trail.length=0;pending=null;update();}
   },true);
   function handle(){
