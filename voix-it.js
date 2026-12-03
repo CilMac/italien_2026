@@ -14,9 +14,9 @@ const VoixIt=(()=>{
  const MESSAGES={
   'not-allowed':'Micro refusé : autorisez le micro pour ce site dans les réglages du navigateur, puis réessayez.',
   'service-not-allowed':'Reconnaissance vocale indisponible. Dans Safari, activez Siri ou la Dictée dans Réglages Système.',
-  'no-speech':'Je n’ai rien entendu. Réessayez en parlant près du micro.',
+  'no-speech':'Je n’ai rien entendu. Réessaie en parlant près du micro.',
   'audio-capture':'Aucun micro n’a été trouvé.',
-  'network':'La reconnaissance vocale n’a pas pu joindre son service : vérifiez la connexion.',
+  'network':'La reconnaissance vocale n’a pas pu joindre son service : vérifie la connexion.',
   'language-not-supported':'Cette langue n’est pas disponible pour la reconnaissance dans ce navigateur. Dans Firefox, son modèle de langue doit peut-être d’abord être téléchargé.',
   'aborted':''
  };

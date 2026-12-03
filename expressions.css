@@ -42,3 +42,6 @@
 .expression-compact .expression-caution,.expression-compact .expression-match{order:8;flex-basis:100%;margin:2px 0;padding:4px 10px;font-size:13px}
 .expression-compact .expression-card-actions button{min-height:32px;min-width:32px;padding:2px 8px}
 @media(max-width:600px){.expression-view-bar{flex-wrap:wrap}}
+
+/* Téléphone (3 décembre 2026) : les trois collections tiennent sur une ligne (« De la méthode » ne se coupe plus). */
+@media(max-width:600px){.expression-collections{gap:6px}.expression-collections .expression-collection-button{flex:1 1 auto;padding:9px 8px;font-size:15px;white-space:nowrap;text-align:center}}

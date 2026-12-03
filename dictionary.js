@@ -1,5 +1,7 @@
 /* Dictionary reader transposed from Nihongo, with Italian corpus fields. */
 const DictionaryView = (() => {
+  // Filtres repliables sur téléphone (app.js) ; sans app.js (tests), les filtres restent tels quels.
+  const fold=(k,h)=>typeof filterFold==='function'?filterFold(k,h):h;
   const state={query:'',category:'',favorites:false,page:1};
   const pageSize=24;
   let returnState=null;
@@ -30,7 +32,7 @@ const DictionaryView = (() => {
   function body() {
     const list=rows(),pages=Math.max(1,Math.ceil(list.length/pageSize));
     state.page=Math.max(1,Math.min(state.page,pages));
-    return {count:`${list.length.toLocaleString('fr-FR')} mot${list.length>1?'s':''}${route().id?.startsWith('vocab-')?' · accès à une fiche':''}`,cards:list.length?list.slice((state.page-1)*pageSize,state.page*pageSize).map(entry).join(''):empty('Aucun mot trouvé. Essayez un autre terme ou retirez un filtre.'),pager:pages>1?`<div class="pagination"><button data-dict-page="${state.page-1}" ${state.page===1?'disabled':''}>← Précédent</button><span>${state.page} / ${pages}</span><button data-dict-page="${state.page+1}" ${state.page===pages?'disabled':''}>Suivant →</button></div>`:''};
+    return {count:`${list.length.toLocaleString('fr-FR')} mot${list.length>1?'s':''}${route().id?.startsWith('vocab-')?' · accès à une fiche':''}`,cards:list.length?list.slice((state.page-1)*pageSize,state.page*pageSize).map(entry).join(''):empty('Aucun mot trouvé. Essaie un autre terme ou retire un filtre.'),pager:pages>1?`<div class="pagination"><button data-dict-page="${state.page-1}" ${state.page===1?'disabled':''}>← Précédent</button><span>${state.page} / ${pages}</span><button data-dict-page="${state.page+1}" ${state.page===pages?'disabled':''}>Suivant →</button></div>`:''};
   }
 
   function refresh() {
@@ -50,10 +52,10 @@ const DictionaryView = (() => {
     return LessonView.returnLink()+intro('Le dictionnaire','Le sens des mots, leurs formes et leurs exemples en contexte.','COMPRENDRE · RETROUVER',false,'dictionnaire')+`
       <div class="toolbar dictionary-filters">
         <input id="vocab-search" type="search" value="${esc(state.query)}" placeholder="Un mot en italien ou français…" aria-label="Rechercher dans le dictionnaire">
-        <select id="vocab-lesson" aria-label="Filtrer par leçon"><option value="">Toutes les leçons</option><option value="plage" ${range?'selected':''}>Plage de leçons…</option>${options(id)}</select>
+        ${fold('dictionnaire',`        <select id="vocab-lesson" aria-label="Filtrer par leçon"><option value="">Toutes les leçons</option><option value="plage" ${range?'selected':''}>Plage de leçons…</option>${options(id)}</select>
         ${range?`<div class="dictionary-range"><label>De <select id="vocab-from" aria-label="Première leçon du dictionnaire">${options(from)}</select></label><label>à <select id="vocab-to" aria-label="Dernière leçon du dictionnaire">${options(to)}</select></label></div>`:''}
         <select id="vocab-category" aria-label="Catégorie grammaticale"><option value="">Toutes les catégories</option>${categories.map(c=>`<option value="${esc(c)}" ${state.category===c?'selected':''}>${esc(c)}</option>`).join('')}</select>
-        <label class="dictionary-favorite-filter"><input type="checkbox" id="dict-favorites" ${state.favorites?'checked':''}> Mes favoris</label>
+        <label class="dictionary-favorite-filter"><input type="checkbox" id="dict-favorites" ${state.favorites?'checked':''}> Mes favoris</label>`)}
       </div>
       <div class="dictionary-view-bar"><p id="result-count" role="status">${content.count}</p><button id="dictionary-compact" role="switch" aria-checked="${!!settings.dictionaryCompact}" aria-controls="vocab-results">Mode compressé <span>${settings.dictionaryCompact?'ON':'OFF'}</span></button></div>
       <div id="vocab-results" class="dictionary-grid ${settings.dictionaryCompact?'dictionary-compact':''}">${content.cards}</div><div id="dictionary-pagination">${content.pager}</div>`;

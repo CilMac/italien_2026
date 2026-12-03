@@ -65,7 +65,7 @@ const LessonAudio = (() => {
     if (index >= queue.length) { stop(); return; }
     const voices = italianVoices();
     const voice = voices.find(v => v.voiceURI === settings.voice) || preferredVoice(voices);
-    if (!voice) { stop(); notify('Aucune voix italienne disponible. Choisissez une voix dans les réglages.'); return; }
+    if (!voice) { stop(); notify('Aucune voix italienne disponible. Choisis une voix dans les réglages.'); return; }
     const utterance = new SpeechSynthesisUtterance(queue[index].text);
     currentUtterance = utterance;
     utterance.voice = voice;
@@ -80,7 +80,7 @@ const LessonAudio = (() => {
     utterance.onerror = event => {
       if (token !== generation) return;
       stop();
-      if (!['interrupted', 'canceled'].includes(event.error)) notify('Lecture interrompue. Essayez une autre voix italienne.');
+      if (!['interrupted', 'canceled'].includes(event.error)) notify('Lecture interrompue. Essaie une autre voix italienne.');
     };
     refresh();
     window.speechSynthesis.speak(utterance);

@@ -105,3 +105,15 @@
 .analysis-construction .muted{margin:10px 0 0;font-size:13px}
 .analysis-content a.analysis-sheet{white-space:nowrap;font-size:14px}
 @media(max-width:520px){.analysis-construction{padding:12px}.analysis-content .analysis-simple th{width:38%}.analysis-simple th,.analysis-simple td{padding:10px 4px}.lesson-layout .analysis-simple .fr{font-size:16px}}
+
+/* Choix de la leçon sur téléphone (3 décembre 2026, demande de CilMac) : le titre n'est plus coupé.
+   Le libellé visible passe à la ligne ; la liste native, transparente, est posée dessus et reçoit le toucher. */
+.lesson-pick{display:flex;flex:1;min-width:0}
+.lesson-pick-label{display:none}
+@media(max-width:600px){
+  .lesson-pick{position:relative}
+  .lesson-pick-label{display:block;width:100%;min-height:44px;padding:9px 34px 9px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:16px;line-height:1.3}
+  .lesson-pick-label::after{content:'';position:absolute;right:14px;top:50%;width:8px;height:8px;margin-top:-6px;border-right:2px solid #52664d;border-bottom:2px solid #52664d;transform:rotate(45deg)}
+  .lesson-selector .lesson-pick select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+  .lesson-pick:has(select:focus-visible) .lesson-pick-label{outline:3px solid #698794;outline-offset:2px}
+}

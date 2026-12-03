@@ -294,3 +294,22 @@ dialog#settings{width:min(520px,94vw);max-height:92dvh;padding:20px 24px 24px;ba
 .navigation-dock{transition:transform .25s ease}
 .navigation-dock.is-tucked{transform:translateY(-100%)}
 @media(prefers-reduced-motion:reduce){.navigation-dock{transition:none}}
+
+/* Panneau des favoris (modèle japonais), retouché le 3 décembre 2026 avec l'accord de CilMac :
+   hauteur selon le contenu (plus de grand cadre vide), ✕ de 44 px comme les autres fenêtres. */
+#saved{bottom:auto;max-height:calc(100dvh - 32px)}
+#saved #saved-close{display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:12px;font-size:18px}
+#saved .saved-empty{margin:14px 0 2px;color:var(--muted)}
+
+/* Filtres repliables du Dictionnaire et des Expressions, sous 700 px (filterFold dans app.js). */
+.filters-fold{flex:1 1 100%;margin:0;border:1px solid var(--line);border-radius:12px;background:var(--surface);min-width:0}
+.filters-fold>summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;list-style:none;cursor:pointer;color:#3f5a3a;font-weight:600}
+.filters-fold>summary::-webkit-details-marker{display:none}
+.filters-fold>summary::after{content:'';margin-left:auto;width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .15s}
+.filters-fold[open]>summary::after{transform:rotate(-135deg) translateY(-2px)}
+.filters-fold[open]>summary{border-bottom:1px solid var(--line)}
+.filters-count{min-width:24px;padding:0 8px;border-radius:999px;background:#e2ebdf;text-align:center;font-size:13px}
+.filters-count[hidden]{display:none}
+.filters-body{display:grid;gap:10px;padding:12px}
+.filters-body select{width:100%;max-width:100%}
+.filters-body>label,.filters-body>button{justify-self:start}
