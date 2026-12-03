@@ -20,6 +20,9 @@ const CarnetShell=(()=>{
  dialog.innerHTML=`<div class="corpus-top"><div class="panel-heading"><h2 id="corpus-title">Rechercher dans tout le carnet</h2><button id="corpus-close">Fermer ×</button></div><label for="corpus-query" class="corpus-label">Un mot ou une expression, en italien ou en français</label><input id="corpus-query" type="search" autocomplete="off" spellcheck="false" placeholder="casa, maison, andare, « a casa »…"><div id="corpus-tabs" role="tablist" aria-label="Rubriques"></div></div><div class="corpus-body"><div id="corpus-filters"></div><p id="corpus-status" role="status"></p><div id="corpus-results" role="tabpanel" aria-labelledby="corpus-title"></div></div>`;
  document.body.append(dialog);
  const PAGE=40,NEAR=60;
+ // Toutes les formes (vado → andare) : activé d'office, le choix est retenu sur cet appareil.
+ const FORMS='italiano-search-forms';
+ let allForms=(()=>{try{return localStorage.getItem(FORMS)!=='0';}catch{return true;}})();
  let tab='tout',browseSpec=null,refine={},from='1',to='100',chapter='',onlyFav=false,shown=PAGE,nearOpen=false,result=null,timer=0,initialized=false;
  const q=id=>dialog.querySelector('#corpus-'+id);
  function state(){return {query:q('query').value,tab,browse:browseSpec,refine:{...refine},from,to,chapter,favorites:onlyFav,shown,nearOpen};}
@@ -44,7 +47,7 @@ const CarnetShell=(()=>{
  function remember(){const v=q('query').value.trim();if(!v||!result?.query.tokens.length)return;try{localStorage.setItem(RECENT,JSON.stringify([v,...recent().filter(x=>x!==v)].slice(0,8)));}catch{}}
  const chipList=items=>`<div class="sr-chips">${items.join('')}</div>`;
  const tryChip=x=>`<button type="button" class="sr-chip" data-search-try="${esc(x)}">${esc(x)}</button>`;
- const HELP=`<details class="corpus-help"><summary>Comment fonctionne la recherche</summary><ul><li>Les mots sont cherchés <strong>entiers</strong> : « casa » ne ramène pas « occasione ».</li><li>Les accents et les apostrophes sont facultatifs : « perche » trouve « perché ».</li><li>Plusieurs mots doivent figurer dans la même phrase ; entre guillemets, l’expression exacte, dans cet ordre : "a casa".</li><li>Les mots qui <strong>commencent</strong> par votre recherche (« mang » → mangiare) sont rangés à part, sous « Mots proches » ; leur compteur est précédé de « ~ ».</li></ul></details>`;
+ const HELP=`<details class="corpus-help"><summary>Comment fonctionne la recherche</summary><ul><li>Les mots sont cherchés <strong>entiers</strong> : « casa » ne ramène pas « occasione ».</li><li>Les accents et les apostrophes sont facultatifs : « perche » trouve « perché ».</li><li>Plusieurs mots doivent figurer dans la même phrase ; entre guillemets, l’expression exacte, dans cet ordre : "a casa".</li><li><strong>Toutes les formes</strong> (case cochée d’office) : « vado » trouve aussi « andare », « andiamo », « andato »… et « case » trouve « casa ». Les formes viennent des entrées du Dictionnaire (conjugaisons, pluriels, féminins) ; la forme tapée passe en premier. Décochez la case pour ne chercher que le mot exact ; les guillemets aussi l’imposent.</li><li>Les mots qui <strong>commencent</strong> par votre recherche (« mang » → mangiare) sont rangés à part, sous « Mots proches » ; leur compteur est précédé de « ~ ».</li></ul></details>`;
  function browseLabel(s){if(s.source==='dictionnaire')return s.letter?`Lettre ${s.letter.toUpperCase()}`:CarnetSearch.familyLabel(s.family);return CarnetSearch.collections[s.collection]+(s.category?` · ${s.category}`:'');}
  function home(C){
   if(tab==='tout'){
@@ -84,12 +87,13 @@ const CarnetShell=(()=>{
   if(has&&tab!=='lecons'&&ranged())chips.push(`<button data-search-clear="range">Leçons ${Math.min(from,to)} à ${Math.max(from,to)} ×</button>`);
   if(has&&tab!=='guide'&&chapter)chips.push(`<button data-search-clear="chapter">Guide : ${esc(data.guide.chapitres[+chapter]?.titre||'')} ×</button>`);
   const fav=`<label class="corpus-check"><input id="corpus-fav" type="checkbox"${onlyFav?' checked':''}> Seulement mes favoris</label>`;
+  const forms=has?`<label class="corpus-check" title="Une forme ramène aussi les autres formes du même mot : vado, vai, andiamo, andato… → andare"><input id="corpus-forms" type="checkbox"${allForms?' checked':''}> Toutes les formes <small class="muted">(vado → andare)</small></label>`:'';
   const own=!has?'':tab==='lecons'?`<label class="corpus-range">Leçons de <select id="corpus-from" aria-label="Première leçon">${lessonOptions(from)}</select> à <select id="corpus-to" aria-label="Dernière leçon">${lessonOptions(to)}</select></label>`:tab==='guide'?`<label class="corpus-chapter">Chapitre <select id="corpus-chapter"><option value="">Tous les chapitres</option>${data.guide.chapitres.flatMap((c,i)=>c.masque?[]:[`<option value="${i}"${String(i)===chapter?' selected':''}>${esc(c.titre)}</option>`]).join('')}</select></label>`:'';
-  return own+fav+chips.join('');
+  return own+forms+fav+chips.join('');
  }
  function run(){
   initialize();if(!ready)return;
-  result=CarnetSearch.select({query:q('query').value,from,to,chapter,favorites:onlyFav});
+  result=CarnetSearch.select({query:q('query').value,from,to,chapter,favorites:onlyFav,forms:allForms});
   const Q=result.query,G=result.groups,has=Q.tokens.length>0,word=esc(Q.raw),C=CarnetSearch.catalog();
   if(browseSpec&&browseSpec.source!==tab)browseSpec=null;
   // Compteur d'un onglet : sans recherche, ce que contient la rubrique ; avec, les résultats exacts ou, à défaut, les mots proches (« ~ »).
@@ -113,6 +117,8 @@ const CarnetShell=(()=>{
    if(near.length)html+=`<details class="sr-near-list" data-search-near${nearOpen||!main.length?' open':''}><summary>Mots proches : commencent par « ${word} » · ${near.length}</summary>${near.slice(0,NEAR).map(m=>row(m,true)).join('')}${near.length>NEAR?`<p class="muted">Les ${NEAR} premiers seulement : précisez la recherche.</p>`:''}</details>`;
    if(!main.length&&!near.length)html+=`<p class="corpus-none">Rien dans cette rubrique. Essayez l’onglet « Tout », ou retirez un filtre.</p>`;
   }
+  // Formes ajoutées : on dit de quelle entrée du Dictionnaire elles viennent.
+  if(Q.forms){const heads=[...new Set(Q.forms.flatMap(x=>x.entries.map(e=>e.mot)))];if(heads.length)status+=`<span class="sr-forms-note">Avec toutes les formes de <span lang="it">${heads.slice(0,4).map(h=>`<strong>${esc(h)}</strong>`).join(', ')}</span>${heads.length>4?'…':''}</span>`;}
   dialog.dataset.tab=tab;q('status').innerHTML=status;q('results').innerHTML=html;
   q('results').setAttribute('aria-labelledby','corpus-tab-'+tab);
  }
@@ -165,7 +171,7 @@ const CarnetShell=(()=>{
   if(e.target.closest('[data-panel-source]')){if(dialog.contains(e.target))remember();dialog.close();closeSaved();}
  },true);
  dialog.addEventListener('input',e=>{if(e.target.id==='corpus-query'){clearTimeout(timer);timer=setTimeout(()=>{shown=PAGE;refine={};run();dialog.scrollTop=0;},120);}});
- dialog.addEventListener('change',e=>{const t=e.target;if(t.id==='corpus-from')from=t.value;else if(t.id==='corpus-to')to=t.value;else if(t.id==='corpus-chapter')chapter=t.value;else if(t.id==='corpus-fav')onlyFav=t.checked;else return;shown=PAGE;run();});
+ dialog.addEventListener('change',e=>{const t=e.target;if(t.id==='corpus-from')from=t.value;else if(t.id==='corpus-to')to=t.value;else if(t.id==='corpus-chapter')chapter=t.value;else if(t.id==='corpus-fav')onlyFav=t.checked;else if(t.id==='corpus-forms'){allForms=t.checked;try{localStorage.setItem(FORMS,allForms?'1':'0');}catch{}}else return;shown=PAGE;run();});
  q('query').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();clearTimeout(timer);run();remember();}});
  dialog.addEventListener('toggle',e=>{if(e.target.matches('[data-search-near]'))nearOpen=e.target.open;},true);
  // Onglets au clavier : flèches gauche et droite, Début et Fin.
@@ -174,7 +180,9 @@ const CarnetShell=(()=>{
  window.addEventListener('scroll',()=>dock.classList.toggle('is-scrolled',scrollY>100),{passive:true});window.addEventListener('hashchange',()=>{closeCommands();update();});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeSaved();closeCommands();}});
  if(typeof ResizeObserver!=='undefined')new ResizeObserver(()=>document.documentElement.style.setProperty('--navigation-height',Math.ceil(dock.getBoundingClientRect().height)+'px')).observe(dock);
- const observer=new MutationObserver(()=>update());observer.observe(document.querySelector('#main'),{childList:true});update();
+ // Dès que les données sont là, l'index de recherche (toutes les formes comprises) se prépare quand le navigateur est libre.
+ let warmed=false;const warm=()=>{if(warmed||!ready)return;warmed=true;const go=()=>{try{CarnetSearch.warm();}catch{}};typeof requestIdleCallback==='function'?requestIdleCallback(go,{timeout:5000}):setTimeout(go,1500);};
+ const observer=new MutationObserver(()=>{update();warm();});observer.observe(document.querySelector('#main'),{childList:true});update();
  return {openSearch,openSaved,closeCommands,capture:()=>({searchOpen:dialog.open,savedOpen:!saved.hidden,searchState:state(),searchScroll:dialog.scrollTop,savedScroll:saved.scrollTop}),restore:s=>{if(s?.searchOpen){const st=s.searchState;if(st){q('query').value=st.query||'';tab=st.tab||'tout';browseSpec=st.browse||null;refine={...st.refine};from=st.from||'1';to=st.to||'100';chapter=st.chapter||'';onlyFav=!!st.favorites;shown=st.shown||PAGE;nearOpen=!!st.nearOpen;}openSearch();dialog.scrollTop=s.searchScroll;}if(s?.savedOpen){openSaved();saved.scrollTop=s.savedScroll;}}};
 })();
 window.CarnetShell=CarnetShell;

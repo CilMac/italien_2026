@@ -33,34 +33,72 @@ const CarnetSearch=(()=>{
   }
   return cache;
  }
+ // ——— Toutes les formes (3 décembre 2026, demande de CilMac) : vado, andiamo, andato… → andare. ———
+ // Chaque mot italien du carnet est rattaché à ses entrées du Dictionnaire par l'outil du décorticage
+ // (decorticage-formes-it.js : conjugaisons, pluriels, féminins engendrés par règles et tables, rien de deviné).
+ // Une forme cherchée ramène alors toutes les formes de la même entrée présentes dans le carnet.
+ let lex=null;
+ const rawWords=t=>String(t||'').normalize('NFC').toLowerCase().replace(/[’`´]/g,"'").match(/\p{L}+/gu)||[];
+ function lexicon(){
+  if(lex&&lex.indexed===indexed)return lex;
+  const F=globalThis.DecorticageFormes;if(!F)return null;
+  const entries=records.filter(r=>r.type==='dictionnaire').map(r=>({id:r.id,mot:r.it??r.mot,fr:r.fr,genre:r.gender||'',categorie_grammaticale:r.cat??r.categorie_grammaticale??''}));
+  const forms=F.build(entries),byId=new Map(entries.map(e=>[e.id,e])),heads=new Map();
+  for(const e of entries){const w=String(e.mot).toLowerCase();if(!/\s/.test(w)){if(!heads.has(w))heads.set(w,[]);heads.get(w).push(e.id);}}
+  const rawToIds=new Map(),normToIds=new Map(),idToNorms=new Map();
+  const link=(raw,ids)=>{const n=flat(raw);if(!n||n.includes(' '))return;for(const id of ids){if(!idToNorms.has(id))idToNorms.set(id,new Set());idToNorms.get(id).add(n);if(!normToIds.has(n))normToIds.set(n,new Set());normToIds.get(n).add(id);}};
+  // Lectures d'une forme : entrée identique, forme fléchie ; sinon pronom attaché (farlo) ou féminin, superlatif.
+  const idsOf=w=>{const ids=new Set(heads.get(w)||[]);for(const x of forms.forms(w))ids.add(x.entry.id);if(!ids.size)for(const x of forms.withClitic(w).concat(forms.fallback(w)))ids.add(x.entry.id);return ids;};
+  for(const [w,ids] of heads)link(w,ids);
+  for(const d of all())for(const f of d.fields){if(f.lang!=='it')continue;for(const w of rawWords(f.text)){if(rawToIds.has(w))continue;const ids=idsOf(w);rawToIds.set(w,ids);link(w,ids);}}
+  lex={indexed,idsOf,rawToIds,normToIds,idToNorms,byId};
+  return lex;
+ }
+ // Pour chaque mot de la recherche : ses entrées du Dictionnaire et les formes acceptées.
+ // Sans accent (« ando ») on retrouve « andò » ; mais un mot qui existe tel quel (« e ») ne devient pas « è ».
+ function expand(raw,tokens){
+  const L=lexicon();if(!L)return null;
+  const rw=rawWords(raw);if(rw.length!==tokens.length)return null;
+  return tokens.map((t,i)=>{
+   const w=rw[i];let ids=L.rawToIds.get(w);
+   if(!ids)ids=L.idsOf(w);
+   if(!ids.size&&!L.rawToIds.has(w))ids=L.normToIds.get(t)||new Set();
+   const alts=new Set([t]);for(const id of ids)for(const n of L.idToNorms.get(id)||[])alts.add(n);
+   return {token:t,alts,entries:[...ids].map(id=>L.byId.get(id)).filter(Boolean)};
+  });
+ }
  // Lecture de la requête : des guillemets imposent l'expression telle quelle.
- function parse(query){
+ function parse(query,withForms=false){
   const raw=String(query||'').trim(),quoted=/^["«“].*["»”]$/.test(raw)&&raw.length>2;
-  const tokens=words(raw);
-  return {raw,quoted,tokens,phrase:tokens.join(' ')};
+  const tokens=words(raw),q={raw,quoted,tokens,phrase:tokens.join(' ')};
+  // Guillemets : l'expression exacte, donc jamais d'autres formes.
+  if(withForms&&!quoted&&tokens.length){const x=expand(raw,tokens);if(x&&x.some(e=>e.alts.size>1)){q.forms=x;q.lemmaHeads=x.length===1?x[0].entries.map(e=>flat(e.mot)):[];}}
+  return q;
  }
  const contains=(tokens,seq)=>{for(let i=0;i+seq.length<=tokens.length;i++)if(seq.every((t,j)=>tokens[i+j]===t))return true;return false;};
  // Niveau 3 : réponse exacte ; 2 : tous les mots entiers ; 1 : mots proches (un mot commence par la recherche).
  function match(d,q){
   let best=null;
-  const exact=q.tokens.length&&d.heads.includes(q.phrase);
+  // Avec toutes les formes, « vado » a pour réponse exacte l'entrée « andare » du Dictionnaire.
+  const exact=q.tokens.length&&(d.heads.includes(q.phrase)||d.source==='dictionnaire'&&q.lemmaHeads?.some(h=>d.heads.includes(h)));
   for(const f of d.fields){
-   const set=new Set(f.tokens),phrase=contains(f.tokens,q.tokens);
-   let tier=0;
+   const set=new Set(f.tokens),phrase=contains(f.tokens,q.tokens),same=q.tokens.every(t=>set.has(t));
+   let tier=0,other=false;
    if(q.quoted){if(phrase)tier=2;}
-   else if(q.tokens.every(t=>set.has(t)))tier=2;
+   else if(same)tier=2;
+   else if(q.forms&&f.lang==='it'&&q.forms.every(x=>[...x.alts].some(a=>set.has(a)))){tier=2;other=true;}
    // Les mots d'une ou deux lettres (a, y, di…) ne valent que s'ils sont entiers.
    else if(q.tokens.some(t=>t.length>=3&&!set.has(t))&&q.tokens.every(t=>set.has(t)||t.length>=3&&f.tokens.some(w=>w.startsWith(t))))tier=1;
    if(!tier)continue;
    // À niveau égal : expression d'un seul tenant, premier champ (l'italien ou le titre), texte court.
-   const score=(exact?3000:0)+tier*1000+(phrase&&q.tokens.length>1?300:0)+(f.i===0?60:0)+(f.lang==='it'?20:0)-Math.min(f.tokens.length,200);
+   const score=(exact?3000:0)+tier*1000+(other?0:150)+(phrase&&q.tokens.length>1?300:0)+(f.i===0?60:0)+(f.lang==='it'?20:0)-Math.min(f.tokens.length,200);
    if(!best||score>best.score)best={d,field:f,tier:exact?3:tier,score};
   }
   return best;
  }
  // state : {query, from, to, chapter, favorites}. Plage de leçons pour les Leçons, chapitre pour le Guide.
  function select(state){
-  const q=parse(state.query),groups=Object.fromEntries(Object.keys(sources).map(s=>[s,{main:[],near:[]}]));
+  const q=parse(state.query,state.forms),groups=Object.fromEntries(Object.keys(sources).map(s=>[s,{main:[],near:[]}]));
   if(!q.tokens.length)return {query:q,groups,total:0};
   const low=Math.min(+state.from||1,+state.to||100),high=Math.max(+state.from||1,+state.to||100);
   for(const d of all()){
@@ -76,14 +114,14 @@ const CarnetSearch=(()=>{
  }
  // Surlignage des mots trouvés, mot par mot, sur le texte d'origine (accents et apostrophes conservés).
  function highlight(text,q,near=false){
-  const set=new Set(q.tokens);
+  const set=new Set(q.tokens);for(const x of q.forms||[])for(const a of x.alts)set.add(a);
   return String(text).split(/([^\p{L}\p{N}]+)/u).map(w=>{const n=norm(w);return w&&/[\p{L}\p{N}]/u.test(w)&&(set.has(n)||near&&q.tokens.some(t=>t.length>=3&&n.startsWith(t)))?`<mark>${esc(w)}</mark>`:esc(w);}).join('');
  }
  // Extrait d'un texte long, centré sur le premier mot trouvé.
  function excerpt(text,q,max=200){
   text=String(text);if(text.length<=max)return text;
   const re=/[\p{L}\p{N}]+/gu;let at=0,m;
-  while((m=re.exec(text))){const n=norm(m[0]);if(q.tokens.some(t=>n.startsWith(t))){at=m.index;break;}}
+  while((m=re.exec(text))){const n=norm(m[0]);if(q.tokens.some(t=>n.startsWith(t))||q.forms?.some(x=>x.alts.has(n))){at=m.index;break;}}
   let start=Math.max(0,at-70);if(start>0){const sp=text.indexOf(' ',start);start=sp>=0&&sp<at?sp+1:start;}
   let end=Math.min(text.length,start+max);if(end<text.length){const sp=text.lastIndexOf(' ',end);if(sp>at)end=sp;}
   return (start>0?'… ':'')+text.slice(start,end)+(end<text.length?' …':'');
@@ -123,5 +161,7 @@ const CarnetSearch=(()=>{
   return [];
  }
  const familyLabel=id=>families.find(f=>f[0]===id)?.[1]||'';
- return {sources,kinds,all,parse,select,highlight,excerpt,pair,words,catalog,browse,familiesOf,familyLabel,collections,collectionOf};
+ // Préparation en tâche de fond (index et formes), pour que la première recherche soit immédiate.
+ const warm=()=>{all();lexicon();};
+ return {warm,sources,kinds,all,parse,select,highlight,excerpt,pair,words,catalog,browse,familiesOf,familyLabel,collections,collectionOf};
 })();
