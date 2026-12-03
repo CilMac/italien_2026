@@ -32,7 +32,7 @@ const GrammarView=(()=>{
       return `<details class="panel grammar-family" data-grammar-family="${esc(family)}"><summary><h2>${esc(familyLabel(family))}</h2> <span class="grammar-family-count">${list.length} ${list.length===1?'fiche':'fiches'}</span>${description}</summary>${access}<div class="grid grammar-index">${list.map(card).join('')}</div></details>`;
     }).join('');
     const french=comparison?`<a class="panel grammar-overview-link" href="#grammaire/francais"><strong>${esc(comparison.titre)} →</strong><span>${esc(comparison.accroche)}</span></a>`:'';
-    return intro('La grammaire',`${sheets.length} ${sheets.length===1?'fiche regroupée':'fiches regroupées'} par rubrique : une synthèse, des exemples et des exercices pour pratiquer.`,'OBSERVER · COMPRENDRE · PRATIQUER')+french+`<div class="grammar-families">${groups}</div>`;
+    return intro('La grammaire',`${sheets.length} ${sheets.length===1?'fiche regroupée':'fiches regroupées'} par rubrique : une synthèse, des exemples et des exercices pour pratiquer.`,'OBSERVER · COMPRENDRE · PRATIQUER',false,'grammaire')+french+`<div class="grammar-families">${groups}</div>`;
   }
 
   // Explication : texte simple (ancien format) ou rubriques {titre, points}. *mot* marque l'italien (en italique).

@@ -171,8 +171,8 @@ const AtelierView=(()=>{
   function lessonOptions(selected){
     return lessons.map(l=>{const n=lessonNumber(l.id);return `<option value="${n}" ${n===Number(selected)?'selected':''}>Leçon ${n} — ${esc(l.fr||l.title)}</option>`;}).join('');
   }
-  // Panneau de choix : onglets de couleur par activité, puis un grand panneau de la même couleur,
-  // en trois groupes (contenu, périmètre, séance) ; les choix courts sont des pastilles à cocher.
+  // Panneau de choix : cartes de couleur par activité (bande à gauche pour celle choisie), puis trois accordéons
+  // dans la teinte de l'activité (contenu, périmètre, séance) ; les choix courts sont des pastilles à cocher.
   const SHORT={traduire:'Exercices et dialogues à traduire',mots:'Cartes à retourner',ecouter:'Répliques à l’oreille',grammaire:'QCM, trous, remise en ordre'};
   function activityCards(p){
     return `<div class="atelier-tabs" role="radiogroup" aria-label="Activité">${ACTIVITIES.map(a=>`<label class="atelier-tab atelier-${a.id}"><input type="radio" name="atelier-activity" value="${a.id}" ${p.activity===a.id?'checked':''} ${a.ready?'':'disabled'}><span class="atelier-tab-title">${esc(a.title)}</span><span class="atelier-tab-text">${esc(SHORT[a.id]||a.text)}</span></label>`).join('')}</div>`;
@@ -180,7 +180,28 @@ const AtelierView=(()=>{
   function pills(name,label,options,current,extra=''){
     return `<fieldset class="atelier-field" id="${name}"><legend>${esc(label)}</legend><div class="atelier-pills">${options.map(([v,t,n])=>`<label class="atelier-pill"><input type="radio" name="${name}" value="${esc(v)}" ${String(current)===String(v)?'checked':''}><span>${esc(t)}${n!=null?`<small>${n}</small>`:''}</span></label>`).join('')}</div>${extra}</fieldset>`;
   }
-  const group=(n,title,body,wide=false)=>`<section class="atelier-group ${wide?'is-wide':''}"><h3><span>${n}</span>${esc(title)}</h3>${body}</section>`;
+  // Groupes en accordéons, comme dans les Réglages (3 décembre 2026, demande de CilMac) : ouverts par défaut ;
+  // un groupe replié affiche le choix en cours sur sa ligne. L'état replié survit aux changements de réglage.
+  const folded=new Set();
+  const group=(key,title,body,wide=false)=>`<details class="atelier-acc ${wide?'is-wide':''}" data-acc="${key}" ${folded.has(key)?'':'open'}><summary><h3>${esc(title)}</h3><span class="atelier-acc-sum"></span></summary><div class="atelier-acc-body">${body}</div></details>`;
+  // Résumé d'un groupe : les pastilles cochées (sans leur compteur), les leçons choisies, les options cochées.
+  function fillSums(root){
+    if(typeof root?.querySelectorAll!=='function')return;
+    const txt=s=>[...s.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent).join('').trim();
+    const num=id=>root.querySelector('#'+id)?.value;
+    const CHECKS={'atelier-autoplay':'lecture automatique','atelier-review-only':'à revoir seulement'};
+    root.querySelectorAll('.atelier-acc').forEach(d=>{
+      const parts=[];
+      d.querySelectorAll('.atelier-acc-body input[type=radio]:checked+span').forEach(s=>{
+        const name=s.previousElementSibling.name,t=txt(s);
+        if(name==='atelier-mode')parts.push(t==='Une seule'?`leçon ${num('atelier-from')}`:t==='Une plage'?`leçons ${num('atelier-from')} à ${num('atelier-to')}`:`leçons 1 à ${num('atelier-to')}`);
+        else parts.push(name==='atelier-count'?`${t} questions`:t);
+      });
+      d.querySelectorAll('.atelier-acc-body select:not(#atelier-from):not(#atelier-to)').forEach(x=>parts.push(x.selectedOptions[0]?.textContent.trim()||''));
+      d.querySelectorAll('.atelier-acc-body input[type=checkbox]:checked').forEach(x=>parts.push(CHECKS[x.id]||''));
+      d.querySelector('.atelier-acc-sum').textContent=parts.filter(Boolean).join(' · ');
+    });
+  }
   function lessonsGroup(p){
     const b=bounds(p);
     return pills('atelier-mode','Leçons',[['one','Une seule'],['upto','De la 1re à…'],['range','Une plage']],p.mode,
@@ -221,9 +242,9 @@ const AtelierView=(()=>{
       ${activityCards(p)}
       <div class="atelier-config">
         <div class="atelier-groups">
-          ${group(1,'Contenu',content,mots||gram)}
-          ${group(2,gram?'Fiches':'Périmètre',scope,gram)}
-          ${group(3,'Séance',session_,true)}
+          ${group('contenu','Contenu',content,mots||gram)}
+          ${group('perimetre',gram?'Fiches':'Périmètre',scope,gram)}
+          ${group('seance','Séance',session_,true)}
         </div>
         <div class="atelier-launch">
           <p class="atelier-recap"><span class="eyebrow">Ta séance</span>${b.ok&&n?esc(describe(p)):''}<span class="atelier-available ${b.ok&&n?'':'is-error'}" role="status">${status}</span></p>
@@ -417,15 +438,16 @@ const AtelierView=(()=>{
     return session.finished?summary():session.activity==='mots'?wordQuestion():session.activity==='ecouter'?listenQuestion():session.activity==='grammaire'?grammarQuestion():question();
   }
   function render(){
-    return `<div class="atelier">${intro('Atelier','Pratiquer à partir des leçons et des expressions du carnet, chaque élément relié à sa source.','PRATIQUER')}<div id="atelier-root">${inner()}</div></div>`;
+    return `<div class="atelier">${intro('Atelier','Pratiquer à partir des leçons et des expressions du carnet, chaque élément relié à sa source.','PRATIQUER',false,'atelier')}<div id="atelier-root">${inner()}</div></div>`;
   }
   function update(focus){
     if(session&&!session.finished&&!editing&&session.activity==='grammaire')prepareTiles();
     const root=document.querySelector('#atelier-root');if(!root)return;
     root.innerHTML=inner();
+    fillSums(root);
     if(focus){const el=root.querySelector(focus);if(el){el.focus({preventScroll:true});el.closest('section')?.scrollIntoView({block:'nearest'});}}
   }
-  function afterRender(){}
+  function afterRender(){fillSums(document.querySelector('#atelier-root'));}
 
   // Lecture automatique : l’italien est lu dès qu’il devient visible (question en italien, ou réponse retournée en italien).
   function sayVisible(onReveal=false){
@@ -511,6 +533,7 @@ const AtelierView=(()=>{
       setPrefs(map[key]==='words'?{words:value,wordCategory:''}:{[map[key]]:value});
       update(t.type==='radio'?`input[name="${key}"]:checked`:'#'+t.id);
     });
+    document.addEventListener('toggle',e=>{const d=e.target;if(!d.classList?.contains('atelier-acc'))return;if(d.open)folded.delete(d.dataset.acc);else folded.add(d.dataset.acc);},true);
     document.addEventListener('keydown',e=>{if(e.target.id==='atelier-typed'&&e.key==='Enter'&&(e.metaKey||e.ctrlKey)){e.preventDefault();act('reveal');}});
   }
 

@@ -12,23 +12,34 @@
 .atelier-setup.is-mots{--act:#deebf2;--act-strong:#3f6577;--act-soft:#f1f7fa}
 .atelier-setup.is-ecouter{--act:#ebe4f3;--act-strong:#665683;--act-soft:#f7f3fa}
 .atelier-setup.is-grammaire{--act:#f3e8d3;--act-strong:#80632f;--act-soft:#fbf6ec}
-/* Onglets : l’onglet choisi se prolonge dans le panneau de réglages. */
-.atelier-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;position:relative;z-index:1}
-.atelier-tab{position:relative;display:block;padding:14px 16px 16px;border-radius:16px 16px 0 0;background:var(--act-soft);border:1px solid var(--line);border-bottom:0;cursor:pointer;min-width:0;transition:background .15s}
+/* Charte des Réglages (3 décembre 2026, demande de CilMac) : cartes d’activité légères, bande de couleur
+   à gauche pour celle choisie ; puis trois accordéons à ligne de titre teintée, sans panneau englobant. */
+.atelier-setup{--act-line:color-mix(in srgb,var(--act-strong) 24%,#fff)}
+.atelier-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 18px}
+.atelier-tab{position:relative;display:block;padding:12px 16px 14px;border-radius:14px;background:var(--act-soft);border:1px solid var(--act-line,var(--line));cursor:pointer;min-width:0;transition:background .15s,box-shadow .15s}
 .atelier-tab input{position:absolute;opacity:0;pointer-events:none}
 .atelier-tab-title{display:block;font:21px/1.25 Georgia,serif;color:var(--act-strong)}
 .atelier-tab-text{display:block;font-size:14px;color:var(--muted);margin-top:3px}
 .atelier-tab:hover{background:var(--act)}
-.atelier-tab:has(input:checked){background:var(--act);border-color:var(--act);padding-bottom:22px;margin-bottom:-6px}
+.atelier-tab{--act-line:color-mix(in srgb,var(--act-strong) 24%,#fff)}
+.atelier-tab:has(input:checked){background:var(--act);box-shadow:inset 6px 0 0 var(--act-strong);padding-left:22px}
 .atelier-tab:has(input:checked) .atelier-tab-title{font-weight:600}
-.atelier-tab:has(input:checked) .atelier-tab-title::before{content:'● ';font-size:13px;vertical-align:3px}
 .atelier-tab:has(input:focus-visible){outline:3px solid #698794;outline-offset:2px}
-.atelier-config{background:var(--act);border-radius:0 0 18px 18px;padding:22px;margin-top:0}
-.atelier-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.atelier-group{background:#fffdf8;border-radius:14px;padding:16px 18px;min-width:0}
-.atelier-group.is-wide{grid-column:1/-1}
-.atelier-group h3{display:flex;align-items:center;gap:10px;margin:0 0 12px;font:600 13px system-ui,-apple-system,sans-serif;text-transform:uppercase;letter-spacing:1.5px;color:var(--act-strong)}
-.atelier-group h3 span{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--act);font-size:13px;letter-spacing:0}
+.atelier-config{margin:0}
+.atelier-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.atelier-acc{border:1px solid var(--act-line);border-radius:14px;background:var(--surface);overflow:hidden;min-width:0}
+.atelier-acc.is-wide{grid-column:1/-1}
+.atelier-acc>summary{display:flex;align-items:center;gap:10px;min-height:50px;padding:8px 16px;background:var(--act);cursor:pointer;list-style:none}
+.atelier-acc>summary::-webkit-details-marker{display:none}
+.atelier-acc>summary::after{content:'';flex:none;width:9px;height:9px;margin-left:4px;border-right:2px solid var(--act-strong);border-bottom:2px solid var(--act-strong);transform:rotate(45deg) translateY(-2px);transition:transform .15s}
+.atelier-acc[open]>summary::after{transform:rotate(-135deg) translateY(-2px)}
+.atelier-acc>summary:hover{filter:brightness(.98)}
+.atelier-acc>summary:focus-visible{outline:3px solid var(--act-strong);outline-offset:-3px}
+.atelier-acc h3{flex:none;margin:0;font:600 17px Georgia,serif;color:var(--act-strong)}
+.atelier-acc-sum{flex:1;min-width:0;text-align:right;font-size:13px;color:var(--act-strong);opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.atelier-acc[open] .atelier-acc-sum{visibility:hidden}
+.atelier-acc[open]>summary{border-bottom:1px solid var(--act-line)}
+.atelier-acc-body{padding:14px 16px 16px}
 .atelier-field{border:0;padding:0;margin:0 0 14px;min-width:0}
 .atelier-field:last-child{margin-bottom:0}
 .atelier-field legend{font-size:14px;color:var(--muted);padding:0;margin-bottom:7px}
@@ -50,7 +61,7 @@
 .atelier-config select{color:var(--ink);font-size:16px;max-width:100%;background:#fff}
 .atelier-check{display:flex;align-items:center;gap:9px;font-size:15px;min-height:44px;cursor:pointer}
 .atelier-check input{width:20px;height:20px;margin:0;accent-color:var(--act-strong)}
-.atelier-launch{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px;margin-top:18px;padding-top:16px;border-top:1px dashed color-mix(in srgb,var(--act-strong) 40%,transparent)}
+.atelier-launch{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px;margin-top:18px;padding-top:16px;border-top:1px solid var(--act-line,var(--line))}
 .atelier-recap{margin:0;display:flex;flex-direction:column;gap:2px;font:19px/1.4 Georgia,serif;color:var(--ink);min-width:0}
 .atelier-recap .eyebrow{margin:0;font-family:system-ui,-apple-system,sans-serif}
 .atelier-recap .atelier-available{margin:0;font:14px system-ui,-apple-system,sans-serif}
@@ -159,10 +170,11 @@ mark.atelier-missing{background:#f5e8bb}
   .atelier-card{padding:16px}
   .atelier .panel{padding:16px}
   .atelier-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .atelier-tab{border-radius:14px;border-bottom:1px solid var(--line);padding:10px 12px}
-  .atelier-tab:has(input:checked){padding-bottom:10px;margin-bottom:0;box-shadow:0 0 0 2px var(--act-strong) inset}
+  .atelier-tabs{gap:8px;margin-bottom:14px}
+  .atelier-tab{padding:10px 12px}
+  .atelier-tab:has(input:checked){padding-left:18px}
   .atelier-tab-text{font-size:13px}
-  .atelier-config{border-radius:16px;margin-top:10px;padding:14px}
+  .atelier-acc-body{padding:12px 14px 14px}
   .atelier-groups{grid-template-columns:1fr}
   .atelier .panel.atelier-setup{padding:16px}
   .atelier-config select{width:100%}

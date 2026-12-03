@@ -47,7 +47,7 @@ const DictionaryView = (() => {
     const categories=[...new Set(records.filter(r=>r.type==='dictionnaire').map(r=>r.cat).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fr'));
     const options=value=>lessons.map(l=>`<option value="${l.id}" ${l.id===value?'selected':''}>Leçon ${l.id.slice(1)} — ${esc(l.fr)}</option>`).join('');
     const content=body();
-    return LessonView.returnLink()+intro('Le dictionnaire','Le sens des mots, leurs formes et leurs exemples en contexte.','COMPRENDRE · RETROUVER')+`
+    return LessonView.returnLink()+intro('Le dictionnaire','Le sens des mots, leurs formes et leurs exemples en contexte.','COMPRENDRE · RETROUVER',false,'dictionnaire')+`
       <div class="toolbar dictionary-filters">
         <input id="vocab-search" type="search" value="${esc(state.query)}" placeholder="Un mot en italien ou français…" aria-label="Rechercher dans le dictionnaire">
         <select id="vocab-lesson" aria-label="Filtrer par leçon"><option value="">Toutes les leçons</option><option value="plage" ${range?'selected':''}>Plage de leçons…</option>${options(id)}</select>

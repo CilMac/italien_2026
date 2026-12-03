@@ -263,3 +263,27 @@ dialog#settings{width:min(520px,94vw);max-height:92dvh;padding:20px 24px 24px;ba
 .floating-top:hover{background:#eef3ea;border-color:#91a583}
 .floating-top[hidden]{display:none}
 .floating-audio:not([hidden])~.floating-top{bottom:calc(max(20px,env(safe-area-inset-bottom)) + 66px);right:calc(max(20px,env(safe-area-inset-right)) + 3px)}
+
+/* Bouton et panneau Rubriques du petit écran (3 décembre 2026, accord de CilMac) : le bouton montre la rubrique en cours
+   dans la couleur de son groupe ; le panneau range les rubriques sous le titre de leur groupe, en grandes lignes expliquées. */
+.nav-desc{display:none}
+#sections-toggle,#sections-panel .navgroup{--g-bg:#e2ebdf;--g-soft:#f3f7f1;--g-line:#c9d6c3;--g-ink:#3f5a3a}
+#sections-toggle[data-group=guide],#sections-panel .navgroup.guide{--g-bg:#f4e9d2;--g-soft:#fbf6ea;--g-line:#e0cfa6;--g-ink:#6a6131}
+#sections-toggle[data-group=expressions],#sections-panel .navgroup.expressions{--g-bg:#ece6f3;--g-soft:#f7f3fa;--g-line:#d6cae3;--g-ink:#665683}
+#sections-toggle[data-group=""]{--g-bg:#eef3ea}
+.navigation-dock #sections-toggle{display:flex;align-items:center;gap:10px;width:calc(100% - 4px);margin:2px 2px 12px;min-height:46px;padding:8px 14px;border-radius:14px;background:var(--g-bg);border:1px solid var(--g-line);color:var(--g-ink);font-size:17px;font-weight:600;text-align:left}
+.navigation-dock #sections-toggle[hidden]{display:none}
+#sections-toggle .st-icon{font-size:18px;font-weight:400;line-height:1}
+#sections-toggle .st-count{font-size:13px;font-weight:500;background:#fff9;border-radius:20px;padding:1px 9px}
+#sections-toggle .st-caret{margin-left:auto;font-size:14px}
+#sections-panel{padding:18px 18px 20px}
+#sections-panel .panel-heading h2{font:400 24px/1.25 Georgia,serif}
+#sections-panel #sections-close{display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:12px;font-size:18px}
+#sections-panel #nav{display:grid;gap:16px;padding:14px 0 0;border:0}
+#sections-panel #nav .navgroup{display:flex;flex-direction:column;gap:6px;min-width:0}
+#sections-panel #nav .caption{order:-1;text-align:left;padding:0 2px;font-size:12px;font-weight:650;letter-spacing:1.5px;text-transform:uppercase;color:var(--g-ink)}
+#sections-panel #nav .navlinks{display:grid;gap:6px;border:0}
+#sections-panel #nav .navlinks a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:10px;row-gap:1px;padding:10px 14px;border:1px solid var(--g-line);border-radius:12px;background:var(--g-soft);color:var(--ink);font-size:17px;font-weight:500;white-space:normal}
+#sections-panel #nav .navlinks a .count{display:inline-block;grid-column:2;grid-row:1;margin:0;font-size:13px;background:#fffc}
+#sections-panel #nav .nav-desc{display:block;grid-column:1/-1;font-size:13px;font-weight:400;color:var(--muted);line-height:1.35}
+#sections-panel #nav .navlinks a[aria-current]{background:var(--g-bg);border-color:var(--g-line);box-shadow:inset 5px 0 0 var(--g-ink);padding-left:18px;font-weight:650;color:var(--g-ink)}

@@ -125,7 +125,7 @@ const LessonView = (() => {
     selectedRows = s.selected.flatMap(l => [titleRecord(l), ...l.rows]);
     const count = s.selected.reduce((sum, l) => sum + l.rows.length, 0);
     const notes = s.current.rows.filter(r => r.note);
-    return intro('Leçons', 'Retrouvez les dialogues, une phrase après l’autre.', 'ÉCOUTER · LIRE · RÉPÉTER') + `
+    return intro('Leçons', 'Retrouvez les dialogues, une phrase après l’autre.', 'ÉCOUTER · LIRE · RÉPÉTER', false, 'lecons') + `
       <div class="lesson-commands"><div class="toolbar lesson-toolbar">
         <div class="lesson-selector"><button data-go-lesson="${lessons[index-1]?.id || ''}" ${s.range || index===0 ? 'disabled' : ''} aria-label="Leçon précédente">←</button>
         <label for="lesson-select">Leçon</label><select id="lesson-select"><option value="plage" ${s.range ? 'selected' : ''}>Plage de leçons…</option>${options(s.range ? '' : s.current.id)}</select>

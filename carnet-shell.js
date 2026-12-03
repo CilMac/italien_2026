@@ -3,11 +3,22 @@ const CarnetShell=(()=>{
  const dock=document.createElement('div');dock.className='navigation-dock';
  const header=document.querySelector('.header'),nav=document.querySelector('#nav');header.before(dock);dock.append(header,document.querySelector('#context-return'),nav);
  // Bouton Commandes (hérité du modèle japonais) retiré le 3 décembre 2026 à la demande de CilMac : remplacé par le bouton flottant « ↑ » qui ramène en haut de page, où sont tous les contrôles.
- const sections=document.createElement('button');sections.id='sections-toggle';sections.textContent='Rubriques ▾';sections.setAttribute('aria-expanded','false');sections.setAttribute('aria-controls','sections-panel');dock.append(sections);
- const sectionsPanel=document.createElement('dialog');sectionsPanel.id='sections-panel';sectionsPanel.setAttribute('aria-label','Les rubriques');sectionsPanel.innerHTML='<div class="panel-heading"><h2>Les rubriques</h2><button id="sections-close">Fermer ×</button></div>';document.body.append(sectionsPanel);
+ // Bouton Rubriques (modèle japonais) redessiné le 3 décembre 2026 avec l'accord de CilMac : il affiche la rubrique en cours,
+ // son nombre d'éléments et la couleur de son groupe ; même comportement (il ouvre le panneau des rubriques).
+ const sections=document.createElement('button');sections.id='sections-toggle';sections.type='button';sections.setAttribute('aria-haspopup','dialog');sections.setAttribute('aria-expanded','false');sections.setAttribute('aria-controls','sections-panel');dock.append(sections);
+ const sectionsPanel=document.createElement('dialog');sectionsPanel.id='sections-panel';sectionsPanel.setAttribute('aria-label','Les rubriques');sectionsPanel.innerHTML='<div class="panel-heading"><h2>Les rubriques</h2><button type="button" id="sections-close" aria-label="Fermer">✕</button></div>';document.body.append(sectionsPanel);
  const narrow=matchMedia('(max-width:1100px)');
  function placeSections(){if(sectionsPanel.open)sectionsPanel.close();sections.hidden=!narrow.matches;if(narrow.matches)sectionsPanel.append(nav);else dock.insertBefore(nav,sections);}
  narrow.addEventListener('change',placeSections);placeSections();
+ function labelSections(){
+  const a=nav.querySelector('a[aria-current]'),group=a?.closest('.navgroup');
+  const name=a?[...a.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent).join('').trim():'Rubriques';
+  const count=a?.querySelector('.count')?.textContent||'';
+  sections.dataset.group=group?.classList.contains('guide')?'guide':group?.classList.contains('expressions')?'expressions':a?'methode':'';
+  sections.innerHTML=`<span class="st-icon" aria-hidden="true">☰</span><span class="st-name">${name}</span>${count?`<span class="st-count">${count}</span>`:''}<span class="st-caret" aria-hidden="true">▾</span>`;
+  sections.setAttribute('aria-label',a?`Rubrique : ${name}. Changer de rubrique`:'Choisir une rubrique');
+ }
+ new MutationObserver(labelSections).observe(nav,{childList:true});labelSections();
  sections.addEventListener('click',()=>{sectionsPanel.showModal();sections.setAttribute('aria-expanded','true');});
  sectionsPanel.addEventListener('close',()=>sections.setAttribute('aria-expanded','false'));
  sectionsPanel.addEventListener('click',e=>{if(e.target.closest('a,#sections-close'))sectionsPanel.close();});

@@ -133,4 +133,33 @@
     if (tryIt) { dlg.close(); setTimeout(() => document.querySelector(`.tools [data-action="${tryIt.dataset.infoTry}"], [data-action="${tryIt.dataset.infoTry}"]`)?.click(), 0); }
   });
   tech(null);
+
+  // ——— Petit « i » à côté du titre de chaque rubrique (3 décembre 2026, demande de CilMac) ———
+  // Il ouvre la fiche de la rubrique, la même que dans « Mode d'emploi » (un seul texte à tenir à jour).
+  const rh = document.getElementById('rubric-help');
+  let rhFor = 'lecons';
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-rubric-help]');
+    if (!b) return;
+    const src = dlg.querySelector(`.ip-detail[data-for="${b.dataset.rubricHelp}"]`);
+    if (!src) return;
+    rhFor = b.dataset.rubricHelp;
+    const card = src.cloneNode(true);
+    card.hidden = false;
+    card.querySelectorAll('[data-info-go]').forEach(x => x.remove());
+    card.querySelector('h4')?.setAttribute('id', 'rubric-help-title');
+    rh.querySelector('.rh-body').replaceChildren(card);
+    rh.showModal();
+    rh.style.setProperty('--rh-c', getComputedStyle(card).getPropertyValue('--ip-c').trim() || '#91a583');
+    rh.querySelector('.rh-body').scrollTop = 0;
+  });
+  rh.querySelector('.rh-close').addEventListener('click', () => rh.close());
+  rh.querySelector('.rh-more').addEventListener('click', () => { rh.close(); dlg.showModal(); pick(rhFor); });
+  rh.addEventListener('click', (e) => {
+    const tryIt = e.target.closest('[data-info-try]');
+    if (tryIt) { rh.close(); setTimeout(() => document.querySelector(`.tools [data-action="${tryIt.dataset.infoTry}"], [data-action="${tryIt.dataset.infoTry}"]`)?.click(), 0); return; }
+    if (e.target !== rh) return;
+    const r = rh.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) rh.close();
+  });
 })();
