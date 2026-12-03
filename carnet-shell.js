@@ -123,6 +123,11 @@ const CarnetShell=(()=>{
   q('results').setAttribute('aria-labelledby','corpus-tab-'+tab);
  }
  function openSearch(){initialize();saved.hidden=true;run();if(!dialog.open)dialog.showModal();q('query').focus();q('query').select();}
+ // Favoris résolus en {id,title,source,href} (aussi utilisés par Réglages → Mes données).
+ function favoriteDocs(){
+  const docs=new Map(CarnetSearch.all().map(d=>[d.id,d]));
+  return [...favorites].map(id=>{let d=docs.get(id);if(!d&&id.startsWith('guide-word-')){const e=GuideView.entries.find(e=>e.id===id);if(e)d={title:e.it,source:'guide',href:`#guide/${e.ci}/guide-${e.ci}-b${e.bi}`};}if(!d&&/^guide-\d+$/.test(id)){const ci=+id.slice(6);if(data.guide.chapitres[ci]&&!data.guide.chapitres[ci].masque)d={title:data.guide.chapitres[ci].titre,source:'guide',href:'#guide/'+ci};}return d?{id,title:d.title,source:CarnetSearch.sources[d.source],href:d.href}:null;}).filter(Boolean);
+ }
  function savedHTML(){
   const docs=new Map(CarnetSearch.all().map(d=>[d.id,d]));
   return [...favorites].map(id=>{let d=docs.get(id);if(!d&&id.startsWith('guide-word-')){const e=GuideView.entries.find(e=>e.id===id);if(e)d={title:e.it,source:'guide',href:`#guide/${e.ci}/guide-${e.ci}-b${e.bi}`};}if(!d&&/^guide-\d+$/.test(id)){const ci=+id.slice(6);if(data.guide.chapitres[ci]&&!data.guide.chapitres[ci].masque)d={title:data.guide.chapitres[ci].titre,source:'guide',href:'#guide/'+ci};}return d?`<div class="saved-row"><a data-panel-source href="${esc(d.href)}"><small>${CarnetSearch.sources[d.source]}</small>${esc(d.title)}</a>${favoriteButton(id)}</div>`:'';}).join('')||'<p>Aucun favori pour le moment. Utilisez les étoiles du carnet.</p>';
@@ -183,7 +188,7 @@ const CarnetShell=(()=>{
  // Dès que les données sont là, l'index de recherche (toutes les formes comprises) se prépare quand le navigateur est libre.
  let warmed=false;const warm=()=>{if(warmed||!ready)return;warmed=true;const go=()=>{try{CarnetSearch.warm();}catch{}};typeof requestIdleCallback==='function'?requestIdleCallback(go,{timeout:5000}):setTimeout(go,1500);};
  const observer=new MutationObserver(()=>{update();warm();});observer.observe(document.querySelector('#main'),{childList:true});update();
- return {openSearch,openSaved,closeCommands,capture:()=>({searchOpen:dialog.open,savedOpen:!saved.hidden,searchState:state(),searchScroll:dialog.scrollTop,savedScroll:saved.scrollTop}),restore:s=>{if(s?.searchOpen){const st=s.searchState;if(st){q('query').value=st.query||'';tab=st.tab||'tout';browseSpec=st.browse||null;refine={...st.refine};from=st.from||'1';to=st.to||'100';chapter=st.chapter||'';onlyFav=!!st.favorites;shown=st.shown||PAGE;nearOpen=!!st.nearOpen;}openSearch();dialog.scrollTop=s.searchScroll;}if(s?.savedOpen){openSaved();saved.scrollTop=s.savedScroll;}}};
+ return {openSearch,openSaved,closeCommands,favoriteDocs,capture:()=>({searchOpen:dialog.open,savedOpen:!saved.hidden,searchState:state(),searchScroll:dialog.scrollTop,savedScroll:saved.scrollTop}),restore:s=>{if(s?.searchOpen){const st=s.searchState;if(st){q('query').value=st.query||'';tab=st.tab||'tout';browseSpec=st.browse||null;refine={...st.refine};from=st.from||'1';to=st.to||'100';chapter=st.chapter||'';onlyFav=!!st.favorites;shown=st.shown||PAGE;nearOpen=!!st.nearOpen;}openSearch();dialog.scrollTop=s.searchScroll;}if(s?.savedOpen){openSaved();saved.scrollTop=s.savedScroll;}}};
 })();
 window.CarnetShell=CarnetShell;
 // Clin d’œil : un clic sur l’icône (et non sur le nom) ouvre l’animation de Plume et Pierrette (3 décembre 2026,

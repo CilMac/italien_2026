@@ -200,3 +200,6 @@ mark.atelier-missing{background:#f5e8bb}
 #corpus-search .voice-search .voice-status{top:50%;transform:translateY(-50%);right:auto;left:calc(100% + 10px)}
 #guide-active-tools>.toolbar:has(>.voice-search){grid-template-columns:auto minmax(0,1fr) auto auto}
 @media(max-width:600px){#guide-active-tools>.toolbar:has(>.voice-search){grid-template-columns:auto minmax(0,1fr)}#guide-active-tools>.toolbar:has(>.voice-search)>input{grid-column:1/-1}#guide-active-tools>.toolbar:has(>.voice-search)>#guide-clear{justify-self:end}}
+
+/* Verdict proposé par le site (Dictée, phrases à trous), modifiable avec les boutons */
+.atelier-auto{margin:14px 0 8px;font-size:15px}.atelier-auto span{display:block;font-weight:400;color:var(--muted);font-size:14px}

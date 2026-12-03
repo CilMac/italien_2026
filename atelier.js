@@ -2,7 +2,8 @@
 /* Rubrique Atelier, conçue de zéro à la demande de CilMac (le modèle japonais n’est pas transposé).
    Principe : uniquement des phrases réelles des leçons, chacune reliée à sa source.
    Lot 1 : choix de l’activité, réglages communs (leçons, nombre de questions), activité « Traduire »
-   sur les phrases d’exercice (lignes T01… des leçons).
+   sur les phrases d’exercice (lignes T01… des leçons) et, au choix (3 décembre 2026, demande de CilMac),
+   sur les répliques des dialogues (lignes S01…), ou les deux.
    Lot 2 : activité « Mots », cartes à retourner tirées du vocabulaire des leçons, des expressions de la
    méthode, ou des collections hors méthode Quotidien et Familières (catégorie au lieu des leçons).
    Lot 3 : activité « Écouter », répliques des dialogues des leçons (lignes S01…) entendues sans le texte :
@@ -15,7 +16,7 @@
    La séance reste en mémoire pendant la visite ; les réglages sont conservés dans settings.atelier. */
 const AtelierView=(()=>{
   const ACTIVITIES=[
-    {id:'traduire',title:'Traduire',text:'Les phrases d’exercice des leçons : traduire, puis comparer avec la réponse.',ready:true},
+    {id:'traduire',title:'Traduire',text:'Les phrases d’exercice et les répliques des leçons : traduire, puis comparer avec la réponse.',ready:true},
     {id:'mots',title:'Mots',text:'Le vocabulaire et les expressions (méthode, quotidien, familières), en cartes à retourner.',ready:true},
     {id:'ecouter',title:'Écouter',text:'Les répliques des dialogues, à l’oreille : dictée ou compréhension, avant de révéler le texte.',ready:true},
     {id:'grammaire',title:'Grammaire',text:'Les QCM des fiches, des phrases à trous et des phrases à remettre dans l’ordre.',ready:true}
@@ -28,6 +29,7 @@ const AtelierView=(()=>{
     familier:{title:'Expressions familières (hors méthode)',lessons:false,categoryLabel:'Catégorie'}
   };
   const LISTEN={dictee:'Dictée : écrire l’italien entendu',sens:'Compréhension : donner le sens en français'};
+  const SOURCES={exercices:'Exercices',dialogues:'Dialogues',tous:'Les deux'};
   const GRAMMAR={qcm:'QCM des fiches',trous:'Phrases à trous',ordre:'Phrases à remettre dans l’ordre'};
   const ORDER_MAX=10;   // au-delà, le passage est trop long pour être remis en ordre confortablement
   const familyLabel=f=>f==='Premières phrases'?'Construire une phrase simple':f;
@@ -36,10 +38,11 @@ const AtelierView=(()=>{
 
   const lessonNumber=id=>Number(String(id).replace(/^N/,''));
   function prefs(){
-    const p={activity:'traduire',mode:'upto',from:1,to:10,count:10,direction:'fr-it',words:'vocabulaire',wordCategory:'',autoplay:true,listen:'dictee',grammar:'qcm',sheets:'all',reviewOnly:false,...(settings.atelier||{})};
+    const p={activity:'traduire',mode:'upto',from:1,to:10,count:10,direction:'fr-it',source:'exercices',words:'vocabulaire',wordCategory:'',autoplay:true,listen:'dictee',grammar:'qcm',sheets:'all',reviewOnly:false,...(settings.atelier||{})};
     if(!COUNTS.includes(Number(p.count)))p.count=10;
     if(!WORDS[p.words])p.words='vocabulaire';
     if(!LISTEN[p.listen])p.listen='dictee';
+    if(!SOURCES[p.source])p.source='exercices';
     if(!GRAMMAR[p.grammar])p.grammar='qcm';
     if(p.sheets!=='all'&&!sheets().some(f=>f.id===p.sheets||'fam:'+f.famille===p.sheets))p.sheets='all';
     if(!ACTIVITIES.some(a=>a.id===p.activity&&a.ready))p.activity='traduire';
@@ -55,6 +58,8 @@ const AtelierView=(()=>{
   function dialogues(){
     return (data.phrases||[]).filter(p=>/^S\d+$/.test(p.Ligne)&&p.Ligne!=='S00'&&p.Italien&&p['Français']).map(p=>({id:`${p['Leçon']}-${p.Ligne}`,lesson:p['Leçon'],line:p.Ligne,it:p.Italien,fr:p['Français'],note:p.Note_pedagogique||'',href:`#lecons/${p['Leçon']}/${p.Ligne}`,ref:`Leçon ${lessonNumber(p['Leçon'])} · ${p.Ligne}`}));
   }
+  // Traduire : phrases d’exercice, répliques des dialogues, ou les deux (exercices puis dialogues, dans l’ordre des leçons).
+  function translatable(source){return source==='dialogues'?dialogues():source==='tous'?[...exercises(),...dialogues()]:exercises();}
   // Grammaire : fiches dans leur ordre ; QCM tels quels ; exemples avec la position du passage ciblé.
   function sheets(){return [...(data.grammaire?.fiches||[])].sort((a,b)=>(a.ordre??0)-(b.ordre??0));}
   const lessonLink=src=>{const m=String(src||'').match(/^(N\d+)-([ST]\d+)$/);return m?{href:`#lecons/${m[1]}/${m[2]}`,ref:`Leçon ${lessonNumber(m[1])} · ${m[2]}`}:null;};
@@ -102,7 +107,7 @@ const AtelierView=(()=>{
     settings.atelierReview={...(settings.atelierReview||{}),[activity]:list};save();
   }
   // Tout le contenu de l’activité, sans périmètre : c’est là qu’on cherche les éléments à revoir.
-  function everything(p){return p.activity==='mots'?words(p.words):p.activity==='ecouter'?dialogues():p.activity==='grammaire'?grammarItems(p.grammar):exercises();}
+  function everything(p){return p.activity==='mots'?words(p.words):p.activity==='ecouter'?dialogues():p.activity==='grammaire'?grammarItems(p.grammar):translatable('tous');}
   function reviewItems(p=prefs()){const keys=new Set(reviewList(p.activity));return keys.size?everything(p).filter(x=>keys.has(reviewKey(x))):[];}
   function pool(p=prefs()){
     if(p.reviewOnly){const r=reviewItems(p);if(r.length)return r;}
@@ -114,7 +119,7 @@ const AtelierView=(()=>{
       return list.filter(x=>{const n=lessonNumber(x.lesson);return n>=b.lo&&n<=b.hi;});
     }
     const b=bounds(p);if(!b.ok)return [];
-    return (p.activity==='ecouter'?dialogues():exercises()).filter(x=>{const n=lessonNumber(x.lesson);return n>=b.lo&&n<=b.hi;});
+    return (p.activity==='ecouter'?dialogues():translatable(p.source)).filter(x=>{const n=lessonNumber(x.lesson);return n>=b.lo&&n<=b.hi;});
   }
   const spoken=t=>String(t).replace(/\s*\([^)]*\)/g,'').trim();
   function shuffle(list){const a=[...list];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
@@ -137,12 +142,12 @@ const AtelierView=(()=>{
     }else parts.push(lessonsText());
     if(p.activity==='grammaire')return [parts[0],GRAMMAR[p.grammar],sheetsLabel(p)].filter(Boolean).join(' · ');
     if(p.activity==='ecouter')parts.push(p.listen==='dictee'?'dictée':'compréhension');
-    else parts.push(p.direction==='fr-it'?'français → italien':'italien → français');
+    else{if(p.activity==='traduire')parts.splice(1,0,p.source==='dialogues'?'répliques des dialogues':p.source==='tous'?'exercices et dialogues':'phrases d’exercice');parts.push(p.direction==='fr-it'?'français → italien':'italien → français');}
     return parts.filter(Boolean).join(' · ');
   }
   function start(items,label){
     const p=prefs();
-    session={items,label:label||describe(p),activity:p.activity,direction:p.direction,listen:p.listen,grammar:p.grammar,index:0,heard:new Set(),choice:new Map(),tiles:new Map(),order:new Map(),typed:new Map(),revealed:new Set(),verdicts:new Map(),finished:false};
+    session={items,label:label||describe(p),activity:p.activity,direction:p.direction,listen:p.listen,grammar:p.grammar,index:0,heard:new Set(),choice:new Map(),tiles:new Map(),order:new Map(),typed:new Map(),revealed:new Set(),verdicts:new Map(),auto:new Map(),finished:false};
     editing=false;
   }
 
@@ -168,7 +173,7 @@ const AtelierView=(()=>{
   }
   // Panneau de choix : onglets de couleur par activité, puis un grand panneau de la même couleur,
   // en trois groupes (contenu, périmètre, séance) ; les choix courts sont des pastilles à cocher.
-  const SHORT={traduire:'Phrases d’exercice à traduire',mots:'Cartes à retourner',ecouter:'Répliques à l’oreille',grammaire:'QCM, trous, remise en ordre'};
+  const SHORT={traduire:'Exercices et dialogues à traduire',mots:'Cartes à retourner',ecouter:'Répliques à l’oreille',grammaire:'QCM, trous, remise en ordre'};
   function activityCards(p){
     return `<div class="atelier-tabs" role="radiogroup" aria-label="Activité">${ACTIVITIES.map(a=>`<label class="atelier-tab atelier-${a.id}"><input type="radio" name="atelier-activity" value="${a.id}" ${p.activity===a.id?'checked':''} ${a.ready?'':'disabled'}><span class="atelier-tab-title">${esc(a.title)}</span><span class="atelier-tab-text">${esc(SHORT[a.id]||a.text)}</span></label>`).join('')}</div>`;
   }
@@ -184,12 +189,12 @@ const AtelierView=(()=>{
   function settingsPanel(){
     const p=prefs(),mots=p.activity==='mots',listen=p.activity==='ecouter',gram=p.activity==='grammaire',w=WORDS[p.words],useLessons=(!mots||w.lessons)&&!gram;
     const b=useLessons&&!(p.reviewOnly&&reviewItems(p).length)?bounds(p):{ok:true},n=pool(p).length;
-    const unit=gram?(p.grammar==='qcm'?['question disponible','questions disponibles']:['phrase disponible','phrases disponibles']):mots?['carte disponible','cartes disponibles']:listen?['réplique disponible','répliques disponibles']:['phrase d’exercice disponible','phrases d’exercice disponibles'];
+    const unit=gram?(p.grammar==='qcm'?['question disponible','questions disponibles']:['phrase disponible','phrases disponibles']):mots?['carte disponible','cartes disponibles']:listen?['réplique disponible','répliques disponibles']:p.source==='dialogues'?['réplique disponible','répliques disponibles']:p.source==='tous'?['phrase disponible','phrases disponibles']:['phrase d’exercice disponible','phrases d’exercice disponibles'];
     const cats=mots&&w.categoryLabel?wordCategories(p.words):[];
-    const status=!b.ok?'La première leçon doit précéder la dernière.':n?`${n} ${unit[n>1?1:0]}${n<p.count?` : la séance en comptera ${n}`:''}.`:mots?'Aucune carte pour ces réglages.':gram?'Aucun exercice pour ces réglages.':listen?'Aucune réplique dans ces leçons.':'Aucune phrase d’exercice dans ces leçons.';
+    const status=!b.ok?'La première leçon doit précéder la dernière.':n?`${n} ${unit[n>1?1:0]}${n<p.count?` : la séance en comptera ${n}`:''}.`:mots?'Aucune carte pour ces réglages.':gram?'Aucun exercice pour ces réglages.':listen?'Aucune réplique dans ces leçons.':p.source==='exercices'?'Aucune phrase d’exercice dans ces leçons.':'Aucune phrase dans ces leçons.';
     let content='',scope='';
     if(p.activity==='traduire'){
-      content=`<p class="atelier-lead">Les 430 phrases d’exercice des leçons (« Esercizio 1 – Traducete »), avec leur traduction.</p>`+pills('atelier-direction','Sens',[['fr-it','Français → italien'],['it-fr','Italien → français']],p.direction);
+      content=pills('atelier-source','Phrases',Object.entries(SOURCES).map(([k,t])=>[k,t,pool({...p,source:k,reviewOnly:false}).length]),p.source,`<p class="atelier-hint">${p.source==='dialogues'?'Les 1 382 répliques des dialogues des leçons, avec leur traduction.':p.source==='tous'?'Les 430 phrases d’exercice et les 1 382 répliques des dialogues.':'Les 430 phrases d’exercice des leçons (« Esercizio 1 – Traducete »), avec leur traduction.'}</p>`)+pills('atelier-direction','Sens',[['fr-it','Français → italien'],['it-fr','Italien → français']],p.direction);
       scope=lessonsGroup(p);
     }else if(mots){
       content=pills('atelier-words','Collection',Object.entries(WORDS).map(([k,x])=>[k,x.title.replace(/\s*\(hors méthode\)/,''),pool({...p,words:k,wordCategory:''}).length]),p.words)
@@ -319,7 +324,7 @@ const AtelierView=(()=>{
         ${c?`<div class="atelier-compare">${c.same?`<p class="atelier-same">${dictee?'Tous tes mots correspondent à la réplique.':'Tous tes mots correspondent à la traduction de la leçon.'}</p>`:`<p><span class="atelier-compare-label">Ta réponse</span> <span lang="${dictee?'it':'fr'}">${marked(typed,c.typed,'atelier-extra')}</span></p><p><span class="atelier-compare-label">La leçon</span> <span lang="${dictee?'it':'fr'}">${marked(expected,c.expected,'atelier-missing')}</span></p><p class="atelier-hint">${dictee?'Surligné : les mots qui diffèrent (les accents comptent).':'Surligné : les mots qui diffèrent. Un autre sens bien formulé peut être juste aussi.'}</p>`}</div>`:''}
         ${item.note?`<p class="atelier-note">${esc(item.note)}</p>`:''}
         <p><a class="result-link" href="${esc(item.href)}">Voir dans la leçon ${lessonNumber(item.lesson)} · ${esc(item.line)}</a></p>
-        <div class="atelier-verdict" role="group" aria-label="Ton estimation">
+        ${dictee?autoNote(s,'J’avais compris'):''}<div class="atelier-verdict" role="group" aria-label="Ton estimation">
           <button type="button" data-atelier="known" aria-pressed="${verdict==='known'}">J’avais compris</button>
           <button type="button" data-atelier="review" aria-pressed="${verdict==='review'}">À revoir</button>
         </div>
@@ -374,7 +379,7 @@ const AtelierView=(()=>{
         if(item.kind==='trous'){const typed=s.typed.get(s.index)||'';const c=typed.trim()?compare(typed,item.target):null;
           if(c)check=`<div class="atelier-compare">${c.same?'<p class="atelier-same">Tous tes mots correspondent au passage.</p>':`<p><span class="atelier-compare-label">Ta réponse</span> <span lang="it">${marked(typed,c.typed,'atelier-extra')}</span></p><p><span class="atelier-compare-label">La leçon</span> <span lang="it">${marked(item.target,c.expected,'atelier-missing')}</span></p><p class="atelier-hint">Surligné : les mots qui diffèrent (les accents comptent).</p>`}</div>`;}
         answer=`<div class="atelier-answer">${item.kind==='ordre'?autoVerdict:''}<p class="eyebrow">La phrase de la leçon</p><p class="atelier-solution">${italian(item.it)}</p><p class="atelier-target">Le passage : <strong lang="it">${esc(item.target)}</strong></p>${check}${item.comment?`<p class="atelier-note">${esc(item.comment)}</p>`:''}${links}
-          ${item.kind==='trous'?`<div class="atelier-verdict" role="group" aria-label="Ton estimation"><button type="button" data-atelier="known" aria-pressed="${verdict==='known'}">Je savais</button><button type="button" data-atelier="review" aria-pressed="${verdict==='review'}">À revoir</button></div>`:''}</div>`;
+          ${item.kind==='trous'?`${autoNote(s,'Je savais')}<div class="atelier-verdict" role="group" aria-label="Ton estimation"><button type="button" data-atelier="known" aria-pressed="${verdict==='known'}">Je savais</button><button type="button" data-atelier="review" aria-pressed="${verdict==='review'}">À revoir</button></div>`:''}</div>`;
       }
     }
     return `<section class="panel atelier-question atelier-grammar atelier-grammaire" aria-labelledby="atelier-q-title">
@@ -452,6 +457,16 @@ const AtelierView=(()=>{
     let t=shuffle(item.words);for(let i=0;i<20&&t.join(' ')===item.words.join(' ');i++)t=shuffle(item.words);
     s.tiles.set(s.index,t);s.order.set(s.index,[]);
   }
+  // Dictée et phrases à trous : une seule réponse attendue (le texte de la leçon). Si une réponse a été tapée ou dictée,
+  // le site propose le verdict à la révélation (identique → réussi, sinon à revoir) ; les boutons permettent de le changer.
+  function autoJudge(){
+    const s=session,item=s.items[s.index],typed=(s.typed.get(s.index)||'').trim();
+    const expected=s.activity==='ecouter'&&s.listen==='dictee'?item.it:s.activity==='grammaire'&&item.kind==='trous'?item.target:null;
+    if(!expected||!typed||s.verdicts.has(s.index))return;
+    const v=compare(typed,expected).same?'known':'review';s.auto.set(s.index,v);judge(v);
+  }
+  const autoNote=(s,knownLabel)=>{const v=s.auto?.get(s.index);if(!v)return '';const changed=s.verdicts.get(s.index)!==v;
+    return `<p class="atelier-result atelier-auto ${s.verdicts.get(s.index)==='known'?'is-good':'is-bad'}">${changed?'Verdict changé par toi.':v==='known'?`✓ Réponse identique : compté « ${knownLabel} ».`:'✗ Des mots diffèrent : compté « À revoir ».'}${changed?'':` <span>${v==='known'?'Tu peux encore choisir « À revoir ».':`Si l’écart te paraît acceptable, choisis « ${knownLabel} ».`}</span>`}</p>`;};
   function judge(verdict){session.verdicts.set(session.index,verdict);remember(session.activity,session.items[session.index],verdict);}
   function act(action,arg){
     if(action==='clear-review'){const p=prefs();if(confirm('Vider la liste des éléments à revoir de cette activité ?')){settings.atelierReview={...(settings.atelierReview||{}),[p.activity]:[]};setPrefs({reviewOnly:false});update('#atelier-setup-title');}return;}
@@ -463,7 +478,7 @@ const AtelierView=(()=>{
     if(!session&&action!=='settings')return;
     if(action==='resume'){editing=false;update('#atelier-q-title');sayVisible();}
     if(action==='settings'){storeTyped();editing=true;update('#atelier-setup-title');}
-    if(action==='reveal'){storeTyped();session.revealed.add(session.index);update('[data-atelier="known"]');sayVisible(true);}
+    if(action==='reveal'){storeTyped();session.revealed.add(session.index);autoJudge();update('[data-atelier="known"]');sayVisible(true);}
     if(action==='known'||action==='review'){judge(action);go(1);}
     if(action==='choose'&&!session.revealed.has(session.index)){const item=session.items[session.index];session.choice.set(session.index,arg);session.revealed.add(session.index);judge(arg===item.q.bonne_reponse?'known':'review');update('.atelier-result');sayVisible(true);}
     if((action==='tile'||action==='untile'||action==='untile-all')&&!session.revealed.has(session.index)){
@@ -489,7 +504,7 @@ const AtelierView=(()=>{
       if(t.id==='atelier-autoplay'){setPrefs({autoplay:t.checked});return;}
       if(t.id==='atelier-review-only'){setPrefs({reviewOnly:t.checked});update('#atelier-review-only');return;}
       if(t.name==='atelier-activity'){setPrefs({activity:t.value});update(`input[name="atelier-activity"][value="${t.value}"]`);return;}
-      const map={'atelier-mode':'mode','atelier-from':'from','atelier-to':'to','atelier-count':'count','atelier-direction':'direction','atelier-words':'words','atelier-word-category':'wordCategory','atelier-listen':'listen','atelier-grammar':'grammar','atelier-sheets':'sheets','atelier-sheet':'sheets'};
+      const map={'atelier-mode':'mode','atelier-from':'from','atelier-to':'to','atelier-count':'count','atelier-direction':'direction','atelier-source':'source','atelier-words':'words','atelier-word-category':'wordCategory','atelier-listen':'listen','atelier-grammar':'grammar','atelier-sheets':'sheets','atelier-sheet':'sheets'};
       const key=t.type==='radio'?t.name:t.id;
       if(!map[key])return;
       const value=['from','to','count'].includes(map[key])?Number(t.value):t.value;
@@ -499,5 +514,16 @@ const AtelierView=(()=>{
     document.addEventListener('keydown',e=>{if(e.target.id==='atelier-typed'&&e.key==='Enter'&&(e.metaKey||e.ctrlKey)){e.preventDefault();act('reveal');}});
   }
 
-  return {render,afterRender,_test:{reviewList,reviewItems,exercises,dialogues,grammarItems,words,wordCategories,pool,bounds,compare,prefs,act,get session(){return session;},set session(v){session=v;}}};
+  // Toutes les listes « À revoir », résolues en éléments lisibles (Réglages → Mes données).
+  function reviewEntries(){
+    const pools={traduire:()=>translatable('tous'),ecouter:()=>dialogues(),mots:()=>Object.keys(WORDS).flatMap(k=>words(k)),grammaire:()=>Object.keys(GRAMMAR).flatMap(k=>grammarItems(k))};
+    const out={};
+    for(const [activity,all] of Object.entries(pools)){
+      const keys=reviewList(activity);if(!keys.length){out[activity]=[];continue;}
+      const byKey=new Map(all().map(x=>[reviewKey(x),x]));
+      out[activity]=keys.map(k=>byKey.get(k)).filter(Boolean).map(x=>({it:x.it,fr:x.fr,href:x.href,ref:x.kind==='qcm'?`QCM · ${x.sheetTitle}`:x.kind?`${GRAMMAR[x.kind]} · ${x.ref}`:x.ref}));
+    }
+    return out;
+  }
+  return {render,afterRender,reviewEntries,_test:{reviewList,reviewItems,exercises,dialogues,translatable,grammarItems,words,wordCategories,pool,bounds,compare,prefs,act,get session(){return session;},set session(v){session=v;}}};
 })();

@@ -37,9 +37,47 @@
     many(d.recent, 'recherche récente', 'recherches récentes'),
   ].join(' · ');
 
+  // Le détail, à la demande : une section repliée par type de données.
+  const esc = t => String(t ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const open = new Set(); // sections ouvertes, gardées pendant la visite
+  function section(id, title, count, body) {
+    return `<details class="set-data-sec" data-sec="${id}" ${open.has(id) ? 'open' : ''}><summary><span>${title}</span><span class="set-data-count">${count.toLocaleString('fr-FR')}</span></summary><div class="set-data-body">${body}</div></details>`;
+  }
+  function favoritesHTML() {
+    let list = [];
+    try { list = CarnetShell.favoriteDocs(); } catch { return '<p class="set-note">Liste disponible une fois le carnet chargé.</p>'; }
+    if (!list.length) return '<p class="set-note">Aucun favori : utilise les étoiles ☆ du carnet.</p>';
+    return `<ul class="set-data-items">${list.map(f => `<li><a href="${esc(f.href)}"><small>${esc(f.source)}</small><span>${esc(f.title)}</span></a></li>`).join('')}</ul>`;
+  }
+  function reviewHTML() {
+    let all = null;
+    try { all = AtelierView.reviewEntries(); } catch { return '<p class="set-note">Liste disponible une fois le carnet chargé.</p>'; }
+    const groups = ACTIVITIES.map(([id, label]) => [label, all[id] || []]).filter(([, l]) => l.length);
+    if (!groups.length) return '<p class="set-note">Rien à revoir : dans l’Atelier, « À revoir » ajoute un élément à cette liste.</p>';
+    return groups.map(([label, list]) => `<p class="set-data-group">${esc(label)} <span>${list.length}</span></p><ul class="set-data-items">${list.map(x => `<li><a href="${esc(x.href)}"><small>${esc(x.ref)}</small><span lang="it">${esc(x.it)}</span><em lang="fr">${esc(x.fr)}</em></a></li>`).join('')}</ul>`).join('')
+      + '<p class="set-note">Pour les travailler : Atelier → l’activité → « Seulement mes éléments à revoir ».</p>';
+  }
+  function recentHTML(stored) {
+    const list = parse(stored['italiano-search-recent'], []);
+    if (!Array.isArray(list) || !list.length) return '<p class="set-note">Aucune recherche récente.</p>';
+    return `<div class="set-data-chips">${list.filter(x => typeof x === 'string').map(x => `<button type="button" class="set-data-chip" data-set-search="${esc(x)}">${esc(x)}</button>`).join('')}</div><p class="set-note">Touche une recherche pour la relancer.</p>`;
+  }
+  // Ce qui est choisi, rappelé sur la ligne de chaque accordéon replié.
+  function summaries(d) {
+    const label = sel => box.querySelector(sel)?.closest('label')?.querySelector('span')?.textContent?.trim() || '';
+    const size = box.querySelector('input[name="italianSize"]:checked')?.nextElementSibling?.getAttribute('aria-label') || '';
+    $s('#set-size-sum').textContent = size ? `Taille ${size.toLowerCase()}` : '';
+    const v = $s('#voice'), voice = v?.value ? v.selectedOptions[0]?.textContent : 'Automatique';
+    $s('#set-voice-sum').textContent = [voice, label('input[name="rate"]:checked'), label('input[name="gap"]:checked')].filter(Boolean).join(' · ');
+    $s('#set-data-sum').textContent = summaryText(d);
+    $s('#set-clean-sum').textContent = 'Effacer, remettre à zéro';
+  }
   function refresh() {
-    const d = describe(read());
-    $s('#set-data-summary').textContent = summaryText(d);
+    const stored = read(), d = describe(stored);
+    summaries(d);
+    $s('#set-data-lists').innerHTML = section('favoris', '☆ Favoris', d.favorites, favoritesHTML())
+      + section('revoir', '↻ À revoir (Atelier)', d.reviewTotal, reviewHTML())
+      + section('recherches', '🔍 Recherches récentes', d.recent, recentHTML(stored));
     $s('#set-clear-recent').disabled = !d.recent;
   }
 
@@ -97,7 +135,20 @@
     location.reload();
   }
 
+  box.addEventListener('change', () => summaries(describe(read())));
+  // Accordéons : repliés ou ouverts selon ton dernier choix pendant la visite (Taille et Voix repliées au départ).
+  box.addEventListener('toggle', e => { const acc = e.target.closest?.('.set-acc'); if (acc && e.target === acc) sessionStorage.setItem('italiano-set-acc', JSON.stringify([...box.querySelectorAll('.set-acc[open]')].map(x => x.dataset.acc))); }, true);
+  try { const keep = JSON.parse(sessionStorage.getItem('italiano-set-acc')); if (Array.isArray(keep)) box.querySelectorAll('.set-acc').forEach(x => { x.open = keep.includes(x.dataset.acc); }); } catch {}
+  box.addEventListener('toggle', e => { const sec = e.target.closest?.('.set-data-sec'); if (sec) sec.open ? open.add(sec.dataset.sec) : open.delete(sec.dataset.sec); }, true);
   box.addEventListener('click', e => {
+    // Un lien vers le carnet ferme les Réglages ; une recherche récente se relance dans la loupe.
+    if (e.target.closest('.set-data-items a')) { box.close(); return; }
+    const again = e.target.closest('[data-set-search]');
+    if (again) {
+      box.close();
+      try { CarnetShell.openSearch(); const q = document.querySelector('#corpus-query'); q.value = again.dataset.setSearch; q.dispatchEvent(new Event('input', { bubbles: true })); } catch {}
+      return;
+    }
     const id = e.target.closest('button')?.id;
     if (id === 'set-backup') backup();
     if (id === 'set-restore') { cancel(); $s('#set-restore-file').click(); }
