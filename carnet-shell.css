@@ -36,9 +36,9 @@ body.hide-italian .italian-audio:not(.it-shown){font-size:0!important;line-heigh
 
 /* Clin d’œil (clic sur l’icône) : illustration en plein écran sur téléphone, centrée sur ordinateur. */
 .brand .seal{cursor:zoom-in}
-dialog.clin-doeil{padding:0;border:0;border-radius:18px;background:#fbf6ee;height:94dvh;width:auto;aspect-ratio:941/1672;max-width:94vw;max-height:none;overflow:hidden;cursor:zoom-out}
-dialog.clin-doeil::backdrop{background:#343c38cc}
-dialog.clin-doeil img{display:block;width:100%;height:100%;object-fit:contain}
+dialog.clin-doeil{padding:0;border:0;border-radius:18px;background:#fbf6ee;height:94dvh;width:auto;aspect-ratio:480/840;max-width:94vw;max-height:none;overflow:hidden}
+dialog.clin-doeil::backdrop{background:#343c38cc;cursor:zoom-out}
+dialog.clin-doeil video{display:block;width:100%;height:100%;object-fit:contain;background:#fbf6ee;cursor:pointer}
 .clin-doeil-close{position:absolute;top:10px;right:10px;width:44px;height:44px;padding:0;border-radius:50%;background:#fffc;font-size:20px;line-height:1}
 @media(max-width:760px){
   dialog.clin-doeil{width:100vw;height:100dvh;aspect-ratio:auto;max-width:none;max-height:none;margin:0;border-radius:0}

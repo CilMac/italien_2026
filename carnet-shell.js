@@ -178,9 +178,19 @@ const CarnetShell=(()=>{
  return {openSearch,openSaved,closeCommands,capture:()=>({searchOpen:dialog.open,savedOpen:!saved.hidden,searchState:state(),searchScroll:dialog.scrollTop,savedScroll:saved.scrollTop}),restore:s=>{if(s?.searchOpen){const st=s.searchState;if(st){q('query').value=st.query||'';tab=st.tab||'tout';browseSpec=st.browse||null;refine={...st.refine};from=st.from||'1';to=st.to||'100';chapter=st.chapter||'';onlyFav=!!st.favorites;shown=st.shown||PAGE;nearOpen=!!st.nearOpen;}openSearch();dialog.scrollTop=s.searchScroll;}if(s?.savedOpen){openSaved();saved.scrollTop=s.savedScroll;}}};
 })();
 window.CarnetShell=CarnetShell;
-// Clin d’œil : un clic sur l’icône (et non sur le nom) ouvre l’illustration de Plume et Pierrette ; un clic n’importe où, ✕ ou Échap la ferment.
-document.addEventListener('click',e=>{
-  const box=document.getElementById('clin-doeil');if(!box)return;
-  if(e.target.closest('.brand .seal')){e.preventDefault();if(!box.open)box.showModal();return;}
-  if(box.open&&box.contains(e.target))box.close();
-});
+// Clin d’œil : un clic sur l’icône (et non sur le nom) ouvre l’animation de Plume et Pierrette (3 décembre 2026,
+// vidéo de CilMac à la place de l’illustration fixe, qui reste l’image d’attente) et la lance aussitôt, avec le son :
+// le clic de l’utilisateur l’autorise. Si le navigateur refuse quand même le son, elle part sans le son.
+// Un clic sur la vidéo la met en pause, la reprend ou la relance à la fin ; ✕, Échap ou un clic à côté ferment et remettent au début.
+(()=>{
+  const box=document.getElementById('clin-doeil'),video=box?.querySelector('video');
+  if(!box||!video)return;
+  const start=()=>{video.muted=false;const p=video.play();if(p?.catch)p.catch(()=>{video.muted=true;video.play().catch(()=>{});});};
+  box.addEventListener('close',()=>{video.pause();video.currentTime=0;});
+  document.addEventListener('click',e=>{
+    if(e.target.closest('.brand .seal')){e.preventDefault();if(!box.open){box.showModal();video.currentTime=0;start();}return;}
+    if(!box.open)return;
+    if(e.target===video){video.paused?start():video.pause();return;}
+    if(e.target.closest('.clin-doeil-close')||e.target===box){video.pause();box.close();}
+  });
+})();
