@@ -324,3 +324,20 @@ dialog#settings{width:min(520px,94vw);max-height:92dvh;padding:20px 24px 24px;ba
 .guide-chapter-head h1{margin:0;min-width:0}
 .guide-part-pill{flex:none;padding:4px 14px;border-radius:999px;background:#f4e9d2;border:1px solid #e0cfa6;color:#6a6131;font-size:14px;font-weight:600;letter-spacing:.3px}
 @media(max-width:600px){.intro.guide-chapter-head{display:flex;margin:10px 0 14px}.guide-part-pill{padding:3px 10px;font-size:13px;letter-spacing:0}}
+
+/* Boutons retour (3 décembre 2026, demande de CilMac) : un seul style, une pastille pleine dans la couleur foncée
+   du groupe où l'on retourne (Méthode, Guide, Expressions ; outils pour la recherche et les favoris). */
+.return-pill{--rp:#3f5a3a}
+.return-pill.rp-guide{--rp:#6a6131}
+.return-pill.rp-expressions{--rp:#665683}
+.return-pill.rp-outils{--rp:#3f6577}
+a.return-pill,button.return-pill,#context-return a.return-pill,.sr-browse-head button.return-pill{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:5px 18px 5px 6px;border:0;border-radius:999px;background:var(--rp);color:#fff;font:600 15px/1.2 system-ui,-apple-system,sans-serif;text-decoration:none;box-shadow:0 1px 3px rgba(40,40,30,.18);cursor:pointer;transition:filter .15s,transform .15s}
+.return-pill .rp-arrow,.guide-breadcrumb .return-pill span{color:inherit}
+.return-pill .rp-arrow{display:inline-flex;align-items:center;justify-content:center;flex:none;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.22);font-size:18px;line-height:1}
+.return-pill:hover{filter:brightness(1.15);color:#fff}
+.return-pill:active{transform:translateY(1px)}
+.return-pill:focus-visible{outline:3px solid var(--rp);outline-offset:3px}
+.grammar-breadcrumb{align-items:center}
+.expressions-tools>.return-pill{align-self:center}
+@media(max-width:760px){a.return-pill,button.return-pill,#context-return a.return-pill,.navigation-dock #context-return a.return-pill,.sr-browse-head button.return-pill{min-height:40px;font-size:14px;padding:4px 14px 4px 5px;gap:8px}.return-pill .rp-arrow{width:30px;height:30px;font-size:16px}}
+@media(prefers-reduced-motion:reduce){.return-pill{transition:none}}

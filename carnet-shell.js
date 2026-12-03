@@ -76,7 +76,7 @@ const CarnetShell=(()=>{
  }
  function browseView(){
   const list=CarnetSearch.browse({...browseSpec,favorites:onlyFav}),label=CarnetSearch.sources[browseSpec.source];
-  let html=`<div class="sr-browse-head"><button type="button" data-search-unbrowse>← ${esc(label)}</button><h3>${esc(browseLabel(browseSpec))} <span class="count">${list.length}</span></h3></div>`;
+  let html=`<div class="sr-browse-head"><button type="button" class="return-pill rp-outils" data-search-unbrowse><span class="rp-arrow" aria-hidden="true">←</span>${esc(label)}</button><h3>${esc(browseLabel(browseSpec))} <span class="count">${list.length}</span></h3></div>`;
   html+=list.slice(0,shown).map(d=>row({d,field:d.fields[0]||{i:0}})).join('')||'<p class="corpus-none">Aucune entrée ici avec ces filtres.</p>';
   if(list.length>shown)html+=`<button type="button" class="sr-more" data-search-more>Afficher ${Math.min(PAGE,list.length-shown)} de plus (${(list.length-shown).toLocaleString('fr-FR')} restants)</button>`;
   return html;
