@@ -313,3 +313,14 @@ dialog#settings{width:min(520px,94vw);max-height:92dvh;padding:20px 24px 24px;ba
 .filters-body{display:grid;gap:10px;padding:12px}
 .filters-body select{width:100%;max-width:100%}
 .filters-body>label,.filters-body>button{justify-self:start}
+
+/* Chapitre du Guide (3 décembre 2026, idée de CilMac) : la partie en pastille dorée, couleur du Guide ;
+   le surtitre « Guide · partie » au-dessus du titre est supprimé (une ligne de gagnée). */
+/* Retouche (Mac, « que de place perdue ») : la pastille passe sur la ligne du titre ; la ligne « Retour au sommaire »
+   disparaît entièrement quand le lien fait doublon avec le retour du haut. */
+.guide-breadcrumb[hidden]{display:none}
+.guide-breadcrumb{margin:14px 0 4px}
+.intro.guide-chapter-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;margin:14px 0 16px}
+.guide-chapter-head h1{margin:0;min-width:0}
+.guide-part-pill{flex:none;padding:4px 14px;border-radius:999px;background:#f4e9d2;border:1px solid #e0cfa6;color:#6a6131;font-size:14px;font-weight:600;letter-spacing:.3px}
+@media(max-width:600px){.intro.guide-chapter-head{display:flex;margin:10px 0 14px}.guide-part-pill{padding:3px 10px;font-size:13px;letter-spacing:0}}
