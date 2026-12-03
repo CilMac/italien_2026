@@ -173,3 +173,53 @@ dialog.clin-doeil video{display:block;width:100%;height:100%;object-fit:contain;
 /* Toutes les formes : de quelle entrée du Dictionnaire viennent les formes ajoutées. */
 .sr-forms-note{display:block;margin-top:3px;font-size:13px;color:#52664d}
 .sr-forms-note strong{font-weight:600}
+/* Réglages, refaits de zéro le 3 décembre 2026 (demande de CilMac, sans le modèle japonais) :
+   taille du texte avec aperçu italien + français, puis voix, vitesse, pause et un essai qui fait entendre les trois. */
+dialog#settings{width:min(520px,94vw);max-height:92dvh;padding:20px 24px 24px;background:#fbfaf6}
+#settings .settings-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
+#settings .settings-head h2{margin:0;font-size:26px}
+#settings .settings-head .close{float:none;margin:0;width:42px;height:42px;padding:0;border-radius:50%}
+#settings label{margin:0}
+.set-block{padding:16px 0 4px}.set-block+.set-block{border-top:1px solid var(--line);margin-top:14px}
+.set-block h3{margin:0 0 12px;font-size:17px}
+.set-note{margin:8px 0 0;font-size:13px;line-height:1.45;color:var(--muted)}
+/* Taille : quatre « A » de taille croissante ; la vraie case radio reste là, masquée. */
+.set-sizes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.set-size{cursor:pointer}
+#settings .set-size input,#settings .set-seg input{position:absolute;opacity:0;pointer-events:none}
+.set-size span{display:flex;align-items:flex-end;justify-content:center;height:52px;padding-bottom:8px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font-family:Georgia,serif;line-height:1;color:#4c5a4a;transition:background .15s,border-color .15s}
+.set-size:hover span{border-color:#91a583}
+.set-size input:checked+span{background:#e2ebdf;border-color:#5d8a57;color:#2f4a2c;box-shadow:inset 0 0 0 1px #5d8a57}
+.set-size input:focus-visible+span,.set-seg input:focus-visible+span{outline:3px solid #698794;outline-offset:2px}
+.set-sample{margin-top:12px;padding:12px 16px;border-radius:12px;background:var(--surface);border:1px solid var(--line)}
+.set-sample p{margin:0;font-family:Georgia,serif;overflow-wrap:anywhere}
+.set-sample-it{font-size:var(--italian-size,24px);line-height:1.45;color:#304831}
+.set-sample-fr{font-size:calc(var(--italian-size,24px) * .875);line-height:1.5;color:#63695f}
+/* Voix */
+#settings #voice{display:block;width:100%;max-width:none;margin:0;min-height:44px;border-radius:10px;border-color:#cbd0c4}
+.set-line{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;margin-top:14px}
+.set-line>span{font-weight:600}
+.set-seg{display:inline-flex;padding:3px;border-radius:12px;background:#eceee6;border:1px solid var(--line)}
+.set-seg label{cursor:pointer}
+.set-seg span{display:block;min-width:58px;padding:7px 13px;border-radius:9px;text-align:center;font-size:15px;color:#4c5a4a;white-space:nowrap}
+.set-seg label:hover span{color:#2f3c2e}
+.set-seg input:checked+span{background:var(--surface);color:#2f3c2e;font-weight:600;box-shadow:0 1px 3px #343c3826}
+#set-try{display:block;width:100%;margin-top:18px;min-height:46px;border-radius:12px;background:var(--blue);border-color:#c7d8e3;font-weight:600;color:#33505e}
+#set-try:hover{background:#d4e4ee;border-color:#9fbccd}
+#set-try .set-try-stop,#set-try[aria-pressed=true] .set-try-play{display:none}
+#set-try[aria-pressed=true] .set-try-stop{display:inline}
+#set-try[aria-pressed=true]{background:#f3e6df;border-color:#e2c6b8;color:#6a4535}
+@media(max-width:520px){dialog#settings{padding:14px 16px 18px}.set-line{display:grid;grid-template-columns:minmax(0,1fr);gap:6px}.set-seg{display:flex}.set-seg label{flex:1}.set-seg span{min-width:0;padding:8px 6px}}
+/* Réglages · Mes données et Nettoyage */
+.set-data-summary{margin:0;font-weight:600;color:#3e4a3c}
+.set-data-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.set-data-actions button{min-height:42px;padding:8px 14px;border-radius:12px;background:var(--surface)}
+.set-data-actions button:disabled{opacity:.45}
+#settings .set-danger{color:#8a3b2b;border-color:#e2c6b8}
+#settings .set-danger:hover{background:#f6e7e0;border-color:#c99a87}
+.set-confirm{margin-top:14px;padding:14px 16px;border-radius:12px;background:#fbefe9;border:1px solid #e2c6b8}
+.set-confirm p{margin:0;font-size:15px;line-height:1.5}
+#settings #set-confirm-yes{background:#8a3b2b;border-color:#8a3b2b;color:#fff;font-weight:600}
+#settings #set-confirm-yes:hover{background:#73301f}
+.set-data-status:not(:empty){margin:12px 0 0;font-size:14px;color:#3f5a3a}
+@media(max-width:520px){.set-data-actions button{flex:1 1 100%}}

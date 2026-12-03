@@ -14,6 +14,7 @@ const LessonAudio = (() => {
       pause.setAttribute('aria-label', label);
       pause.title = label;
     }
+    document.querySelector('#set-try')?.setAttribute('aria-pressed', String(active));
     const status = document.querySelector('#lesson-audio-status');
     if (status) status.textContent = active ? `${paused ? 'En pause' : 'Écoute'} · ${index + 1} / ${queue.length}` : '';
     document.querySelectorAll('.lesson-card.is-playing').forEach(el => el.classList.remove('is-playing'));
