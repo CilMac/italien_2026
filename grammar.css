@@ -15,6 +15,7 @@
 
 .grammar-table-detail{max-width:1050px;margin:auto}.grammar-table-detail .panel{margin:18px 0}
 .grammar-breadcrumb{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;margin-top:20px}
+nav.grammar-breadcrumb{max-width:none;margin-left:0;margin-right:0;padding:0;border-bottom:0;overflow:visible;gap:16px}
 .demo-actions{display:flex;justify-content:flex-end;margin-top:-12px}
 .grammar-introduction{font-size:17px;line-height:1.7;margin:12px 0 22px;padding:14px 18px;background:#f0edf5;border-left:3px solid #b5a6c3;border-radius:0 10px 10px 0;overflow-wrap:anywhere}
 .grammar-sheet .grammar-synthesis{padding:16px 20px}.grammar-summary-scroll{overflow-x:auto}

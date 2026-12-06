@@ -130,9 +130,9 @@ const LessonView = (() => {
         <label for="lesson-select">Leçon</label><span class="lesson-pick"><span class="lesson-pick-label" aria-hidden="true">${s.range ? 'Plage de leçons…' : `Leçon ${s.current.id.slice(1)} — ${esc(s.current.fr)}`}</span><select id="lesson-select"><option value="plage" ${s.range ? 'selected' : ''}>Plage de leçons…</option>${options(s.range ? '' : s.current.id)}</select></span>
         <button data-go-lesson="${lessons[index+1]?.id || ''}" ${s.range || index===lessons.length-1 ? 'disabled' : ''} aria-label="Leçon suivante">→</button></div>
         ${s.range ? `<div class="lesson-range"><label>De <select id="lesson-from" aria-label="Première leçon">${options('N'+s.low)}</select></label><label>à <select id="lesson-to" aria-label="Dernière leçon">${options('N'+s.high)}</select></label></div>` : ''}
-        <button class="speak" id="play-lesson">▶ Écouter ${s.range ? 'la sélection' : 'la leçon'}</button><span class="muted">${count} phrases${s.range ? ` · leçons ${s.low} à ${s.high}` : ''}</span>
+        <span class="lesson-play"><button class="speak" id="play-lesson">▶ Écouter ${s.range ? 'la sélection' : 'la leçon'}</button><span class="muted">${count} phrases${s.range ? ` · leçons ${s.low} à ${s.high}` : ''}</span></span>
         <label for="lesson-display">Affichage <select id="lesson-display"><option value="normal" ${display==='normal'?'selected':''}>Normal</option><option value="compact" ${display==='compact'?'selected':''}>Compact · sans décorticage</option><option value="list" ${display==='list'?'selected':''}>Liste compressée · toutes les phrases</option></select></label>
-        <div class="lesson-shortcuts">${s.range ? `<a data-lesson-dictionary href="#dictionnaire/${dictionaryPath}">Vocabulaire →</a><a href="#atelier" data-atelier-lesson="plage" data-lesson-n="${s.low}-${s.high}">Atelier →</a>` : '<button type="button" class="lesson-to-aside" data-lesson-aside>S’entraîner ↓</button>'}</div>
+        <div class="lesson-shortcuts">${s.range ? `<a data-lesson-dictionary href="#dictionnaire/${dictionaryPath}">Vocabulaire →</a><a href="#atelier" data-atelier-lesson="plage" data-lesson-n="${s.low}-${s.high}">Atelier →</a>` : '<button type="button" class="lesson-to-aside" data-lesson-aside>S’entraîner sur cette leçon <span aria-hidden="true">↓</span></button>'}</div>
       </div></div>
       <div class="lesson-layout ${s.range?'lesson-selection':''} ${display==='compact'?'lesson-compact':''} ${display==='list'?'lesson-list':''}"><div class="stack">${s.selected.map(l => `${s.range ? `<h2 class="lesson-list-heading"><a href="#lecons/${l.id}">Leçon ${l.id.slice(1)} — ${esc(l.fr)}</a></h2>` : ''}${[titleRecord(l),...l.rows].map(r => phrase(r,display)).join('')}`).join('')}</div>
       ${s.range ? '' : aside(s)}</div>`;
@@ -151,7 +151,7 @@ const LessonView = (() => {
   document.addEventListener('click', e => {
     const go = e.target.closest('[data-go-lesson]');
     if (go?.dataset.goLesson) location.hash = 'lecons/' + go.dataset.goLesson;
-    if (e.target.closest('[data-lesson-aside]')) { const a = document.querySelector('.lesson-aside'); a?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); a?.focus({ preventScroll: true }); }
+    if (e.target.closest('[data-lesson-aside]')) { const a = document.querySelector('.lesson-aside'); if (a) { a.focus({ preventScroll: true }); window.scrollTo({ top: Math.max(0, a.getBoundingClientRect().top + window.scrollY - 84), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); } }
     if (e.target.closest('#play-lesson')) LessonAudio.play(selectedRows.map(r => ({text:r.it,ref:`${r.lesson}-${r.line||r.id.split('-').at(-1)}`})));
     if (e.target.closest('#pause-audio')) LessonAudio.togglePause();
     if (!window.ContextNavigation && e.target.closest('[data-lesson-dictionary]')) {

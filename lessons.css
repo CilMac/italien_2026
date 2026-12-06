@@ -12,6 +12,7 @@
 .lesson-commands{margin:0 0 22px}
 .lesson-commands>summary{display:none}
 .lesson-toolbar{gap:10px;margin:0;align-items:center}
+.lesson-play{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap}
 .lesson-toolbar label{display:flex;align-items:center;gap:8px;max-width:100%;min-width:0}
 .lesson-toolbar select{background:#fff;border-radius:10px;padding:9px 12px;min-height:44px;min-width:0}
 .lesson-selector{display:flex;align-items:center;gap:8px;min-width:0;max-width:100%}
@@ -138,7 +139,9 @@
 .lesson-aside a.aside-example{display:block;margin:4px 0 0;padding-left:18px;position:relative;font-size:15px;color:#52664d;text-decoration:none;font-style:italic}
 .lesson-aside a.aside-example::before{content:"↳";position:absolute;left:0;font-style:normal;color:var(--muted)}
 .lesson-aside a.aside-example:hover span{text-decoration:underline;text-underline-offset:3px}
-.lesson-shortcuts .lesson-to-aside{background:none;border:0;padding:0;min-height:0;font:inherit;font-size:14px;color:#415f66;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.lesson-shortcuts .lesson-to-aside{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;background:#e4ede0;border:1px solid #b9c9b1;color:#3f5a3a;font:inherit;font-size:15px;font-weight:600;cursor:pointer;box-shadow:0 1px 2px #343c3814}
+.lesson-shortcuts .lesson-to-aside:hover{background:#d9e6d3;border-color:#91a583}
+.lesson-shortcuts .lesson-to-aside span{font-size:16px}
 @media(min-width:901px){.lesson-shortcuts .lesson-to-aside{display:none}}
 .lesson-aside{scroll-margin-top:84px}
 
