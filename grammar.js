@@ -97,12 +97,17 @@ const GrammarView=(()=>{
   function render(id){if(id==='prepositions'&&prepositions)return renderPrepositions();if(id==='francais'&&comparison)return renderFrench();const f=sheets.find(s=>s.id===id);return f?renderSheet(f):renderIndex();}
   function afterRender(){if(route().tab!=='grammaire')return;const f=sheets.find(s=>s.id===route().id);if(f)renderPractice(f);}
 
-  // Fiches liées à une leçon : références explicites (exemples cités), sans détection automatique.
-  function lessonLinks(lessonId){
-    const related=sheets.map(card=>{const example=card.exemples.find(e=>e.source.startsWith(lessonId+'-'));return card.lecons.includes(lessonId)?{card,line:example?.source.split('-')[1]||null}:null;}).filter(Boolean);
-    const link=item=>`<div class="lesson-grammar-link"><a href="#grammaire/${esc(item.card.id)}">${esc(item.card.titre)} →</a>${item.line?`<a class="grammar-evidence" href="#lecons/${esc(lessonId)}/${esc(item.line)}">Repérer dans la phrase ${esc(item.line)} ↗</a>`:''}</div>`;
-    if(!related.length)return '<p class="muted">Aucune correspondance repérée parmi les fiches actuelles.</p><a href="#grammaire">Parcourir les fiches de grammaire →</a>';
-    return related.slice(0,4).map(link).join('')+(related.length>4?`<details><summary>${related.length-4} autres points de grammaire</summary>${related.slice(4).map(link).join('')}</details>`:'');
+  // Fiches liées à une leçon (6 décembre 2026, demande de CilMac) : toutes, sans accordéon, dans l'ordre où le point
+  // apparaît dans la leçon ; sous chaque fiche, les exemples tirés de cette leçon, en italien, qui renvoient à leur phrase.
+  // Références explicites des fiches seulement (leçons et exemples cités), sans détection automatique.
+  function lessonLinks(lessonId,order=[]){
+    const pos=line=>{const i=order.indexOf(line);return i<0?1e6:i;};
+    const related=sheets.filter(card=>card.lecons.includes(lessonId)||card.exemples.some(e=>e.source.startsWith(lessonId+'-'))).map(card=>{
+      const seen=new Set(),ex=card.exemples.filter(e=>e.source.startsWith(lessonId+'-')).map(e=>({line:e.source.split('-')[1],it:e.cible?.it||e.it})).filter(x=>x.it&&!seen.has(x.line+x.it)&&seen.add(x.line+x.it)).sort((x,y)=>pos(x.line)-pos(y.line));
+      return {card,ex,first:ex.length?pos(ex[0].line):1e7};
+    }).sort((x,y)=>x.first-y.first||x.card.ordre-y.card.ordre);
+    if(!related.length)return '<p class="muted">Aucune fiche ne cite encore cette leçon.</p><a class="aside-link" href="#grammaire">Parcourir les fiches de grammaire →</a>';
+    return `<ul class="aside-grammar">${related.map(({card,ex})=>`<li><a class="aside-sheet" href="#grammaire/${esc(card.id)}">${esc(card.titre)}</a>${ex.map(x=>`<a class="aside-example" href="#lecons/${esc(lessonId)}/${esc(x.line)}" title="Voir la phrase dans la leçon"><span lang="it">${esc(x.it)}</span></a>`).join('')}</li>`).join('')}</ul>`;
   }
 
   // Enregistrements pour les favoris et la recherche.

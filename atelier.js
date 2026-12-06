@@ -38,7 +38,7 @@ const AtelierView=(()=>{
 
   const lessonNumber=id=>Number(String(id).replace(/^N/,''));
   function prefs(){
-    const p={activity:'traduire',mode:'upto',from:1,to:10,count:10,direction:'fr-it',source:'exercices',words:'vocabulaire',wordCategory:'',autoplay:true,listen:'dictee',grammar:'qcm',sheets:'all',reviewOnly:false,...(settings.atelier||{})};
+    const p={activity:'traduire',mode:'upto',from:1,to:10,count:10,direction:'fr-it',source:'exercices',words:'vocabulaire',wordCategory:'',autoplay:true,listen:'dictee',grammar:'qcm',sheets:'all',grammarAllLessons:true,reviewOnly:false,...(settings.atelier||{})};
     if(!COUNTS.includes(Number(p.count)))p.count=10;
     if(!WORDS[p.words])p.words='vocabulaire';
     if(!LISTEN[p.listen])p.listen='dictee';
@@ -62,12 +62,12 @@ const AtelierView=(()=>{
   function translatable(source){return source==='dialogues'?dialogues():source==='tous'?[...exercises(),...dialogues()]:exercises();}
   // Grammaire : fiches dans leur ordre ; QCM tels quels ; exemples avec la position du passage ciblé.
   function sheets(){return [...(data.grammaire?.fiches||[])].sort((a,b)=>(a.ordre??0)-(b.ordre??0));}
-  const lessonLink=src=>{const m=String(src||'').match(/^(N\d+)-([ST]\d+)$/);return m?{href:`#lecons/${m[1]}/${m[2]}`,ref:`Leçon ${lessonNumber(m[1])} · ${m[2]}`}:null;};
+  const lessonLink=src=>{const m=String(src||'').match(/^(N\d+)-([ST]\d+)$/);return m?{lesson:m[1],href:`#lecons/${m[1]}/${m[2]}`,ref:`Leçon ${lessonNumber(m[1])} · ${m[2]}`}:null;};
   function grammarItems(kind){
     const out=[];
     for(const f of sheets()){
       const base={sheet:f.id,family:f.famille,sheetTitle:f.titre,sheetHref:`#grammaire/${f.id}`};
-      if(kind==='qcm'){(f.exercices||[]).forEach((q,i)=>{const good=q.options.find(o=>o.id===q.bonne_reponse);if(good)out.push({...base,id:`${f.id}-q${i+1}`,kind,q,it:good.it,fr:q.consigne,href:base.sheetHref,ref:`Grammaire · ${f.titre}`});});continue;}
+      if(kind==='qcm'){(f.exercices||[]).forEach((q,i)=>{const good=q.options.find(o=>o.id===q.bonne_reponse);if(good)out.push({...base,id:`${f.id}-q${i+1}`,kind,q,lessons:f.lecons||[],it:good.it,fr:q.consigne,href:base.sheetHref,ref:`Grammaire · ${f.titre}`});});continue;}
       (f.exemples||[]).forEach((e,i)=>{
         const target=e.cible?.it||'',start=String(e.it).toLowerCase().indexOf(target.toLowerCase()),link=lessonLink(e.source);
         if(!target||start<0||!link)return;
@@ -111,7 +111,12 @@ const AtelierView=(()=>{
   function reviewItems(p=prefs()){const keys=new Set(reviewList(p.activity));return keys.size?everything(p).filter(x=>keys.has(reviewKey(x))):[];}
   function pool(p=prefs()){
     if(p.reviewOnly){const r=reviewItems(p);if(r.length)return r;}
-    if(p.activity==='grammaire')return sheetFilter(grammarItems(p.grammar),p);
+    if(p.activity==='grammaire'){
+      const list=sheetFilter(grammarItems(p.grammar),p);if(p.grammarAllLessons!==false)return list;
+      // Leçons choisies : trous et remise en ordre d'après la leçon de leur exemple ; QCM d'après les leçons que cite la fiche.
+      const b=bounds(p);if(!b.ok)return [];const inB=id=>{const n=lessonNumber(id);return n>=b.lo&&n<=b.hi;};
+      return list.filter(x=>x.lessons?x.lessons.some(inB):inB(x.lesson));
+    }
     if(p.activity==='mots'){
       const w=WORDS[p.words],list=words(p.words).filter(x=>!p.wordCategory||x.category===p.wordCategory);
       if(!w.lessons)return list;
@@ -140,7 +145,7 @@ const AtelierView=(()=>{
       if(p.wordCategory)parts.push(`${w.categoryLabel.toLowerCase()} : ${p.wordCategory}`);
       if(w.lessons)parts.push(lessonsText());
     }else parts.push(lessonsText());
-    if(p.activity==='grammaire')return [parts[0],GRAMMAR[p.grammar],sheetsLabel(p)].filter(Boolean).join(' · ');
+    if(p.activity==='grammaire')return [parts[0],GRAMMAR[p.grammar],sheetsLabel(p),p.grammarAllLessons===false?lessonsText():''].filter(Boolean).join(' · ');
     if(p.activity==='ecouter')parts.push(p.listen==='dictee'?'dictée':'compréhension');
     else{if(p.activity==='traduire')parts.splice(1,0,p.source==='dialogues'?'répliques des dialogues':p.source==='tous'?'exercices et dialogues':'phrases d’exercice');parts.push(p.direction==='fr-it'?'français → italien':'italien → français');}
     return parts.filter(Boolean).join(' · ');
@@ -202,13 +207,13 @@ const AtelierView=(()=>{
       d.querySelector('.atelier-acc-sum').textContent=parts.filter(Boolean).join(' · ');
     });
   }
-  function lessonsGroup(p){
+  function lessonsGroup(p,before=''){
     const b=bounds(p);
-    return pills('atelier-mode','Leçons',[['one','Une seule'],['upto','De la 1re à…'],['range','Une plage']],p.mode,
+    return before+pills('atelier-mode','Leçons',[['one','Une seule'],['upto','De la 1re à…'],['range','Une plage']],p.mode,
       `<div class="atelier-lesson-selects">${p.mode!=='upto'?`<label>${p.mode==='one'?'Leçon':'De'} <select id="atelier-from">${lessonOptions(p.from)}</select></label>`:''}${p.mode!=='one'?`<label>${p.mode==='upto'?'Jusqu’à':'À'} <select id="atelier-to">${lessonOptions(p.to)}</select></label>`:''}</div>${b.ok?'':'<p class="atelier-available is-error">La première leçon doit précéder la dernière.</p>'}`);
   }
   function settingsPanel(){
-    const p=prefs(),mots=p.activity==='mots',listen=p.activity==='ecouter',gram=p.activity==='grammaire',w=WORDS[p.words],useLessons=(!mots||w.lessons)&&!gram;
+    const p=prefs(),mots=p.activity==='mots',listen=p.activity==='ecouter',gram=p.activity==='grammaire',w=WORDS[p.words],useLessons=(!mots||w.lessons)&&(!gram||p.grammarAllLessons===false);
     const b=useLessons&&!(p.reviewOnly&&reviewItems(p).length)?bounds(p):{ok:true},n=pool(p).length;
     const unit=gram?(p.grammar==='qcm'?['question disponible','questions disponibles']:['phrase disponible','phrases disponibles']):mots?['carte disponible','cartes disponibles']:listen?['réplique disponible','répliques disponibles']:p.source==='dialogues'?['réplique disponible','répliques disponibles']:p.source==='tous'?['phrase disponible','phrases disponibles']:['phrase d’exercice disponible','phrases d’exercice disponibles'];
     const cats=mots&&w.categoryLabel?wordCategories(p.words):[];
@@ -216,15 +221,12 @@ const AtelierView=(()=>{
     let content='',scope='';
     if(p.activity==='traduire'){
       content=pills('atelier-source','Phrases',Object.entries(SOURCES).map(([k,t])=>[k,t,pool({...p,source:k,reviewOnly:false}).length]),p.source,`<p class="atelier-hint">${p.source==='dialogues'?'Les 1 382 répliques des dialogues des leçons, avec leur traduction.':p.source==='tous'?'Les 430 phrases d’exercice et les 1 382 répliques des dialogues.':'Les 430 phrases d’exercice des leçons (« Esercizio 1 – Traducete »), avec leur traduction.'}</p>`)+pills('atelier-direction','Sens',[['fr-it','Français → italien'],['it-fr','Italien → français']],p.direction);
-      scope=lessonsGroup(p);
     }else if(mots){
       content=pills('atelier-words','Collection',Object.entries(WORDS).map(([k,x])=>[k,x.title.replace(/\s*\(hors méthode\)/,''),pool({...p,words:k,wordCategory:''}).length]),p.words)
         +(cats.length?`<label class="atelier-select">${w.categoryLabel} <select id="atelier-word-category"><option value="">Toutes</option>${cats.map(c=>`<option value="${esc(c)}" ${p.wordCategory===c?'selected':''}>${esc(c)}</option>`).join('')}</select></label>`:'')
         +pills('atelier-direction','Sens',[['fr-it','Français → italien'],['it-fr','Italien → français']],p.direction);
-      scope=w.lessons?lessonsGroup(p):'<p class="atelier-hint">Collection hors méthode : le choix des leçons ne s’applique pas, choisis plutôt une catégorie.</p>';
     }else if(listen){
       content=pills('atelier-listen','Exercice',[['dictee','Dictée'],['sens','Compréhension']],p.listen,`<p class="atelier-hint">${p.listen==='dictee'?'Tu écris l’italien que tu entends.':'Tu donnes le sens en français de ce que tu entends.'}</p>`);
-      scope=lessonsGroup(p);
     }else{
       const fam=p.sheets==='all'?'':p.sheets.startsWith('fam:')?p.sheets.slice(4):(sheets().find(f=>f.id===p.sheets)||{}).famille||'';
       content=pills('atelier-grammar','Exercice',Object.entries(GRAMMAR).map(([k,t])=>[k,t,pool({...p,grammar:k}).length]),p.grammar);
@@ -234,16 +236,24 @@ const AtelierView=(()=>{
     }
     const nReview=reviewItems({...p,reviewOnly:true}).length,useReview=p.reviewOnly&&nReview>0;
     const reviewBox=nReview?`<div class="atelier-review-option"><label class="atelier-check"><input type="checkbox" id="atelier-review-only" ${useReview?'checked':''}> Seulement mes éléments à revoir <span class="atelier-review-count">${nReview}</span></label><button type="button" class="atelier-link-button" data-atelier="clear-review">Vider la liste</button></div>`:'';
-    if(useReview)scope=`<p class="atelier-hint">Tu travailles tes ${nReview} élément${nReview>1?'s':''} à revoir${gram?' de cet exercice':mots?' de cette collection':''}, toutes ${gram?'fiches':'leçons'} confondues : ce choix ne s’applique pas.</p>`;
+    const reviewHint=`<p class="atelier-hint">Tu travailles tes ${nReview} élément${nReview>1?'s':''} à revoir${gram?' de cet exercice':mots?' de cette collection':''}, toutes ${gram?'fiches et toutes leçons':'leçons'} confondues : ce choix ne s’applique pas.</p>`;
+    if(useReview&&gram)scope=reviewHint;
+    // Bandeau Leçons commun aux quatre activités (6 décembre 2026, demande de CilMac), sous le choix de l'activité.
+    const allBox=gram?`<label class="atelier-check atelier-all-lessons"><input type="checkbox" id="atelier-gram-all" ${p.grammarAllLessons!==false?'checked':''}> Toutes les leçons</label>`:'';
+    const band=useReview?`<div class="atelier-band-off"><strong>Leçons</strong>${reviewHint}</div>`
+      :mots&&!w.lessons?'<div class="atelier-band-off"><strong>Leçons</strong><p class="atelier-hint">Collection hors méthode : le choix des leçons ne s’applique pas, choisis plutôt une catégorie.</p></div>'
+      :gram&&p.grammarAllLessons!==false?`<div class="atelier-band-off"><strong>Leçons</strong>${allBox}<p class="atelier-hint">Décoche pour ne garder que les exercices liés à certaines leçons.</p></div>`
+      :lessonsGroup(p)+(gram?allBox+(p.grammar==='qcm'?'<p class="atelier-hint">QCM : questions des fiches que citent ces leçons (filtre approximatif, les questions ne viennent pas d’une phrase de leçon).</p>':''):'');
     const session_=`${reviewBox}<div class="atelier-session-row">${pills('atelier-count','Nombre de questions',COUNTS.map(c=>[c,String(c)]),p.count)}
       <label class="atelier-check"><input type="checkbox" id="atelier-autoplay" ${p.autoplay?'checked':''}> ${listen?'Lancer l’écoute à chaque réplique':'Lire l’italien automatiquement'}</label></div>`;
     return `<section class="panel atelier-setup is-${p.activity}" aria-labelledby="atelier-setup-title">
       <h2 id="atelier-setup-title" tabindex="-1">Que veux-tu travailler ?</h2>
       ${activityCards(p)}
+      <section class="atelier-lessons-band" aria-label="Leçons">${band}</section>
       <div class="atelier-config">
         <div class="atelier-groups">
-          ${group('contenu','Contenu',content,mots||gram)}
-          ${group('perimetre',gram?'Fiches':'Périmètre',scope,gram)}
+          ${group('contenu','Contenu',content,true)}
+          ${gram?group('perimetre','Fiches',scope,true):''}
           ${group('seance','Séance',session_,true)}
         </div>
         <div class="atelier-launch">
@@ -519,11 +529,19 @@ const AtelierView=(()=>{
     if(action==='again-review'){const items=session.items.filter((_,i)=>session.verdicts.get(i)==='review');if(items.length){start(shuffle(items),`${session.label.replace(/ · reprise des éléments à revoir$/,'')} · reprise des éléments à revoir`);update('#atelier-q-title');sayVisible();}}
   }
 
+  // Encart des Leçons (6 décembre 2026, demande de CilMac) : boutons qui ouvrent l'Atelier réglé sur une seule leçon.
+  const LESSON_PRESET={traduire:{activity:'traduire',source:'exercices'},mots:{activity:'mots',words:'vocabulaire',wordCategory:''},ecouter:{activity:'ecouter'}};
+  const lessonPreset=(kind,n)=>({...LESSON_PRESET[kind],mode:'one',from:n,to:n,reviewOnly:false});
+  function lessonCount(kind,n){return LESSON_PRESET[kind]?pool({...prefs(),...lessonPreset(kind,n)}).length:0;}
   if(typeof document!=='undefined'){
+    document.addEventListener('click',e=>{const a=e.target.closest?.('[data-atelier-lesson]');if(!a)return;const k=a.dataset.atelierLesson;
+      if(k==='plage'){const [lo,hi]=String(a.dataset.lessonN).split('-').map(Number);session=null;editing=false;setPrefs({mode:'range',from:lo,to:hi,reviewOnly:false});return;}
+      if(!LESSON_PRESET[k])return;session=null;editing=false;setPrefs(lessonPreset(k,Number(a.dataset.lessonN)));});
     document.addEventListener('click',e=>{const b=e.target.closest('[data-atelier]');if(!b||!b.closest('.atelier'))return;e.preventDefault();act(b.dataset.atelier,b.dataset.arg);});
     document.addEventListener('change',e=>{
       const t=e.target;if(!t.closest?.('.atelier'))return;
       if(t.id==='atelier-autoplay'){setPrefs({autoplay:t.checked});return;}
+      if(t.id==='atelier-gram-all'){setPrefs({grammarAllLessons:t.checked});update('#atelier-gram-all');return;}
       if(t.id==='atelier-review-only'){setPrefs({reviewOnly:t.checked});update('#atelier-review-only');return;}
       if(t.name==='atelier-activity'){setPrefs({activity:t.value});update(`input[name="atelier-activity"][value="${t.value}"]`);return;}
       const map={'atelier-mode':'mode','atelier-from':'from','atelier-to':'to','atelier-count':'count','atelier-direction':'direction','atelier-source':'source','atelier-words':'words','atelier-word-category':'wordCategory','atelier-listen':'listen','atelier-grammar':'grammar','atelier-sheets':'sheets','atelier-sheet':'sheets'};
@@ -548,5 +566,5 @@ const AtelierView=(()=>{
     }
     return out;
   }
-  return {render,afterRender,reviewEntries,_test:{reviewList,reviewItems,exercises,dialogues,translatable,grammarItems,words,wordCategories,pool,bounds,compare,prefs,act,get session(){return session;},set session(v){session=v;}}};
+  return {render,afterRender,reviewEntries,lessonCount,_test:{reviewList,reviewItems,exercises,dialogues,translatable,grammarItems,words,wordCategories,pool,bounds,compare,prefs,act,get session(){return session;},set session(v){session=v;}}};
 })();

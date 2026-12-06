@@ -17,9 +17,11 @@ const ContextNavigation=(()=>{
     if(tab==='expressions'&&(detail||id&&!['methode','quotidien','familier'].includes(id)))return 'Retour à l’expression';
     return ({lecons:'Retour à la leçon',dictionnaire:'Retour au dictionnaire',guide:'Retour au guide',expressions:'Retour aux expressions',grammaire:'Retour à la grammaire',favoris:'Retour aux favoris',recherche:'Retour à la recherche',atelier:'Retour à l’atelier'})[tab]||'Retour';}
   function capture(link){
-    const panel=link.closest('#corpus-search')?'Retour à la recherche':link.closest('#saved')?'Retour aux favoris':'';
+    const panel=link.closest('#corpus-search')?'Retour à la recherche':link.closest('#saved')?'Retour aux favoris':link.closest('#settings')?'Retour aux réglages':'';
+    // Réglages · Mes données (6 décembre 2026, demande de CilMac) : le retour rouvre les Réglages à la même position.
+    const box=link.closest('#settings');
     return {hash:hash(),label:panel||where(),group:panel?'outils':GROUP[route().tab]||'methode',scroll:scrollY,focus:link.getAttribute('href'),lesson:settings.lesson,
-      panels:window.CarnetShell?.capture(),globals:{search,page,category,favoritesOnly},dictionary:DictionaryView.captureState(),expressions:ExpressionView.captureState(),guide:GuideView.captureState(),
+      panels:window.CarnetShell?.capture(),settingsPanel:box?{scroll:box.scrollTop}:null,globals:{search,page,category,favoritesOnly},dictionary:DictionaryView.captureState(),expressions:ExpressionView.captureState(),guide:GuideView.captureState(),
       details:[...document.querySelectorAll('#main details')].map((el,index)=>({index,open:el.open})),
       scrolls:[...document.querySelectorAll('#main .table-wrap')].map((el,index)=>({index,left:el.scrollLeft,top:el.scrollTop}))};
   }
@@ -27,8 +29,8 @@ const ContextNavigation=(()=>{
     const link=e.target.closest('a[href^="#"]');if(!link||e.button!==0||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey||e.defaultPrevented)return;
     const destination=link.getAttribute('href');if(!/^#(lecons|dictionnaire|guide|expressions|favoris|recherche|grammaire|atelier)(\/|$)/.test(destination)||destination===hash())return;
     const ancestor=trail.findLastIndex(item=>item.hash===destination);
-    if(link.hasAttribute('data-context-back')||ancestor>=0&&link.closest('#main,#corpus-search,#saved'))pending={destination,restore:ancestor};
-    else if(link.closest('#main,#corpus-search,#saved'))pending={destination,source:capture(link)};
+    if(link.hasAttribute('data-context-back')||ancestor>=0&&link.closest('#main,#corpus-search,#saved,#settings'))pending={destination,restore:ancestor};
+    else if(link.closest('#main,#corpus-search,#saved,#settings'))pending={destination,source:capture(link)};
     else{trail.length=0;pending=null;update();}
   },true);
   function handle(){
@@ -48,6 +50,7 @@ const ContextNavigation=(()=>{
       const details=[...document.querySelectorAll('#main details')];for(const item of saved.details)if(details[item.index])details[item.index].open=item.open;
       const scrolls=[...document.querySelectorAll('#main .table-wrap')];for(const item of saved.scrolls)if(scrolls[item.index]){scrolls[item.index].scrollLeft=item.left;scrolls[item.index].scrollTop=item.top;}
       [...document.querySelectorAll('#main a')].find(a=>a.getAttribute('href')===saved.focus)?.focus({preventScroll:true});window.scrollTo(0,saved.scroll);window.CarnetShell?.restore(saved.panels);
+      if(saved.settingsPanel){const box=document.querySelector('#settings');document.querySelector('[data-action="display"]')?.click();if(box)requestAnimationFrame(()=>{box.scrollTop=saved.settingsPanel.scroll;});}
     }));return true;
   }
   return {handle,update,sync};

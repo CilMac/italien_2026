@@ -117,3 +117,36 @@
   .lesson-selector .lesson-pick select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
   .lesson-pick:has(select:focus-visible) .lesson-pick-label{outline:3px solid #698794;outline-offset:2px}
 }
+
+/* Encart à côté de la leçon (6 décembre 2026, demande de CilMac) : s'entraîner, mots et expressions, grammaire. */
+.lesson-aside h3{font-size:16px;margin:22px 0 10px}
+.lesson-aside h3:first-child{margin-top:0}
+.lesson-aside .aside-practices{display:grid;gap:8px}
+.lesson-aside a.aside-practice,.lesson-aside a.aside-link{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0;min-height:44px;padding:8px 12px 8px 14px;border-radius:12px;text-decoration:none;font-size:15px;font-weight:600}
+.lesson-aside a.aside-practice{--act:#e4ede0;--act-strong:#52664d;background:var(--act);border:1px solid color-mix(in srgb,var(--act-strong) 24%,#fff);color:var(--act-strong);box-shadow:inset 5px 0 0 var(--act-strong)}
+/* Mêmes couleurs que les activités de l'Atelier (atelier.css). */
+.lesson-aside a.aside-practice.is-mots{--act:#deebf2;--act-strong:#3f6577}
+.lesson-aside a.aside-practice.is-ecouter{--act:#ebe4f3;--act-strong:#665683}
+.lesson-aside a.aside-link{background:#fbfaf6;border:1px solid var(--line);color:#415f66;margin-top:8px}
+.lesson-aside a.aside-practice:hover,.lesson-aside a.aside-link:hover{filter:brightness(.97)}
+.lesson-aside .aside-count{flex:none;font-size:13px;font-weight:500;padding:2px 9px;border-radius:999px;background:#fff;color:inherit;border:1px solid currentColor;opacity:.85}
+.lesson-aside .aside-grammar{list-style:none;margin:0;padding:0}
+.lesson-aside .aside-grammar li{margin:0;padding:10px 0;border-top:1px solid var(--line)}
+.lesson-aside .aside-grammar li:first-child{border-top:0;padding-top:2px}
+.lesson-aside a.aside-sheet{display:block;margin:0 0 4px;font-size:15px;font-weight:600;color:#3f5a3a;text-decoration:none}
+.lesson-aside a.aside-sheet:hover{text-decoration:underline}
+.lesson-aside a.aside-example{display:block;margin:4px 0 0;padding-left:18px;position:relative;font-size:15px;color:#52664d;text-decoration:none;font-style:italic}
+.lesson-aside a.aside-example::before{content:"↳";position:absolute;left:0;font-style:normal;color:var(--muted)}
+.lesson-aside a.aside-example:hover span{text-decoration:underline;text-underline-offset:3px}
+.lesson-shortcuts .lesson-to-aside{background:none;border:0;padding:0;min-height:0;font:inherit;font-size:14px;color:#415f66;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+@media(min-width:901px){.lesson-shortcuts .lesson-to-aside{display:none}}
+.lesson-aside{scroll-margin-top:84px}
+
+/* Liens « aller voir » de l'encart (6 décembre 2026, demande de CilMac) : même teinte sable pour les deux (même fonction),
+   couleur qu'aucune rubrique n'utilise ; sans la bande de gauche réservée aux boutons d'entraînement ; la pastille passe à la ligne si la place manque. */
+.lesson-aside a.aside-link{background:#efe7d8;border-color:#d9cbb1;color:#5b4a33}
+.lesson-aside a.aside-practice,.lesson-aside a.aside-link{flex-wrap:wrap;row-gap:6px}
+.lesson-aside a.aside-practice>span:first-child,.lesson-aside a.aside-link>span:first-child{flex:1 1 auto;min-width:0}
+.lesson-aside a.aside-link,.lesson-aside a.aside-practice{gap:8px;padding-right:10px}
+.lesson-aside .aside-count{font-size:12.5px;padding:2px 8px}
+.lesson-aside a.aside-link{font-size:14.5px;padding-left:12px}

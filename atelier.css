@@ -277,3 +277,19 @@ mark.atelier-missing{background:#f5e8bb}
   .atelier-summary>.atelier-context{margin:0 -16px 16px;padding:2px 16px 10px}
   .atelier-review-block .atelier-review-list{padding:0 12px}
 }
+
+/* Bandeau Leçons commun aux quatre activités (6 décembre 2026, demande de CilMac). */
+.atelier-lessons-band{margin:16px 0 4px;padding:14px 18px;border:1px solid var(--act-line);border-radius:14px;background:var(--act-soft,#f4f7f2)}
+.atelier-lessons-band .atelier-field{margin:0;display:block}
+.atelier-lessons-band .atelier-field legend,.atelier-band-off>strong{float:left;margin:0 16px 0 0;padding-top:9px;font:600 17px/1.2 Georgia,serif;color:var(--act-strong)}
+.atelier-lessons-band .atelier-pills{display:inline-flex;flex-wrap:wrap;gap:8px}
+.atelier-lessons-band .atelier-lesson-selects{display:inline-flex;margin:0 0 0 14px;vertical-align:top;flex-wrap:nowrap;gap:10px}
+.atelier-lessons-band .atelier-lesson-selects label{flex-direction:row;align-items:center;gap:8px;flex:0 1 auto}
+.atelier-lessons-band .atelier-lesson-selects select{max-width:340px}
+.atelier-lessons-band .atelier-available.is-error{clear:both;margin:10px 0 0}
+.atelier-band-off{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px}
+.atelier-band-off>strong{float:none;padding:0}
+.atelier-band-off .atelier-hint{margin:0;flex:1 1 260px}
+.atelier-lessons-band .atelier-all-lessons{margin:0}
+.atelier-lessons-band>.atelier-all-lessons,.atelier-lessons-band>.atelier-hint{display:flex;clear:both;margin:12px 0 0}
+@media(max-width:900px){.atelier-lessons-band .atelier-field legend{float:none;display:block;padding:0;margin:0 0 8px}.atelier-lessons-band .atelier-lesson-selects{display:flex;margin:10px 0 0;flex-wrap:wrap}.atelier-lessons-band .atelier-lesson-selects label{flex:1 1 100%}.atelier-lessons-band .atelier-lesson-selects select{max-width:none;flex:1;min-width:0}}

@@ -127,6 +127,7 @@ const ExpressionView=(()=>{
         document.querySelector('#expression-results .expression-grid')?.classList.toggle('expression-compact',compact());
         const button=document.querySelector('#expression-compact');button.setAttribute('aria-checked',String(compact()));button.querySelector('span').textContent=compact()?'ON':'OFF';
       }
+      {const a=e.target.closest('[data-expression-lesson]');if(a)Object.assign(state,{query:'',lesson:a.dataset.expressionLesson,favorites:false});}
       if(e.target.closest('#expression-reset')){if(collection()!=='methode')Object.assign(view(),{query:'',category:'',favorites:false});else Object.assign(state,{query:'',lesson:'',favorites:false});document.querySelector('#main').innerHTML=render();document.querySelector('#expression-search').focus();}
       const link=e.target.closest('[data-expression-source]');
       if(!window.ContextNavigation&&link&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){returnState={origin:location.hash,destination:link.getAttribute('href'),scroll:scrollY,open:[...document.querySelectorAll('.expression-context[open]')].map(d=>d.closest('article').id)};}
@@ -144,5 +145,7 @@ const ExpressionView=(()=>{
       window.scrollTo(0,returnState.scroll);returnState=null;
     }
   }
-  return {captureState:()=>({...state,familiar:{...extraState.familier},quotidien:{...extraState.quotidien}}),restoreState:s=>{if(!s)return;const {familiar,quotidien,...rest}=s;Object.assign(state,rest);if(familiar)Object.assign(extraState.familier,familiar);if(quotidien)Object.assign(extraState.quotidien,quotidien);},render,refresh,afterRender,card,rows,familiarRows,quotidienRows,familiarRecords,quotidienRecords,validate};
+  // Encart des Leçons (6 décembre 2026) : nombre d'expressions de la méthode d'une leçon, et lien qui ouvre la liste filtrée.
+  const lessonCount=id=>items().filter(r=>r.lesson===id).length;
+  return {lessonCount,captureState:()=>({...state,familiar:{...extraState.familier},quotidien:{...extraState.quotidien}}),restoreState:s=>{if(!s)return;const {familiar,quotidien,...rest}=s;Object.assign(state,rest);if(familiar)Object.assign(extraState.familier,familiar);if(quotidien)Object.assign(extraState.quotidien,quotidien);},render,refresh,afterRender,card,rows,familiarRows,quotidienRows,familiarRecords,quotidienRecords,validate};
 })();

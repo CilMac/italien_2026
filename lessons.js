@@ -124,7 +124,6 @@ const LessonView = (() => {
     const dictionaryPath = s.range ? `plage/N${s.low}-N${s.high}` : s.current.id;
     selectedRows = s.selected.flatMap(l => [titleRecord(l), ...l.rows]);
     const count = s.selected.reduce((sum, l) => sum + l.rows.length, 0);
-    const notes = s.current.rows.filter(r => r.note);
     return intro('Leçons', 'Retrouve les dialogues, une phrase après l’autre.', 'ÉCOUTER · LIRE · RÉPÉTER', false, 'lecons') + `
       <div class="lesson-commands"><div class="toolbar lesson-toolbar">
         <div class="lesson-selector"><button data-go-lesson="${lessons[index-1]?.id || ''}" ${s.range || index===0 ? 'disabled' : ''} aria-label="Leçon précédente">←</button>
@@ -133,10 +132,10 @@ const LessonView = (() => {
         ${s.range ? `<div class="lesson-range"><label>De <select id="lesson-from" aria-label="Première leçon">${options('N'+s.low)}</select></label><label>à <select id="lesson-to" aria-label="Dernière leçon">${options('N'+s.high)}</select></label></div>` : ''}
         <button class="speak" id="play-lesson">▶ Écouter ${s.range ? 'la sélection' : 'la leçon'}</button><span class="muted">${count} phrases${s.range ? ` · leçons ${s.low} à ${s.high}` : ''}</span>
         <label for="lesson-display">Affichage <select id="lesson-display"><option value="normal" ${display==='normal'?'selected':''}>Normal</option><option value="compact" ${display==='compact'?'selected':''}>Compact · sans décorticage</option><option value="list" ${display==='list'?'selected':''}>Liste compressée · toutes les phrases</option></select></label>
-        <div class="lesson-shortcuts"><a data-lesson-dictionary href="#dictionnaire/${dictionaryPath}">Vocabulaire →</a><a href="#atelier">Atelier →</a></div>
+        <div class="lesson-shortcuts">${s.range ? `<a data-lesson-dictionary href="#dictionnaire/${dictionaryPath}">Vocabulaire →</a><a href="#atelier" data-atelier-lesson="plage" data-lesson-n="${s.low}-${s.high}">Atelier →</a>` : '<button type="button" class="lesson-to-aside" data-lesson-aside>S’entraîner ↓</button>'}</div>
       </div></div>
       <div class="lesson-layout ${s.range?'lesson-selection':''} ${display==='compact'?'lesson-compact':''} ${display==='list'?'lesson-list':''}"><div class="stack">${s.selected.map(l => `${s.range ? `<h2 class="lesson-list-heading"><a href="#lecons/${l.id}">Leçon ${l.id.slice(1)} — ${esc(l.fr)}</a></h2>` : ''}${[titleRecord(l),...l.rows].map(r => phrase(r,display)).join('')}`).join('')}</div>
-      ${s.range ? '' : `<aside class="panel lesson-aside" aria-label="Autour de la leçon" tabindex="0"><p class="eyebrow">AUTOUR DE LA LEÇON</p><h3>Pratiquer</h3><a data-lesson-dictionary href="#dictionnaire/${s.current.id}">Voir le vocabulaire de cette leçon →</a><a href="#atelier">Traduire les phrases d’exercice dans l’Atelier →</a><h3>À comprendre dans cette leçon</h3>${notes.length ? notes.map(r=>`<details><summary>${s.current.id} · ${r.id.split('-').at(-1)}</summary><p>${esc(r.note)}</p><a href="#lecons/${s.current.id}/${r.id.split('-').at(-1)}">Repérer dans la phrase →</a></details>`).join('') : '<p class="muted">Aucune note pédagogique fournie pour cette leçon.</p>'}<h3>Grammaire à retrouver</h3>${GrammarView.lessonLinks(s.current.id)}<p class="muted">Écoute, puis répète à voix haute. La pause entre les phrases se règle dans les réglages.</p></aside>`}</div>`;
+      ${s.range ? '' : aside(s)}</div>`;
   }
 
   function afterRender() {
@@ -152,6 +151,7 @@ const LessonView = (() => {
   document.addEventListener('click', e => {
     const go = e.target.closest('[data-go-lesson]');
     if (go?.dataset.goLesson) location.hash = 'lecons/' + go.dataset.goLesson;
+    if (e.target.closest('[data-lesson-aside]')) { const a = document.querySelector('.lesson-aside'); a?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); a?.focus({ preventScroll: true }); }
     if (e.target.closest('#play-lesson')) LessonAudio.play(selectedRows.map(r => ({text:r.it,ref:`${r.lesson}-${r.line||r.id.split('-').at(-1)}`})));
     if (e.target.closest('#pause-audio')) LessonAudio.togglePause();
     if (!window.ContextNavigation && e.target.closest('[data-lesson-dictionary]')) {
@@ -197,6 +197,27 @@ const LessonView = (() => {
     const low=Number(bounds[0]?.slice(1)),high=Number((bounds[1]||bounds[0])?.slice(1));
     if(!Number.isFinite(low)||!Number.isFinite(high))return items;
     return items.filter(r=>(r.source?.match(/\bN\d+/g)||[]).some(n=>Number(n.slice(1))>=Math.min(low,high)&&Number(n.slice(1))<=Math.max(low,high)));
+  }
+
+  // Encart à côté de la leçon (refait le 6 décembre 2026 à la demande de CilMac) : s'entraîner sur cette leçon seule
+  // dans l'Atelier, son vocabulaire et ses expressions, puis ses fiches de grammaire avec leurs exemples tirés de la leçon.
+  function aside(s) {
+    const id = s.current.id, n = Number(id.slice(1)), plural = (c, w) => `${c} ${w}${c > 1 ? 's' : ''}`;
+    const at = (kind, label, unit) => {
+      const c = typeof AtelierView !== 'undefined' && AtelierView.lessonCount ? AtelierView.lessonCount(kind, n) : 0;
+      return c ? `<a class="aside-practice is-${kind}" href="#atelier" data-atelier-lesson="${kind}" data-lesson-n="${n}"><span>${label}</span><span class="aside-count">${plural(c, unit)}</span></a>` : '';
+    };
+    const practice = at('traduire', 'Traduire', 'phrase') + at('mots', 'Mots', 'carte') + at('ecouter', 'Écouter', 'réplique');
+    const words = typeof records !== 'undefined' ? records.filter(r => r.type === 'dictionnaire' && (r.source?.match(/\bN\d+/g) || []).includes(id)).length : 0;
+    const expr = typeof ExpressionView !== 'undefined' && ExpressionView.lessonCount ? ExpressionView.lessonCount(id) : 0;
+    const order = s.current.rows.map(r => r.id.split('-').at(-1));
+    return `<aside class="panel lesson-aside" aria-label="Avec cette leçon" tabindex="0">
+      ${practice ? `<h3>S’entraîner sur cette leçon</h3><div class="aside-practices">${practice}</div>` : ''}
+      ${words || expr ? '<h3>Mots et expressions</h3>' : ''}
+      ${words ? `<a class="aside-link is-methode" data-lesson-dictionary href="#dictionnaire/${id}"><span>Vocabulaire</span><span class="aside-count">${plural(words, 'mot')}</span></a>` : ''}
+      ${expr ? `<a class="aside-link is-expressions" data-expression-lesson="${id}" href="#expressions"><span>Expressions</span><span class="aside-count">${plural(expr, 'expression')}</span></a>` : ''}
+      <h3>La grammaire de la leçon</h3>${GrammarView.lessonLinks(id, order)}
+    </aside>`;
   }
 
   function returnLink() {
