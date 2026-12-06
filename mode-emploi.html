@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f3eb">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Italiano — mode d’emploi</title>
+<script>
+// Affichée dans l’onglet « Mode d’emploi » de la fenêtre Infos du carnet (cadre) : sans bouton retour, en-tête ni lien « Sous le capot ».
+try { if (window.top !== window.self) document.documentElement.classList.add('embed'); } catch (_) { document.documentElement.classList.add('embed'); }
+</script>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+.screen-only{display:none}
+@media screen{
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.55 -apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#343c38;background:#f6f3eb}
+.screen-only{display:flex}
+.screen-bar{position:sticky;top:0;z-index:5;max-width:1040px;margin:0 auto;padding:12px 20px;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;background:#f6f3ebf2;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.return-pill{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:6px 18px 6px 7px;border-radius:999px;background:#3f5a3a;color:#fff;font-weight:600;font-size:15px;text-decoration:none;box-shadow:0 2px 6px #343c3826}
+.return-pill .rp-arrow{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#ffffff2e;font-size:17px;line-height:1}
+.pdf-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 16px;border-radius:999px;background:#efe7d8;border:1px solid #d9cbb1;color:#5b4a33;font-weight:600;font-size:15px;text-decoration:none}
+.return-pill:hover,.pdf-btn:hover{filter:brightness(1.06)}
+.return-pill:focus-visible,.pdf-btn:focus-visible,a:focus-visible{outline:3px solid #698794;outline-offset:3px}
+.page{max-width:1040px;margin:0 auto;padding:8px 20px 28px;display:flex;flex-direction:column;gap:30px}
+.page+.page{padding-top:0}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:normal;margin:0;color:#2f3a33}
+h1{font-size:34px;line-height:1.15}
+h2{font-size:25px;line-height:1.25;margin-bottom:12px}
+h2 small{display:inline-block;font:600 11px -apple-system,Helvetica,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#7a8273;margin-left:8px;vertical-align:3px}
+h3{font-size:20px;margin-bottom:6px}
+p{margin:0}
+ul{margin:6px 0 0;padding-left:20px}
+li{margin:4px 0}
+b{font-weight:650;color:#2f3a33}
+.it{color:#3f5a3a;font-style:italic}
+a{color:#3f6577}
+.top{display:flex;align-items:center;gap:18px;padding-bottom:18px;border-bottom:1.5px solid #d8d6c8}
+.top img{width:60px;height:60px;border-radius:15px;flex:none}
+.top .sub{font-size:16px;color:#646e63;margin-top:4px}
+.top .url{margin-left:auto;text-align:right;font-size:13px;color:#646e63}
+.top .url a{display:block;font:18px Georgia,serif;color:#3f6577;text-underline-offset:4px;margin-top:2px}
+.qr-link{flex:none;line-height:0}
+.qr{width:92px;height:92px;border-radius:6px;border:1px solid #dedfd5}
+.lead{font:19px/1.5 Georgia,serif;color:#3d463f}
+.figures{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.figures span{background:#fffefb;border:1px solid #dedfd5;border-radius:999px;padding:4px 12px;font-size:14px;color:#555e55}
+.figures b{color:#2f3a33}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:#fffefb;border:1px solid #dedfd5;border-left:8px solid var(--c);border-radius:14px;padding:16px 18px 16px 20px;position:relative;scroll-margin-top:84px}
+.card h3{color:var(--c);padding-right:120px}
+.card .tag{position:absolute;top:16px;right:16px;font-size:11px;font-weight:650;letter-spacing:1px;text-transform:uppercase;color:var(--c);background:var(--bg);border-radius:999px;padding:2px 10px}
+.card p,.card ul{font-size:15.5px}
+.methode{--c:#3f5a3a;--bg:#e4ede0}.guide{--c:#6a6131;--bg:#efe9cf}.expr{--c:#665683;--bg:#ebe4f3}.atelier{--c:#8a4f3d;--bg:#f3e1da}
+.wide{grid-column:1/-1}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tool{display:flex;gap:12px;align-items:flex-start;background:#fffefb;border:1px solid #dedfd5;border-radius:12px;padding:12px 14px}
+.tool .ic{flex:none;width:36px;height:36px;border-radius:9px;background:#eef3ea;border:1px solid #d5dccf;display:grid;place-items:center;font-size:18px;line-height:1}
+.tool p{font-size:14.5px;line-height:1.45}
+.tool b{display:block;font-size:15.5px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.step{background:#fffefb;border:1px solid #dedfd5;border-radius:12px;padding:14px}
+.step .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#3f5a3a;color:#fff;font:600 16px Georgia,serif;margin-bottom:8px}
+.step h3{font-size:18px;color:#3f5a3a}
+.step p{font-size:14.5px;line-height:1.45}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{background:#fffefb;border:1px solid #dedfd5;border-radius:14px;padding:18px 20px}
+.box ul{font-size:15.5px}
+.faq p{font-size:15.5px;margin-top:10px}
+.faq p b{display:block;color:#3f6577}
+.note{background:#efe7d8;border:1px solid #d9cbb1;border-radius:14px;padding:16px 20px;color:#4f4130;font-size:15.5px}
+.note b{color:#4f4130}
+.foot{display:none}
+.capot{justify-content:center;font-size:14px}
+.embed .return-pill,.embed .capot,.embed .top{display:none}
+.embed .screen-bar{justify-content:flex-end;padding-top:10px;padding-bottom:10px}
+.embed .page{padding-top:0}
+.capot a{color:#646e63;text-underline-offset:3px}
+.key{display:inline-block;border:1px solid #c9cfc2;background:#fff;border-radius:6px;padding:0 6px;font-size:14px;line-height:1.4}
+.page:last-of-type::after{content:"";display:block}
+@media(max-width:900px){.qr-link{display:none}.steps{grid-template-columns:repeat(2,1fr)}.steps .step:last-child{grid-column:1/-1}.tools{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+@media(max-width:700px){
+ .page{padding:6px 16px 24px;gap:26px}
+ .screen-bar{padding:10px 16px}
+ .top{flex-wrap:wrap;gap:12px}
+ .top>div:not(.url){flex:1;min-width:0}
+ .top img{width:48px;height:48px;border-radius:12px}
+ h1{font-size:27px}
+ .top .url{margin-left:0;text-align:left;width:100%}
+ .qr-link{display:none}
+ .lead{font-size:17.5px}
+ .grid,.tools{grid-template-columns:1fr}
+ .card h3{padding-right:0}
+ .card .tag{position:static;display:inline-block;margin-bottom:6px}
+ h2 small{display:block;margin:4px 0 0}
+}
+@media(max-width:480px){.steps{grid-template-columns:1fr}.steps .step:last-child{grid-column:auto}.return-pill,.pdf-btn{font-size:14px}.pdf-long{display:none}.screen-bar{flex-wrap:nowrap}.step{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center;padding:12px 14px}.step .n{margin:0}.step h3{margin:0}.step p{grid-column:1/-1;margin-top:6px}}
+}
+@media print{
+
+html,body{margin:0;padding:0}
+body{font:9.6pt/1.42 -apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#343c38;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;padding:12mm 13mm 10mm;position:relative;overflow:hidden;background:#f6f3eb;page-break-after:always;display:flex;flex-direction:column;gap:4.2mm}
+.page:last-child{page-break-after:auto}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:normal;margin:0;color:#2f3a33}
+h2{font-size:15pt;margin-bottom:2.2mm}
+h2 small{font:600 7.5pt -apple-system,Helvetica,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#7a8273;margin-left:2mm}
+h3{font-size:11.5pt;margin-bottom:1mm}
+p{margin:0}
+ul{margin:1mm 0 0;padding-left:4.2mm}
+li{margin:.6mm 0}
+b{font-weight:650;color:#2f3a33}
+.it{color:#3f5a3a;font-style:italic}
+
+/* En-tête */
+.top{display:flex;align-items:center;gap:5mm;padding-bottom:3mm;border-bottom:1.2pt solid #d8d6c8}
+.top img{width:17mm;height:17mm;border-radius:4mm}
+.top h1{font-size:25pt;line-height:1.05}
+.top .sub{font-size:10.5pt;color:#646e63;margin-top:1mm}
+.top .url{margin-left:auto;text-align:right;font-size:8.5pt;color:#646e63}
+.top .url a{display:block;font:11pt Georgia,serif;color:#3f6577;text-decoration:underline;text-decoration-thickness:.6pt;text-underline-offset:1.2mm;margin:.6mm 0 1mm}
+.top .url small{display:block;font-size:7.6pt;color:#868d82}
+.qr-link{flex:none;display:block;line-height:0}
+.p1 .top{gap:4mm}
+.p1 .top>div:not(.url){flex:none}
+.p1 .top h1,.p1 .top .sub{white-space:nowrap}
+.p1 .top .sub{font-size:9.6pt}
+.p1 .top .url{flex:1;min-width:0}
+.p1 .top .url small{max-width:40mm;margin-left:auto}
+.qr{width:21mm;height:21mm;border-radius:1.5mm;border:.7pt solid #dedfd5}
+
+.lead{font:11pt/1.45 Georgia,serif;color:#3d463f}
+.figures{display:flex;gap:2mm;flex-wrap:wrap;margin-top:2.4mm}
+.figures span{background:#fffefb;border:.7pt solid #dedfd5;border-radius:20mm;padding:.8mm 3mm;font-size:8.6pt;color:#555e55}
+.figures b{color:#2f3a33}
+
+/* Cartes des rubriques */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:3mm}
+.card{background:#fffefb;border:.7pt solid #dedfd5;border-radius:3.5mm;padding:3mm 3.6mm 3.2mm 4.4mm;border-left:2.2mm solid var(--c);position:relative}
+.card h3{color:var(--c)}
+.card .tag{position:absolute;top:3mm;right:3.4mm;font-size:7.2pt;font-weight:650;letter-spacing:1px;text-transform:uppercase;color:var(--c);background:var(--bg);border-radius:10mm;padding:.5mm 2.4mm}
+.card p{font-size:9.2pt}
+.card ul{font-size:9pt}
+.methode{--c:#3f5a3a;--bg:#e4ede0}
+.guide{--c:#6a6131;--bg:#efe9cf}
+.expr{--c:#665683;--bg:#ebe4f3}
+.outils{--c:#3f6577;--bg:#deebf2}
+.atelier{--c:#8a4f3d;--bg:#f3e1da}
+.wide{grid-column:1 / -1}
+
+/* Outils du haut */
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4mm 3mm}
+.tool{display:flex;gap:2.4mm;align-items:flex-start;background:#fffefb;border:.7pt solid #dedfd5;border-radius:3mm;padding:2.2mm 2.8mm}
+.tool .ic{flex:none;width:7.5mm;height:7.5mm;border-radius:2mm;background:#eef3ea;border:.7pt solid #d5dccf;display:grid;place-items:center;font-size:11pt;line-height:1}
+.tool p{font-size:8.6pt;line-height:1.36}
+.tool b{display:block;font-size:9.2pt}
+
+/* Parcours */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:2.4mm;counter-reset:s}
+.step{background:#fffefb;border:.7pt solid #dedfd5;border-radius:3mm;padding:3mm 2.8mm 2.8mm;position:relative}
+.step .n{display:inline-grid;place-items:center;width:6.5mm;height:6.5mm;border-radius:50%;background:#3f5a3a;color:#fff;font:600 9.5pt Georgia,serif;margin-bottom:1.4mm}
+.step h3{font-size:10.5pt;color:#3f5a3a}
+.step p{font-size:8.5pt;line-height:1.38}
+
+.two{display:grid;grid-template-columns:1.08fr 1fr;gap:3.5mm}
+.box{background:#fffefb;border:.7pt solid #dedfd5;border-radius:3.5mm;padding:3.2mm 3.8mm}
+.box ul{font-size:9pt}
+.faq p{font-size:8.9pt;margin-top:1.6mm}
+.faq p b{display:block;color:#3f6577;font-size:9.2pt}
+.note{background:#efe7d8;border:.7pt solid #d9cbb1;border-radius:3.5mm;padding:3mm 4mm;color:#4f4130;font-size:8.8pt}
+.note b{color:#4f4130}
+.foot{margin-top:auto;display:flex;justify-content:space-between;font-size:7.6pt;color:#868d82;border-top:.7pt solid #dedfd5;padding-top:2mm}
+.key{display:inline-block;border:.7pt solid #c9cfc2;background:#fff;border-radius:1.4mm;padding:0 1.3mm;font-size:8.2pt;line-height:1.35;white-space:nowrap}
+
+/* Page 1, plus dense */
+.p1{gap:3.2mm;padding-top:10mm}
+.p1 .top{padding-bottom:2.4mm}
+.p1 .top img{width:14mm;height:14mm;border-radius:3.4mm}
+.p1 .top h1{font-size:22pt}
+.p1 .lead{font-size:10pt;line-height:1.4}
+.p1 .figures{margin-top:1.8mm;gap:1.5mm}
+.p1 .figures span{font-size:7.9pt;padding:.5mm 2.4mm}
+.p1 h2{margin-bottom:1.6mm}
+.p1 .grid{gap:2.4mm}
+.p1 .card{padding:2.3mm 3.2mm 2.4mm 4mm}
+.p1 .card h3{margin-bottom:.6mm}
+.p1 .card p,.p1 .card ul{font-size:8.6pt;line-height:1.36}
+.p1 .card ul{margin-top:.6mm}
+.p1 .card li{margin:.3mm 0}
+.p1 .tools{gap:2mm 2.4mm}
+.p1 .tool{padding:1.8mm 2.4mm}
+.p1 .tool p{font-size:8.2pt;line-height:1.32}
+
+}
+</style>
+</head>
+<body>
+
+<nav class="screen-bar screen-only" aria-label="Navigation">
+  <a class="return-pill" href="index.html" data-back><span class="rp-arrow" aria-hidden="true">←</span><span>Retour au carnet</span></a>
+  <a class="pdf-btn" href="italiano-mode-emploi.pdf" target="_blank" rel="noopener" data-pdf><span aria-hidden="true">📄</span><span>PDF<span class="pdf-long"> à imprimer</span></span></a>
+</nav>
+
+<main>
+<!-- ============ PAGE 1 ============ -->
+<section class="page p1">
+  <header class="top">
+    <img src="icon-192.png" alt="">
+    <div>
+      <h1>Italiano · mode d’emploi</h1>
+      <div class="sub">Ton carnet pour apprendre l’italien, rubrique par rubrique</div>
+    </div>
+    <div class="url"><span>Le carnet en ligne</span><a href="https://cilmac.github.io/italien_2026/">cilmac.github.io/italien_2026</a></div>
+    <a class="qr-link" href="https://cilmac.github.io/italien_2026/"><svg class="qr" role="img" aria-label="QR code vers le carnet en ligne" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges"><rect width="33" height="33" fill="#fff"/><path d="M2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM5,2h1v1h-1zM6,2h1v1h-1zM7,2h1v1h-1zM8,2h1v1h-1zM12,2h1v1h-1zM13,2h1v1h-1zM14,2h1v1h-1zM16,2h1v1h-1zM19,2h1v1h-1zM20,2h1v1h-1zM21,2h1v1h-1zM22,2h1v1h-1zM24,2h1v1h-1zM25,2h1v1h-1zM26,2h1v1h-1zM27,2h1v1h-1zM28,2h1v1h-1zM29,2h1v1h-1zM30,2h1v1h-1zM2,3h1v1h-1zM8,3h1v1h-1zM11,3h1v1h-1zM12,3h1v1h-1zM13,3h1v1h-1zM14,3h1v1h-1zM15,3h1v1h-1zM16,3h1v1h-1zM17,3h1v1h-1zM20,3h1v1h-1zM24,3h1v1h-1zM30,3h1v1h-1zM2,4h1v1h-1zM4,4h1v1h-1zM5,4h1v1h-1zM6,4h1v1h-1zM8,4h1v1h-1zM10,4h1v1h-1zM11,4h1v1h-1zM13,4h1v1h-1zM21,4h1v1h-1zM22,4h1v1h-1zM24,4h1v1h-1zM26,4h1v1h-1zM27,4h1v1h-1zM28,4h1v1h-1zM30,4h1v1h-1zM2,5h1v1h-1zM4,5h1v1h-1zM5,5h1v1h-1zM6,5h1v1h-1zM8,5h1v1h-1zM10,5h1v1h-1zM13,5h1v1h-1zM15,5h1v1h-1zM17,5h1v1h-1zM18,5h1v1h-1zM19,5h1v1h-1zM21,5h1v1h-1zM24,5h1v1h-1zM26,5h1v1h-1zM27,5h1v1h-1zM28,5h1v1h-1zM30,5h1v1h-1zM2,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h1v1h-1zM15,6h1v1h-1zM19,6h1v1h-1zM20,6h1v1h-1zM21,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM27,6h1v1h-1zM28,6h1v1h-1zM30,6h1v1h-1zM2,7h1v1h-1zM8,7h1v1h-1zM10,7h1v1h-1zM14,7h1v1h-1zM15,7h1v1h-1zM16,7h1v1h-1zM17,7h1v1h-1zM19,7h1v1h-1zM24,7h1v1h-1zM30,7h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM4,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM8,8h1v1h-1zM10,8h1v1h-1zM12,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM18,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM24,8h1v1h-1zM25,8h1v1h-1zM26,8h1v1h-1zM27,8h1v1h-1zM28,8h1v1h-1zM29,8h1v1h-1zM30,8h1v1h-1zM10,9h1v1h-1zM11,9h1v1h-1zM12,9h1v1h-1zM13,9h1v1h-1zM16,9h1v1h-1zM17,9h1v1h-1zM21,9h1v1h-1zM2,10h1v1h-1zM4,10h1v1h-1zM5,10h1v1h-1zM6,10h1v1h-1zM7,10h1v1h-1zM8,10h1v1h-1zM12,10h1v1h-1zM13,10h1v1h-1zM14,10h1v1h-1zM17,10h1v1h-1zM18,10h1v1h-1zM19,10h1v1h-1zM20,10h1v1h-1zM24,10h1v1h-1zM25,10h1v1h-1zM26,10h1v1h-1zM27,10h1v1h-1zM28,10h1v1h-1zM2,11h1v1h-1zM10,11h1v1h-1zM12,11h1v1h-1zM15,11h1v1h-1zM19,11h1v1h-1zM20,11h1v1h-1zM21,11h1v1h-1zM22,11h1v1h-1zM23,11h1v1h-1zM24,11h1v1h-1zM25,11h1v1h-1zM26,11h1v1h-1zM30,11h1v1h-1zM2,12h1v1h-1zM4,12h1v1h-1zM5,12h1v1h-1zM8,12h1v1h-1zM9,12h1v1h-1zM10,12h1v1h-1zM11,12h1v1h-1zM13,12h1v1h-1zM15,12h1v1h-1zM16,12h1v1h-1zM17,12h1v1h-1zM19,12h1v1h-1zM22,12h1v1h-1zM23,12h1v1h-1zM25,12h1v1h-1zM26,12h1v1h-1zM3,13h1v1h-1zM4,13h1v1h-1zM9,13h1v1h-1zM10,13h1v1h-1zM11,13h1v1h-1zM13,13h1v1h-1zM15,13h1v1h-1zM22,13h1v1h-1zM25,13h1v1h-1zM27,13h1v1h-1zM29,13h1v1h-1zM8,14h1v1h-1zM9,14h1v1h-1zM10,14h1v1h-1zM12,14h1v1h-1zM14,14h1v1h-1zM16,14h1v1h-1zM17,14h1v1h-1zM18,14h1v1h-1zM19,14h1v1h-1zM22,14h1v1h-1zM27,14h1v1h-1zM28,14h1v1h-1zM2,15h1v1h-1zM3,15h1v1h-1zM4,15h1v1h-1zM6,15h1v1h-1zM7,15h1v1h-1zM10,15h1v1h-1zM13,15h1v1h-1zM19,15h1v1h-1zM20,15h1v1h-1zM21,15h1v1h-1zM22,15h1v1h-1zM23,15h1v1h-1zM24,15h1v1h-1zM25,15h1v1h-1zM26,15h1v1h-1zM30,15h1v1h-1zM2,16h1v1h-1zM3,16h1v1h-1zM8,16h1v1h-1zM9,16h1v1h-1zM12,16h1v1h-1zM14,16h1v1h-1zM17,16h1v1h-1zM18,16h1v1h-1zM20,16h1v1h-1zM23,16h1v1h-1zM26,16h1v1h-1zM27,16h1v1h-1zM28,16h1v1h-1zM2,17h1v1h-1zM6,17h1v1h-1zM7,17h1v1h-1zM11,17h1v1h-1zM12,17h1v1h-1zM16,17h1v1h-1zM18,17h1v1h-1zM24,17h1v1h-1zM25,17h1v1h-1zM29,17h1v1h-1zM3,18h1v1h-1zM5,18h1v1h-1zM8,18h1v1h-1zM10,18h1v1h-1zM11,18h1v1h-1zM13,18h1v1h-1zM18,18h1v1h-1zM19,18h1v1h-1zM21,18h1v1h-1zM23,18h1v1h-1zM27,18h1v1h-1zM28,18h1v1h-1zM2,19h1v1h-1zM3,19h1v1h-1zM4,19h1v1h-1zM5,19h1v1h-1zM6,19h1v1h-1zM9,19h1v1h-1zM11,19h1v1h-1zM12,19h1v1h-1zM13,19h1v1h-1zM15,19h1v1h-1zM16,19h1v1h-1zM17,19h1v1h-1zM18,19h1v1h-1zM21,19h1v1h-1zM22,19h1v1h-1zM23,19h1v1h-1zM24,19h1v1h-1zM25,19h1v1h-1zM26,19h1v1h-1zM28,19h1v1h-1zM30,19h1v1h-1zM2,20h1v1h-1zM4,20h1v1h-1zM5,20h1v1h-1zM6,20h1v1h-1zM7,20h1v1h-1zM8,20h1v1h-1zM9,20h1v1h-1zM10,20h1v1h-1zM11,20h1v1h-1zM12,20h1v1h-1zM13,20h1v1h-1zM15,20h1v1h-1zM16,20h1v1h-1zM17,20h1v1h-1zM24,20h1v1h-1zM25,20h1v1h-1zM26,20h1v1h-1zM28,20h1v1h-1zM2,21h1v1h-1zM6,21h1v1h-1zM7,21h1v1h-1zM9,21h1v1h-1zM10,21h1v1h-1zM11,21h1v1h-1zM14,21h1v1h-1zM15,21h1v1h-1zM18,21h1v1h-1zM20,21h1v1h-1zM22,21h1v1h-1zM23,21h1v1h-1zM24,21h1v1h-1zM29,21h1v1h-1zM2,22h1v1h-1zM4,22h1v1h-1zM6,22h1v1h-1zM8,22h1v1h-1zM10,22h1v1h-1zM11,22h1v1h-1zM12,22h1v1h-1zM13,22h1v1h-1zM14,22h1v1h-1zM16,22h1v1h-1zM19,22h1v1h-1zM22,22h1v1h-1zM23,22h1v1h-1zM24,22h1v1h-1zM25,22h1v1h-1zM26,22h1v1h-1zM28,22h1v1h-1zM29,22h1v1h-1zM30,22h1v1h-1zM10,23h1v1h-1zM11,23h1v1h-1zM14,23h1v1h-1zM18,23h1v1h-1zM20,23h1v1h-1zM21,23h1v1h-1zM22,23h1v1h-1zM26,23h1v1h-1zM27,23h1v1h-1zM28,23h1v1h-1zM29,23h1v1h-1zM30,23h1v1h-1zM2,24h1v1h-1zM3,24h1v1h-1zM4,24h1v1h-1zM5,24h1v1h-1zM6,24h1v1h-1zM7,24h1v1h-1zM8,24h1v1h-1zM11,24h1v1h-1zM14,24h1v1h-1zM17,24h1v1h-1zM18,24h1v1h-1zM20,24h1v1h-1zM21,24h1v1h-1zM22,24h1v1h-1zM24,24h1v1h-1zM26,24h1v1h-1zM27,24h1v1h-1zM28,24h1v1h-1zM2,25h1v1h-1zM8,25h1v1h-1zM10,25h1v1h-1zM11,25h1v1h-1zM16,25h1v1h-1zM17,25h1v1h-1zM18,25h1v1h-1zM21,25h1v1h-1zM22,25h1v1h-1zM26,25h1v1h-1zM29,25h1v1h-1zM30,25h1v1h-1zM2,26h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM8,26h1v1h-1zM10,26h1v1h-1zM11,26h1v1h-1zM12,26h1v1h-1zM14,26h1v1h-1zM17,26h1v1h-1zM19,26h1v1h-1zM22,26h1v1h-1zM23,26h1v1h-1zM24,26h1v1h-1zM25,26h1v1h-1zM26,26h1v1h-1zM28,26h1v1h-1zM2,27h1v1h-1zM4,27h1v1h-1zM5,27h1v1h-1zM6,27h1v1h-1zM8,27h1v1h-1zM10,27h1v1h-1zM11,27h1v1h-1zM13,27h1v1h-1zM14,27h1v1h-1zM15,27h1v1h-1zM16,27h1v1h-1zM18,27h1v1h-1zM19,27h1v1h-1zM20,27h1v1h-1zM21,27h1v1h-1zM27,27h1v1h-1zM28,27h1v1h-1zM29,27h1v1h-1zM30,27h1v1h-1zM2,28h1v1h-1zM4,28h1v1h-1zM5,28h1v1h-1zM6,28h1v1h-1zM8,28h1v1h-1zM10,28h1v1h-1zM11,28h1v1h-1zM13,28h1v1h-1zM14,28h1v1h-1zM16,28h1v1h-1zM17,28h1v1h-1zM18,28h1v1h-1zM22,28h1v1h-1zM23,28h1v1h-1zM24,28h1v1h-1zM25,28h1v1h-1zM26,28h1v1h-1zM27,28h1v1h-1zM28,28h1v1h-1zM29,28h1v1h-1zM2,29h1v1h-1zM8,29h1v1h-1zM11,29h1v1h-1zM12,29h1v1h-1zM14,29h1v1h-1zM16,29h1v1h-1zM17,29h1v1h-1zM20,29h1v1h-1zM22,29h1v1h-1zM25,29h1v1h-1zM27,29h1v1h-1zM29,29h1v1h-1zM2,30h1v1h-1zM3,30h1v1h-1zM4,30h1v1h-1zM5,30h1v1h-1zM6,30h1v1h-1zM7,30h1v1h-1zM8,30h1v1h-1zM10,30h1v1h-1zM12,30h1v1h-1zM13,30h1v1h-1zM19,30h1v1h-1zM21,30h1v1h-1zM24,30h1v1h-1zM26,30h1v1h-1zM28,30h1v1h-1z" fill="#2f3a33"/></svg></a>
+  </header>
+
+  <div>
+    <p class="lead">100 leçons à suivre à ton rythme, et tout ce qu’il faut autour : un dictionnaire, des expressions, de la grammaire, un guide de conversation et un atelier pour t’entraîner.</p>
+    <div class="figures"><span><b>100</b> leçons</span><span><b>2 732</b> mots</span><span><b>347</b> expressions</span><span><b>45</b> fiches de grammaire</span><span><b>50</b> chapitres de guide</span><span><b>4</b> activités d’atelier</span></div>
+  </div>
+
+  <div>
+    <h2>Les six rubriques <small>où aller, pour quoi faire</small></h2>
+    <div class="grid">
+      <div class="card methode wide" id="rubrique-lecons" data-rubrique="lecons"><span class="tag">Le cœur</span>
+        <h3>Leçons</h3>
+        <p>Chaque leçon : ses dialogues, ses notes et ses exercices de traduction. Choisis une leçon (ou une plage, par exemple 10 à 15), puis un affichage : <b>Normal</b>, <b>Compact</b> ou <b>Liste compressée</b>.</p>
+        <ul>
+          <li><b>▶ Écouter la leçon</b> enchaîne toutes les phrases ; la phrase lue reste surlignée à l’écran, le bouton rond suspend ou reprend.</li>
+          <li><b>Décortiquer cette phrase</b> : chaque mot relié à sa fiche du dictionnaire (même conjugué, au pluriel, élidé…), plus la construction expliquée.</li>
+          <li>L’encart <b>S’entraîner sur cette leçon</b> (à droite, ou en bas sur téléphone) ouvre l’Atelier réglé sur cette seule leçon, et montre son vocabulaire, ses expressions et ses fiches de grammaire.</li>
+        </ul>
+      </div>
+      <div class="card methode" id="rubrique-dictionnaire" data-rubrique="dictionnaire"><span class="tag">Méthode</span>
+        <h3>Dictionnaire</h3>
+        <p>Les 2 732 mots des leçons, avec traduction, nature et exemples tirés de la méthode.</p>
+        <ul><li>Filtres combinables : leçon, plage, catégorie (nom, verbe…), favoris.</li><li>Mode compressé : une ligne par mot, pour parcourir vite.</li></ul>
+      </div>
+      <div class="card methode" id="rubrique-grammaire" data-rubrique="grammaire"><span class="tag">Méthode</span>
+        <h3>Grammaire</h3>
+        <p>45 fiches par famille : synthèse, exercices corrigés, pièges, exemples des leçons.</p>
+        <ul><li>Commence par <b>L’italien quand on parle français</b> : ce qui marche pareil, 15 pièges classés, un ordre de lecture.</li></ul>
+      </div>
+      <div class="card expr" id="rubrique-expressions" data-rubrique="expressions"><span class="tag">3 collections</span>
+        <h3>Expressions</h3>
+        <ul><li><b>De la méthode</b> (167), avec retour à la phrase de la leçon.</li><li><b>Quotidien</b> (90) : la vie de tous les jours entre proches.</li><li><b>Familières</b> (90) : la conversation courante, avec registre et mises en garde.</li></ul>
+      </div>
+      <div class="card guide" id="rubrique-guide" data-rubrique="guide"><span class="tag">À part</span>
+        <h3>Guide de conversation</h3>
+        <p>Un ouvrage indépendant des leçons : 50 chapitres de situations et de thèmes, 142 tableaux, un lexique français ↔ italien. Idéal pour préparer un voyage.</p>
+      </div>
+      <div class="card atelier wide" id="rubrique-atelier" data-rubrique="atelier"><span class="tag">S’entraîner</span>
+        <h3>Atelier</h3>
+        <p>Choisis une activité, puis tes leçons dans le bandeau <b>Leçons</b> (une seule, de la 1<sup>re</sup> à…, ou une plage) et le nombre de questions.</p>
+        <ul>
+          <li><b>Traduire</b> les phrases d’exercice et les répliques des dialogues, dans les deux sens ; tu compares mot à mot avec la leçon.</li>
+          <li><b>Mots</b> : des cartes à retourner, lues à voix haute. <b>Écouter</b> : dictée ou compréhension des dialogues, sans le texte. <b>Grammaire</b> : QCM, phrases à trous, phrases à remettre dans l’ordre.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <h2>Les boutons du haut <small>disponibles partout</small></h2>
+    <div class="tools">
+      <div class="tool"><span class="ic">🔍</span><p><b>Loupe</b>Cherche un mot, en italien ou en français, dans tout le carnet. « vado » trouve aussi « andare ».</p></div>
+      <div class="tool"><span class="ic">👁</span><p><b>Œil</b>Affiche l’italien, le français ou les deux. Un texte masqué se révèle d’un clic.</p></div>
+      <div class="tool"><span class="ic">☆</span><p><b>Favoris</b>L’étoile met de côté un mot, une phrase, une expression ; celle du haut les ouvre.</p></div>
+      <div class="tool"><span class="ic">⚙</span><p><b>Réglages</b>Taille du texte, voix, vitesse, pause entre les phrases, sauvegarde du carnet.</p></div>
+      <div class="tool"><span class="ic">🔊</span><p><b>Écoute</b>Tout texte italien en vert se lit d’un clic, avec une voix italienne.</p></div>
+      <div class="tool"><span class="ic">🎙</span><p><b>Micro</b>Dans l’Atelier et la loupe, tu peux dicter ta réponse au lieu de la taper.</p></div>
+    </div>
+  </div>
+
+  <div class="foot"><span>Italiano — mode d’emploi pour les apprenants</span><span>1 / 2</span></div>
+</section>
+
+<!-- ============ PAGE 2 ============ -->
+<section class="page">
+  <div>
+    <h2>Une leçon, de bout en bout <small>un parcours qui marche bien</small></h2>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><h3>Écouter</h3><p>Ouvre la leçon et lance <b>Écouter la leçon</b> sans lire. Avec l’œil, masque le français : qu’as-tu compris à l’oreille&nbsp;?</p></div>
+      <div class="step"><span class="n">2</span><h3>Comprendre</h3><p>Sur une phrase qui résiste : <b>Décortiquer cette phrase</b>. Chaque mot a sa fiche, la construction est expliquée.</p></div>
+      <div class="step"><span class="n">3</span><h3>Approfondir</h3><p>Ouvre la fiche de grammaire proposée, ou cherche un mot à la loupe pour le voir dans d’autres leçons.</p></div>
+      <div class="step"><span class="n">4</span><h3>S’entraîner</h3><p>Dans l’encart de la leçon : <b>Traduire</b> ses phrases, revoir ses <b>Mots</b>, <b>Écouter</b> ses répliques en dictée.</p></div>
+      <div class="step"><span class="n">5</span><h3>Revoir</h3><p>Les jours suivants, coche <b>« Seulement mes éléments à revoir »</b> : l’Atelier reprend ce qui t’a résisté.</p></div>
+    </div>
+  </div>
+
+  <div class="two">
+    <div class="box">
+      <h2>Bien utiliser l’Atelier <small>astuces</small></h2>
+      <ul>
+        <li><b>C’est toi qui juges tes traductions.</b> Une phrase se traduit de plusieurs façons justes : le site compare mot à mot avec la leçon, puis tu choisis <b>Je savais</b> ou <b>À revoir</b>. Sois honnête, c’est ce qui fait marcher la révision.</li>
+        <li>Là où une seule réponse est possible, le site corrige lui-même : QCM, remise en ordre ; en dictée et dans les phrases à trous, il propose un verdict que tu peux changer.</li>
+        <li><b>À revoir</b> garde une liste par activité ; un élément en sort quand tu le réussis. Tu la retrouves dans <b>Réglages → Mes données</b>.</li>
+        <li>En dictée : <b>Réécouter</b>, <b>Plus lentement</b> et <b>Révéler le texte</b> sont toujours là. Pas de honte à ralentir.</li>
+        <li>Des séances courtes et régulières valent mieux qu’une longue séance de temps en temps.</li>
+      </ul>
+    </div>
+    <div class="box faq">
+      <h2>Questions fréquentes</h2>
+      <p><b>Comment entendre plus lentement&nbsp;?</b>Réglages → vitesse « Lente » ou « Tranquille ». Dans Écouter, le bouton « Plus lentement ».</p>
+      <p><b>Retrouver un verbe à partir d’une forme conjuguée&nbsp;?</b>Tape la forme dans la loupe, « Toutes les formes » cochée : « vado » mène à « andare ».</p>
+      <p><b>Revenir là où j’étais&nbsp;?</b>Le bouton de retour en haut à gauche (« Retour à la recherche », « Retour au chapitre »…) te ramène exactement où tu étais, filtres compris.</p>
+      <p><b>Le micro ne réagit pas&nbsp;?</b>Autorise le micro dans ton navigateur. Dans Safari, la Dictée ou Siri doit être activé dans les réglages de l’appareil.</p>
+      <p><b>Que veut dire « À compléter »&nbsp;?</b>Le mot n’a pas été relié à une fiche du dictionnaire de la méthode.</p>
+    </div>
+  </div>
+
+  <div class="two">
+    <div class="box">
+      <h2>Tes données <small>à savoir</small></h2>
+      <ul>
+        <li>Favoris, liste « À revoir », réglages et recherches récentes restent <b>dans ton navigateur</b>, sur ton appareil.</li>
+        <li>Ils ne passent pas tout seuls de ton ordinateur à ton téléphone. Pour les transférer : <b>Réglages → Mes données → Sauvegarder mon carnet</b> crée un fichier ; sur l’autre appareil, <b>Restaurer depuis un fichier</b>.</li>
+        <li>Fais une sauvegarde de temps en temps : vider les données du navigateur efface aussi le carnet.</li>
+        <li>Il faut une connexion Internet : le carnet est un site, il se charge à chaque visite.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h2>Sur téléphone et tablette</h2>
+      <ul>
+        <li>Le bouton <b>Rubriques</b>, en haut, affiche la rubrique où tu es ; touche-le pour changer de rubrique.</li>
+        <li>En descendant, la ligne des icônes s’efface pour laisser de la place ; elle revient dès que tu remontes.</li>
+        <li>Dans une leçon, <b>S’entraîner sur cette leçon ↓</b> descend directement à l’encart d’entraînement.</li>
+        <li>Le bouton rond <b>↑</b>, en bas à droite, ramène en haut de la page.</li>
+        <li>Le petit <span class="key">i</span> à côté du titre de chaque rubrique explique à quoi elle sert. Le bouton <span class="key">ⓘ</span> du haut ouvre ce mode d’emploi.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="note"><b>Une précaution honnête.</b> Les contenus ajoutés pour ce carnet (fiches de grammaire, expressions Quotidien et Familières) ont été vérifiés dans les ressources Treccani, citées sur les fiches ; le décorticage des phrases est fait automatiquement. Rien de tout cela <b>n’a été relu par un linguiste</b>. En cas de doute, fie-toi à ton professeur. <span class="it">Buono studio!</span></div>
+
+  <p class="capot screen-only"><a href="index.html?infos">Sous le capot : comment le carnet est fait, et sa dernière mise à jour →</a></p>
+
+  <div class="foot"><span>Italiano — cilmac.github.io/italien_2026</span><span>2 / 2</span></div>
+</section>
+</main>
+<script>
+// Page autonome (6 décembre 2026, demande de CilMac) : elle a son propre retour, pour ne pas rester coincé
+// quand le carnet est installé en appli sur l’écran d’accueil (pas de barre ni de bouton retour du navigateur).
+(function () {
+  const back = document.querySelector('[data-back]');
+  back.addEventListener('click', (e) => {
+    let fromCarnet = false;
+    try { fromCarnet = !!document.referrer && new URL(document.referrer).pathname.replace(/[^/]*$/, '') === location.pathname.replace(/[^/]*$/, ''); } catch (_) {}
+    if (fromCarnet && history.length > 1) { e.preventDefault(); history.back(); }
+  });
+  // En mode appli, le PDF ouvert prendrait toute la fenêtre sans moyen d’en sortir : on passe par le partage du système
+  // (Livres, Fichiers, Imprimer…). Le fichier est chargé d’avance, car le partage doit suivre le toucher sans attente.
+  const pdf = document.querySelector('[data-pdf]');
+  // Dans le cadre de la fenêtre Infos, c’est la fenêtre du carnet qui dit si l’on est en mode appli.
+  let host = window;
+  try { host = window.top; host.navigator; } catch (_) { host = window; }
+  const standalone = host.navigator.standalone === true || host.matchMedia('(display-mode: standalone)').matches;
+  if (!standalone || !navigator.share) return;
+  let file = null;
+  fetch(pdf.href).then(r => r.ok ? r.blob() : null).then(b => { if (b) file = new File([b], 'italiano-mode-emploi.pdf', { type: 'application/pdf' }); }).catch(() => {});
+  pdf.removeAttribute('target');
+  pdf.addEventListener('click', (e) => {
+    e.preventDefault();
+    if (file && (!navigator.canShare || navigator.canShare({ files: [file] }))) {
+      navigator.share({ files: [file], title: 'Italiano — mode d’emploi' }).catch(() => {});
+    } else {
+      navigator.share({ title: 'Italiano — mode d’emploi', url: pdf.href }).catch(() => {});
+    }
+  });
+})();
+</script>
+</body>
+</html>

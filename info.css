@@ -7,11 +7,15 @@ dialog.info-modal[open]{display:flex;flex-direction:column}
 .info-title-wrap{flex:1 1 auto;min-width:0}
 .info-kicker{margin:0;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
 .info-head h2{margin:2px 0 0;font:400 26px/1.25 Georgia,serif}
+.info-close{flex:none;width:44px;height:44px;padding:0;border-radius:50%}
 .info-tabs{display:flex;gap:4px;padding:4px;border-radius:14px;background:#eceee6;border:1px solid var(--line)}
 .info-tab{min-height:42px;padding:8px 18px;border:0;border-radius:10px;background:transparent;font-size:16px;color:#4c5a4a;cursor:pointer;white-space:nowrap}
 .info-tab:hover{background:#e2e6da}
 .info-tab[aria-selected="true"]{background:var(--surface);color:#2f3c2e;font-weight:600;box-shadow:0 1px 4px #343c3826}
-.info-close{flex:none;width:44px;height:44px;padding:0;border-radius:50%}
+/* Onglet « Mode d’emploi » : la page mode-emploi.html dans un cadre qui occupe toute la fenêtre (6 décembre 2026). */
+.info-body.is-frame{padding:0;overflow:hidden}
+.info-body section.info-frame-panel{max-width:none;height:100%}
+.info-frame{display:block;width:100%;height:100%;border:0;background:#f6f3eb}
 .info-body{flex:1 1 auto;min-height:0;overflow-y:auto;padding:6px 28px 28px;overscroll-behavior:contain}
 .info-body section{max-width:1040px;margin:0 auto}
 .info-body p,.info-body li{font-size:16px;line-height:1.6}
@@ -23,60 +27,6 @@ dialog.info-modal[open]{display:flex;flex-direction:column}
 .ip-lead{font:19px/1.55 Georgia,serif!important;color:#3e4a3c;margin:18px 0 12px}
 .ip-warn{display:inline-block;margin:10px 0 0;padding:4px 10px;border-radius:8px;background:#fbefe9;color:#7a4434;font-size:14px!important}
 /* Chiffres d’accueil */
-.ip-figures{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
-.ip-figures li{margin:0;padding:6px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:15px;color:var(--muted)}
-.ip-figures strong{color:#2f3c2e;font-size:16px}
-/* Plan : schéma à gauche, fiche à droite */
-.ip-plan{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(290px,1fr);gap:22px;align-items:start}
-.ip-map{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"d l e" "g a u";gap:64px 76px;padding:20px;border-radius:18px;background:var(--surface);border:1px solid var(--line)}
-.ip-links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
-.ip-links line{stroke:#b9c2b2;stroke-width:2;stroke-dasharray:5 5}
-.ip-links line.on{stroke:#5d7a56;stroke-dasharray:none;stroke-width:2.5}
-.ip-links text{font:11.5px system-ui,-apple-system,sans-serif;fill:#6b7568;paint-order:stroke;stroke:#fffefb;stroke-width:5px;stroke-linejoin:round}
-.ip-links text.on{fill:#2f4a2c;font-weight:600}
-.ip-node{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:88px;padding:10px 6px;border-radius:16px;border:1px solid #0000;text-align:center;cursor:pointer;transition:transform .15s,box-shadow .15s}
-.ip-node:hover{transform:translateY(-2px);box-shadow:0 4px 14px #343c381f}
-.ip-node-name{font:600 15.5px/1.25 Georgia,serif}
-.ip-node-sub{font-size:13px;opacity:.85}
-.ip-node[aria-pressed="true"]{box-shadow:0 0 0 3px currentColor;transform:none}
-.ip-node[data-node="lecons"]{background:var(--ip-lecons);color:var(--ip-lecons-s)}
-.ip-node[data-node="dictionnaire"]{background:var(--ip-dico);color:var(--ip-dico-s)}
-.ip-node[data-node="expressions"]{background:var(--ip-expr);color:var(--ip-expr-s)}
-.ip-node[data-node="grammaire"]{background:var(--ip-gram);color:var(--ip-gram-s)}
-.ip-node[data-node="atelier"]{background:var(--ip-atel);color:var(--ip-atel-s)}
-.ip-node[data-node="guide"]{background:var(--ip-guide);color:var(--ip-guide-s);border:1px dashed currentColor}
-.ip-everywhere{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px;padding:10px 12px;border-radius:14px;background:#eef1ea;border:1px solid var(--line)}
-.ip-everywhere-label{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-right:4px}
-.ip-tool{min-height:36px;padding:5px 11px;border-radius:999px;background:var(--surface);font-size:14px}
-.ip-tool[aria-pressed="true"]{background:#2f3c2e;border-color:#2f3c2e;color:#fff}
-.ip-detail-zone{position:sticky;top:0}
-.ip-detail{padding:18px 20px;border-radius:18px;background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--ip-c,#91a583)}
-.ip-detail h4{margin:2px 0 8px;font:400 24px/1.25 Georgia,serif;color:var(--ip-c,#2f3c2e)}
-.ip-detail p,.ip-detail li{font-size:15px}
-.ip-detail ul{margin:6px 0;padding-left:18px}
-.ip-detail li{margin:5px 0}
-.ip-tag{margin:0;font-size:12px!important;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
-.ip-narrow-only{display:none}
-.ip-links-to{margin:10px 0 0;padding:8px 12px;border-radius:10px;background:#f3f5ee}
-.ip-go{display:block;margin-top:14px;min-height:42px;border-radius:12px;font-weight:600}
-.ip-detail[data-for="lecons"]{--ip-c:var(--ip-lecons-s)}.ip-detail[data-for="dictionnaire"]{--ip-c:var(--ip-dico-s)}.ip-detail[data-for="expressions"]{--ip-c:var(--ip-expr-s)}.ip-detail[data-for="grammaire"]{--ip-c:var(--ip-gram-s)}.ip-detail[data-for="atelier"]{--ip-c:var(--ip-atel-s)}.ip-detail[data-for="guide"]{--ip-c:var(--ip-guide-s)}
-/* Parcours */
-.ip-steps{display:flex;gap:0;margin:0;padding:0;list-style:none;counter-reset:s}
-.ip-steps li{flex:1;position:relative;margin:0}
-.ip-steps li+li::before{content:'';position:absolute;top:21px;left:-50%;width:100%;height:3px;background:#d7ddd0;z-index:0}
-.ip-steps button{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:6px;width:100%;padding:0;border:0;background:none;font-size:15px;color:#4c5a4a}
-.ip-steps button:hover{background:none;color:#2f3c2e}
-.ip-step-n{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--surface);border:2px solid #b9c2b2;font:600 18px Georgia,serif}
-.ip-steps button[aria-pressed="true"]{color:#2f3c2e;font-weight:600}
-.ip-steps button[aria-pressed="true"] .ip-step-n{background:#5d8a57;border-color:#5d8a57;color:#fff}
-.ip-step-text{margin-top:14px;padding:14px 18px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
-.ip-step-text p{margin:0}
-/* Questions fréquentes */
-.ip-faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;align-items:start}
-.ip-faq details{margin:0;padding:0 14px;border-radius:12px;background:var(--surface);border:1px solid var(--line)}
-.ip-faq summary{padding:12px 0;font-weight:600;color:#2f3c2e;line-height:1.4}
-.ip-faq details[open]{border-color:#a8b89f}
-.ip-faq details p{margin:0 0 12px;font-size:15px}
 /* Sous le capot : schéma en trois colonnes */
 .it-arch{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr) 34px minmax(0,1fr);align-items:center;gap:6px;padding:18px;border-radius:18px;background:var(--surface);border:1px solid var(--line)}
 .it-col{display:flex;flex-direction:column;gap:8px}
@@ -113,8 +63,6 @@ dialog.info-modal[open]{display:flex;flex-direction:column}
 .it-timeline time{font-weight:600;color:#2f4a2c}
 .it-timeline p{margin:2px 0 0}
 @media(max-width:900px){
- .ip-plan{grid-template-columns:1fr}.ip-detail-zone{position:static}
- .ip-faq{grid-template-columns:1fr}
  .it-arch{grid-template-columns:1fr}.it-arrow{transform:rotate(90deg);line-height:1}
  .it-data-flow{grid-template-columns:1fr}.it-flow-arrow{flex-direction:row;justify-content:center;gap:16px}
  .it-pipeline{flex-direction:column;gap:12px}
@@ -122,13 +70,9 @@ dialog.info-modal[open]{display:flex;flex-direction:column}
 @media(max-width:600px){
  dialog.info-modal{width:100vw;height:100dvh;max-width:100vw;border-radius:0;border:0}
  .info-head{flex-wrap:wrap;gap:10px;padding:10px 14px}
- .info-head h2{font-size:21px}
  .info-tabs{order:3;flex:1 1 100%}.info-tab{flex:1;padding:8px 6px;font-size:15px}
+ .info-head h2{font-size:21px}
  .info-body{padding:4px 14px 22px}
- .ip-map{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"l l" "d e" "g a" "u u";gap:10px;padding:10px}
- .ip-links{display:none}.ip-wide-only{display:none}.ip-narrow-only{display:inline}
- .ip-node{min-height:70px}
- .ip-steps button{font-size:13px}.ip-step-n{width:36px;height:36px;font-size:16px}.ip-steps li+li::before{top:17px}
 }
 
 /* Fiche d'une rubrique, ouverte par le petit « i » à côté de son titre (3 décembre 2026). */
@@ -138,15 +82,18 @@ dialog.rubric-help[open]{display:flex;flex-direction:column}
 .rh-kicker{margin:0;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
 .rubric-help .rh-close{float:none;margin:0;min-width:44px;min-height:44px;padding:0;border-radius:12px;font-size:18px}
 .rh-body{overflow:auto;padding:14px 16px}
-.rh-body .ip-detail{border:0;border-radius:0;padding:4px 6px;background:none}
+/* La fiche vient de mode-emploi.html (carte de la rubrique, data-rubrique), seul texte à tenir à jour (6 décembre 2026). */
+.rh-body .card{--c:#3f5a3a;margin:0;padding:4px 6px;border:0;border-radius:0;background:none;box-shadow:none}
+.rh-body .card.expr{--c:#665683}.rh-body .card.guide{--c:#6a6131}.rh-body .card.atelier{--c:#8a4f3d}
+.rh-body .card .tag{display:inline-block;margin:0 0 6px;font-size:12px;font-weight:650;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+.rh-body .card h3{margin:0 0 8px;font:400 24px/1.25 Georgia,serif;color:var(--c)}
+.rh-body .card p,.rh-body .card li{font-size:16px;line-height:1.55}
+.rh-body .card ul{margin:8px 0 0;padding-left:20px}
+.rh-body .card li{margin:5px 0}
+.rh-body .rh-error{color:var(--muted)}
+a.rh-more{display:inline-flex;align-items:center;justify-content:center;padding:0 16px;border:1px solid var(--line);background:#eef3ea;color:inherit;text-decoration:none}
 dialog.rubric-help{border-top:6px solid var(--rh-c,#91a583)}
 .rh-foot{display:flex;justify-content:flex-end;padding:10px 16px 14px;border-top:1px solid var(--line);background:var(--surface)}
 .rh-more{min-height:44px;border-radius:12px;font-weight:600}
 @media(max-width:600px){.rh-body{padding:10px}.rh-foot .rh-more{width:100%}}
 
-/* Lien vers le mode d’emploi en PDF (6 décembre 2026, demande de CilMac) */
-.ip-pdf{display:inline-flex;align-items:center;gap:12px;margin-top:14px;padding:9px 16px 9px 12px;border-radius:14px;background:#efe7d8;border:1px solid #d9cbb1;color:#5b4a33;text-decoration:none}
-.ip-pdf:hover{filter:brightness(.97)}
-.ip-pdf-ic{font-size:22px;line-height:1}
-.ip-pdf strong{display:block;font-size:15px}
-.ip-pdf small{display:block;font-size:13px;color:#7a6a52}
