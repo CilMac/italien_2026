@@ -51,7 +51,7 @@
 #main:focus{outline:none}
 
 /* Panneau « Autour de la leçon » : reste visible sous le bandeau */
-.lesson-aside{top:calc(var(--navigation-height,170px) + 16px);max-height:calc(100dvh - var(--navigation-height,170px) - 32px)}
+@media(min-width:901px){.lesson-aside{top:calc(var(--navigation-height,170px) + 16px);max-height:calc(100dvh - var(--navigation-height,170px) - 32px)}}
 
 /* Bouton d’écoute rond, identique au modèle */
 .floating-audio{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:1000;width:54px;height:54px;padding:12px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#e1ecf3;border:1px solid #9eb8c6;box-shadow:0 3px 14px #243b4430;color:#345564}
