@@ -143,3 +143,10 @@ dialog.rubric-help{border-top:6px solid var(--rh-c,#91a583)}
 .rh-foot{display:flex;justify-content:flex-end;padding:10px 16px 14px;border-top:1px solid var(--line);background:var(--surface)}
 .rh-more{min-height:44px;border-radius:12px;font-weight:600}
 @media(max-width:600px){.rh-body{padding:10px}.rh-foot .rh-more{width:100%}}
+
+/* Lien vers le mode d’emploi en PDF (6 décembre 2026, demande de CilMac) */
+.ip-pdf{display:inline-flex;align-items:center;gap:12px;margin-top:14px;padding:9px 16px 9px 12px;border-radius:14px;background:#efe7d8;border:1px solid #d9cbb1;color:#5b4a33;text-decoration:none}
+.ip-pdf:hover{filter:brightness(.97)}
+.ip-pdf-ic{font-size:22px;line-height:1}
+.ip-pdf strong{display:block;font-size:15px}
+.ip-pdf small{display:block;font-size:13px;color:#7a6a52}
